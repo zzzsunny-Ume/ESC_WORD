@@ -3823,5 +3823,87 @@
                 "sentence": "The heavy rain deeply ___ the roads, making them impossible to drive on."
             }
         ]
+    },
+
+    {
+        "title": "Environment & Disposables ♻️",
+        "date": "2026-11-09",
+        "questions": [
+            {
+                "meaning": "일회용의",
+                "answers": ["single-use", "single use"],
+                "sentence": "We should try to avoid buying ___ plastic bottles to protect the environment."
+            },
+            {
+                "meaning": "재활용하다",
+                "answers": ["recycle", "recycled"],
+                "sentence": "All these glass bottles and cardboard boxes should be ___."
+            },
+            {
+                "meaning": "버리다",
+                "answers": ["throw away", "threw away"],
+                "sentence": "She accidentally ___ the important receipt with the garbage."
+            },
+            {
+                "meaning": "분리수거하다 / 분류하다",
+                "answers": ["sort", "sorted"],
+                "sentence": "In Korea, garbage must be strictly ___ into different categories."
+            },
+            {
+                "meaning": "친환경적인",
+                "answers": ["eco-friendly", "eco friendly"],
+                "sentence": "Many companies are now producing ___ packaging to reduce waste."
+            },
+            {
+                "meaning": "비닐봉지",
+                "answers": ["plastic bag"],
+                "sentence": "You have to pay extra if you want a ___ at the supermarket."
+            },
+            {
+                "meaning": "빨대",
+                "answers": ["straw"],
+                "sentence": "Many cafes have replaced plastic ones with a paper ___."
+            },
+            {
+                "meaning": "음식물 쓰레기",
+                "answers": ["food waste"],
+                "sentence": "You have to put your ___ in a special yellow bag."
+            },
+            {
+                "meaning": "낭비하다",
+                "answers": ["waste", "wasting"],
+                "sentence": "Leaving the water running while brushing your teeth is just ___ clean water."
+            },
+            {
+                "meaning": "다회용 컵 / 텀블러",
+                "answers": ["reusable cup"],
+                "sentence": "I get a small discount at the cafe when I bring my own ___."
+            },
+            {
+                "meaning": "분해되다 / 썩다",
+                "answers": ["decompose"],
+                "sentence": "Plastic takes hundreds of years to completely ___ in nature."
+            },
+            {
+                "meaning": "매립지 (쓰레기 매립장)",
+                "answers": ["landfill"],
+                "sentence": "Most of our non-recyclable garbage ends up in a huge ___."
+            },
+            {
+                "meaning": "(가스 등을) 배출하다",
+                "answers": ["emit", "emitted"],
+                "sentence": "The old factory ___ toxic smoke into the air all day yesterday."
+            },
+            {
+                "meaning": "탄소 발자국",
+                "answers": ["carbon footprint"],
+                "sentence": "Riding a bicycle instead of driving is a great way to reduce your ___."
+            },
+            {
+                "meaning": "줄이다 / 감소시키다",
+                "answers": ["reduce", "reducing"],
+                "sentence": "We should focus on ___ our daily plastic consumption."
+            }
+        ]
     }
 ]
