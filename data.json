@@ -3905,5 +3905,87 @@
                 "sentence": "We should focus on ___ our daily plastic consumption."
             }
         ]
+    },
+
+    {
+        "title": "Health & Supplements 💊",
+        "date": "2026-11-16",
+        "questions": [
+            {
+                "meaning": "영양제 / 보충제",
+                "answers": ["supplement"],
+                "sentence": "I take a daily vitamin ___ to stay healthy and active."
+            },
+            {
+                "meaning": "면역 체계 / 면역력",
+                "answers": ["immune system"],
+                "sentence": "Getting enough sleep is essential for maintaining a strong ___."
+            },
+            {
+                "meaning": "(약을) 복용하다",
+                "answers": ["take", "taking"],
+                "sentence": "You should avoid ___ this medicine on an empty stomach."
+            },
+            {
+                "meaning": "처방하다",
+                "answers": ["prescribe", "prescribed"],
+                "sentence": "The doctor ___ some antibiotics for my bad cough yesterday."
+            },
+            {
+                "meaning": "피로 / 만성 피로",
+                "answers": ["fatigue"],
+                "sentence": "He is suffering from chronic ___ because he works too much without resting."
+            },
+            {
+                "meaning": "단백질",
+                "answers": ["protein"],
+                "sentence": "I always mix a scoop of ___ powder with my shake after my daily morning run."
+            },
+            {
+                "meaning": "(비타민 등의) 결핍 / 부족",
+                "answers": ["deficiency"],
+                "sentence": "A lack of sunlight can easily lead to a severe vitamin D ___."
+            },
+            {
+                "meaning": "처방전 없이 살 수 있는 (일반 의약품의)",
+                "answers": ["over-the-counter", "over the counter"],
+                "sentence": "You can buy this cold medicine at any pharmacy because it is an ___ drug."
+            },
+            {
+                "meaning": "연골",
+                "answers": ["cartilage"],
+                "sentence": "Running five kilometers every day can slowly wear down the ___ in your knees over time."
+            },
+            {
+                "meaning": "염증",
+                "answers": ["inflammation"],
+                "sentence": "Doing gentle glute stretches after a home workout can really help reduce muscle ___."
+            },
+            {
+                "meaning": "항산화 물질 / 항산화제",
+                "answers": ["antioxidant"],
+                "sentence": "Green tea is famous for being a powerful ___ that protects your cells."
+            },
+            {
+                "meaning": "복용량 / 1회 분량",
+                "answers": ["dose"],
+                "sentence": "Do not exceed the recommended daily ___ of this vitamin C."
+            },
+            {
+                "meaning": "회복하다",
+                "answers": ["recover", "recovered"],
+                "sentence": "She stayed in bed for three days and finally ___ from the flu."
+            },
+            {
+                "meaning": "증상",
+                "answers": ["symptom"],
+                "sentence": "A sudden high fever is usually the first ___ of that dangerous virus."
+            },
+            {
+                "meaning": "유산균",
+                "answers": ["probiotic"],
+                "sentence": "Eating Greek yogurt is a delicious and easy way to get your daily ___ supplement."
+            }
+        ]
     }
 ]
