@@ -3987,5 +3987,87 @@
                 "sentence": "Eating Greek yogurt is a delicious and easy way to get your daily ___ supplement."
             }
         ]
+    },
+
+    {
+        "title": "Money Management & Spending Habits 💸",
+        "date": "2026-11-23",
+        "questions": [
+            {
+                "meaning": "충동구매",
+                "answers": ["impulse buy"],
+                "sentence": "I didn't really need this jacket; it was a total ___."
+            },
+            {
+                "meaning": "과소비하다",
+                "answers": ["overspend", "overspent"],
+                "sentence": "I completely ___ on clothes during the big winter sale."
+            },
+            {
+                "meaning": "예산",
+                "answers": ["budget"],
+                "sentence": "I try to stick to a strict monthly ___ to save more money."
+            },
+            {
+                "meaning": "가성비 좋은 / 비용 효율적인",
+                "answers": ["cost-effective", "cost effective"],
+                "sentence": "Cooking at home is much more ___ than eating out every day."
+            },
+            {
+                "meaning": "(돈을) 모으다 / 저축하다",
+                "answers": ["save up", "saving up"],
+                "sentence": "I am currently ___ for a long trip to Europe next summer."
+            },
+            {
+                "meaning": "(돈을) 펑펑 쓰다 / 큰맘 먹고 사다",
+                "answers": ["splurge", "splurged"],
+                "sentence": "She ___ on a nice designer bag to celebrate her promotion."
+            },
+            {
+                "meaning": "(지출 등을) 줄이다",
+                "answers": ["cut back"],
+                "sentence": "I need to ___ on delivery food to reduce my monthly expenses."
+            },
+            {
+                "meaning": "빈털터리인 / 돈이 다 떨어진",
+                "answers": ["broke"],
+                "sentence": "I am completely ___ right now because I already spent my whole paycheck."
+            },
+            {
+                "meaning": "검소한 / 절약하는",
+                "answers": ["frugal"],
+                "sentence": "He leads a very ___ lifestyle and rarely buys things he doesn't need."
+            },
+            {
+                "meaning": "(금전적) 여유가 되다",
+                "answers": ["afford"],
+                "sentence": "I really want that new laptop, but I simply cannot ___ it right now."
+            },
+            {
+                "meaning": "중고의",
+                "answers": ["second-hand", "second hand"],
+                "sentence": "You can find great ___ furniture for a cheap price on that app."
+            },
+            {
+                "meaning": "월급날",
+                "answers": ["payday"],
+                "sentence": "I am just counting down the days until ___."
+            },
+            {
+                "meaning": "영수증",
+                "answers": ["receipt"],
+                "sentence": "Make sure to keep the ___ in case you want to return the shoes."
+            },
+            {
+                "meaning": "빚 / 부채",
+                "answers": ["debt"],
+                "sentence": "He worked two jobs for three years to finally get out of ___."
+            },
+            {
+                "meaning": "(빚이나 대출을) 다 갚다",
+                "answers": ["pay off", "paid off"],
+                "sentence": "I finally ___ my student loan last month, and it feels amazing."
+            }
+        ]
     }
 ]
