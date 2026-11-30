@@ -4069,5 +4069,112 @@
                 "sentence": "I finally ___ my student loan last month, and it feels amazing."
             }
         ]
+    },
+
+    {
+        "title": "Cafe & Coffee Order ☕",
+        "date": "2026-11-30",
+        "questions": [
+            {
+                "meaning": "포장해 가는 (테이크아웃)",
+                "answers": ["to-go", "to go"],
+                "sentence": "Can I get a cold brew ___, please?"
+            },
+            {
+                "meaning": "(물건을) 후다닥 챙기다 / 대충 집어 들다",
+                "answers": ["grab", "grabbed"],
+                "sentence": "I ___ a croissant on my way to work."
+            },
+            {
+                "meaning": "(주문이나 줄이) 밀리다 / 길게 늘어서다",
+                "answers": ["back up", "backed up"],
+                "sentence": "The line ___ all the way to the parking lot at noon."
+            },
+            {
+                "meaning": "드라이브스루 (차에서 주문하는 창구)",
+                "answers": ["drive-thru", "drive thru"],
+                "sentence": "Let's use the ___ so we don't have to get out of the car."
+            },
+            {
+                "meaning": "(커피를) 내리다 / 우리다",
+                "answers": ["brew", "brewed"],
+                "sentence": "This coffee was ___ only an hour ago."
+            },
+            {
+                "meaning": "주문하다 / 주문을 넣다",
+                "answers": ["place an order", "placed an order"],
+                "sentence": "I ___ on the app, so I just need to pick it up."
+            },
+            {
+                "meaning": "에스프레소 샷 추가",
+                "answers": ["extra shot"],
+                "sentence": "Can you add an ___ to my latte?"
+            },
+            {
+                "meaning": "디카페인의 (카페인 없는)",
+                "answers": ["decaf"],
+                "sentence": "Do you have any ___ options today?"
+            },
+            {
+                "meaning": "사이즈를 올리다 (더 큰 사이즈로 바꾸다)",
+                "answers": ["upsize", "upsized"],
+                "sentence": "I ___ my drink to a large because I'm so thirsty."
+            },
+            {
+                "meaning": "늘 마시는 (단골) 메뉴의",
+                "answers": ["usual"],
+                "sentence": "Hi, I'd like my ___, please."
+            },
+            {
+                "meaning": "포인트를 적립하다",
+                "answers": ["earn points", "earned points"],
+                "sentence": "Last month I ___ enough to get a free drink."
+            },
+            {
+                "meaning": "단골 적립 카드 (도장 찍어 주는 카드)",
+                "answers": ["loyalty card"],
+                "sentence": "Do you have a ___ with you? You get a free drink after ten stamps."
+            },
+            {
+                "meaning": "바리스타 (커피를 만드는 사람)",
+                "answers": ["barista"],
+                "sentence": "The ___ wrote the wrong name on my cup again."
+            },
+            {
+                "meaning": "(팁을) 주다 / 두고 가다",
+                "answers": ["leave a tip", "left a tip"],
+                "sentence": "I ___ for the barista yesterday because she was so friendly."
+            },
+            {
+                "meaning": "줄을 서서 기다리다",
+                "answers": ["wait in line", "waited in line"],
+                "sentence": "We ___ for almost twenty minutes just to place our order."
+            },
+            {
+                "meaning": "매장에서 마시는 (매장 내 취식)",
+                "answers": ["dine-in", "dine in"],
+                "sentence": "Is that to-go or ___?"
+            },
+            {
+                "meaning": "에스프레소 샷을 뽑다",
+                "answers": ["pull a shot", "pulled a shot"],
+                "sentence": "The barista ___ perfectly on the first try."
+            },
+            {
+                "meaning": "(우유에) 거품을 내다",
+                "answers": ["froth", "frothed"],
+                "sentence": "The barista ___ the milk for my cappuccino."
+            },
+            {
+                "meaning": "상큼하고 시원한 / 청량감 있는",
+                "answers": ["refreshing"],
+                "sentence": "This iced lemonade is so ___ on a hot day."
+            },
+            {
+                "meaning": "품절된 / 다 팔린",
+                "answers": ["sold out", "sold-out"],
+                "sentence": "Sorry, the blueberry muffins are ___ today."
+            }
+        ]
     }
 ]
