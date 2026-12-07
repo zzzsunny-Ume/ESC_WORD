@@ -4176,5 +4176,87 @@
                 "sentence": "Sorry, the blueberry muffins are ___ today."
             }
         ]
+    },
+
+    {
+        "title": "School & Studying 📚",
+        "date": "2026-12-07",
+        "questions": [
+            {
+                "meaning": "벼락치기하다",
+                "answers": ["cram", "cramming"],
+                "sentence": "I spent the whole night ___ for my final history exam."
+            },
+            {
+                "meaning": "땡땡이치다 / 수업을 빼먹다",
+                "answers": ["skip class", "skipped class"],
+                "sentence": "He ___ yesterday because he wanted to sleep in."
+            },
+            {
+                "meaning": "수강신청하다 / 등록하다",
+                "answers": ["enroll", "enrolled"],
+                "sentence": "She ___ in a beginner French course for the spring semester."
+            },
+            {
+                "meaning": "휴학하다",
+                "answers": ["take a semester off", "took a semester off"],
+                "sentence": "He ___ to travel around Europe and work part-time."
+            },
+            {
+                "meaning": "전공하다",
+                "answers": ["major in", "majoring in"],
+                "sentence": "My friend is currently ___ economics at university."
+            },
+            {
+                "meaning": "과제 / 숙제",
+                "answers": ["assignment"],
+                "sentence": "I have to finish this ten-page writing ___ by midnight."
+            },
+            {
+                "meaning": "장학금",
+                "answers": ["scholarship"],
+                "sentence": "She studied really hard and received a full ___ for her tuition."
+            },
+            {
+                "meaning": "커닝하다 / 부정행위를 하다",
+                "answers": ["cheat", "cheating"],
+                "sentence": "The student was caught ___ during the midterm exam."
+            },
+            {
+                "meaning": "암기하다",
+                "answers": ["memorize", "memorized"],
+                "sentence": "I ___ fifty new English idioms for the quiz tomorrow."
+            },
+            {
+                "meaning": "복습하다",
+                "answers": ["review", "reviewing"],
+                "sentence": "It is important to spend time ___ your notes right after class."
+            },
+            {
+                "meaning": "낙제하다 / (시험에) 떨어지다",
+                "answers": ["fail", "failed"],
+                "sentence": "I was so worried that I ___ the difficult math test."
+            },
+            {
+                "meaning": "졸업하다",
+                "answers": ["graduate", "graduated"],
+                "sentence": "My older brother ___ from college with honors last year."
+            },
+            {
+                "meaning": "필기하다",
+                "answers": ["take notes", "taking notes"],
+                "sentence": "The professor spoke so fast that I had trouble ___."
+            },
+            {
+                "meaning": "출석",
+                "answers": ["attendance"],
+                "sentence": "Regular ___ is strictly required to pass this seminar."
+            },
+            {
+                "meaning": "오픈북 (시험)",
+                "answers": ["open-book", "open book"],
+                "sentence": "Thankfully, the final exam will be an ___ test, so we can bring our textbooks."
+            }
+        ]
     }
 ]
