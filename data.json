@@ -4286,7 +4286,7 @@
             },
             {
                 "meaning": "송년회 / 연말 파티",
-                "answers": ["year-end party", "year end party"],
+                "answers": ["year-end party"],
                 "sentence": "Our company ___ is at a fancy hotel this Friday."
             },
             {
@@ -4316,7 +4316,7 @@
             },
             {
                 "meaning": "(친목) 모임",
-                "answers": ["get-together", "get together"],
+                "answers": ["get-together"],
                 "sentence": "We're having a small holiday ___ at my place on Saturday."
             },
             {
