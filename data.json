@@ -4258,5 +4258,129 @@
                 "sentence": "Thankfully, the final exam will be an ___ test, so we can bring our textbooks."
             }
         ]
+    },
+
+    {
+        "title": "Christmas & Year-End Expressions 🎄",
+        "date": "2026-12-14",
+        "questions": [
+            {
+                "meaning": "(트리·집을) 장식하다",
+                "answers": [
+                    "decorate",
+                    "decorated"
+                ],
+                "sentence": "We ___ the Christmas tree with lights and ornaments last night."
+            },
+            {
+                "meaning": "(양말에 넣는) 작은 크리스마스 선물",
+                "answers": [
+                    "stocking stuffer",
+                    "stocking stuffers"
+                ],
+                "sentence": "Chocolate and lip balm make great ___ for the kids."
+            },
+            {
+                "meaning": "마니또 / 비밀 선물 교환",
+                "answers": [
+                    "Secret Santa"
+                ],
+                "sentence": "Our team is doing ___ this year, and the price limit is $20."
+            },
+            {
+                "meaning": "(선물·물건을) 남에게 되돌려 주다 / 재선물하다",
+                "answers": [
+                    "regift",
+                    "regifted"
+                ],
+                "sentence": "She ___ the scented candle she got last year to her coworker."
+            },
+            {
+                "meaning": "송년회 / 연말 파티",
+                "answers": [
+                    "year end party",
+                    "year-end party"
+                ],
+                "sentence": "Our company ___ is at a fancy hotel this Friday."
+            },
+            {
+                "meaning": "(연말에) 한 해를 마무리하다",
+                "answers": [
+                    "wrap up",
+                    "wrapping up"
+                ],
+                "sentence": "We're ___ the year with a big dinner with the whole team."
+            },
+            {
+                "meaning": "새해 결심",
+                "answers": [
+                    "resolution",
+                    "New Year's resolution"
+                ],
+                "sentence": "My ___ is to go to the gym at least three times a week."
+            },
+            {
+                "meaning": "(축하하며) 새해를 맞이하다",
+                "answers": [
+                    "ring in",
+                    "rang in"
+                ],
+                "sentence": "We ___ the new year with fireworks and champagne."
+            },
+            {
+                "meaning": "(축하하며) 건배하다",
+                "answers": [
+                    "toast",
+                    "toasted"
+                ],
+                "sentence": "Everyone raised their glasses and ___ to a happy new year."
+            },
+            {
+                "meaning": "(가족과) 명절을 보내러 고향에 가다",
+                "answers": [
+                    "head home",
+                    "heading home"
+                ],
+                "sentence": "I'm ___ for the holidays to see my parents next week."
+            },
+            {
+                "meaning": "(친목) 모임",
+                "answers": [
+                    "get together",
+                    "get-together"
+                ],
+                "sentence": "We're having a small holiday ___ at my place on Saturday."
+            },
+            {
+                "meaning": "(성탄) 캐럴을 부르다",
+                "answers": [
+                    "carol",
+                    "caroling"
+                ],
+                "sentence": "The kids went ___ around the neighborhood on Christmas Eve."
+            },
+            {
+                "meaning": "명절 연휴의 우울감",
+                "answers": [
+                    "holiday blues"
+                ],
+                "sentence": "Spending Christmas alone gave him a bad case of the ___."
+            },
+            {
+                "meaning": "(연말에) 과식하다 / 잔뜩 먹다",
+                "answers": [
+                    "pig out",
+                    "pigged out"
+                ],
+                "sentence": "I totally ___ on turkey and pie at the Christmas dinner."
+            },
+            {
+                "meaning": "새 출발",
+                "answers": [
+                    "fresh start"
+                ],
+                "sentence": "I'm looking forward to a ___ in the new year."
+            }
+        ]
     }
 ]
