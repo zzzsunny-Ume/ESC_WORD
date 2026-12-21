@@ -4422,5 +4422,989 @@
                 "sentence": "We spent the whole evening ___ about our crazy high school memories."
             }
         ]
+    },
+
+    {
+        "title": "Smartphones & Tech Troubles 📱",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "(화면이) 멈추다 / 먹통이 되다",
+                "answers": ["freeze", "froze"],
+                "sentence": "My phone ___ right when I was paying at the counter."
+            },
+            {
+                "meaning": "(액정이) 금이 가다 / 깨지다",
+                "answers": ["crack", "cracked"],
+                "sentence": "I dropped my phone on the stairs and the screen ___."
+            },
+            {
+                "meaning": "(배터리가) 다 닳아 꺼지다",
+                "answers": ["die", "died"],
+                "sentence": "My phone ___ right before I could call a taxi."
+            },
+            {
+                "meaning": "충전기",
+                "answers": ["charger"],
+                "sentence": "Can I borrow your ___? I left mine at home."
+            },
+            {
+                "meaning": "(전원에) 꽂다",
+                "answers": ["plug in", "plugged in"],
+                "sentence": "I ___ my phone before going to bed, but it didn't charge."
+            },
+            {
+                "meaning": "(저장) 공간을 확보하다",
+                "answers": ["free up space"],
+                "sentence": "I deleted some old videos to ___ on my phone."
+            },
+            {
+                "meaning": "(기기·앱이) 자꾸 오류 나는",
+                "answers": ["glitchy"],
+                "sentence": "The banking app has been really ___ since yesterday."
+            },
+            {
+                "meaning": "반응이 없는",
+                "answers": ["unresponsive"],
+                "sentence": "The touch screen suddenly became completely ___."
+            },
+            {
+                "meaning": "액정 보호 필름",
+                "answers": ["screen protector"],
+                "sentence": "Put a ___ on your new phone before the screen gets scratched."
+            },
+            {
+                "meaning": "(휴대폰) 신호 칸 / 안테나",
+                "answers": ["bars"],
+                "sentence": "I have no ___ in this elevator, so I can't call you."
+            },
+            {
+                "meaning": "(배터리를) 빨리 닳게 하다",
+                "answers": ["drain", "drains"],
+                "sentence": "Watching videos all day really ___ my battery."
+            },
+            {
+                "meaning": "전화를 끊다",
+                "answers": ["hang up", "hung up"],
+                "sentence": "She got upset and ___ on me in the middle of the call."
+            },
+            {
+                "meaning": "진동으로",
+                "answers": ["on vibrate"],
+                "sentence": "Please put your phone ___ during the class."
+            },
+            {
+                "meaning": "부재중 전화",
+                "answers": ["missed call", "missed calls"],
+                "sentence": "I had five ___ from my mom while I was in the shower."
+            },
+            {
+                "meaning": "(메시지를) 전달하다",
+                "answers": ["forward", "forwarded"],
+                "sentence": "I ___ you the message she sent me this morning."
+            }
+        ]
+    },
+
+    {
+        "title": "Gym & Working Out 🏋️",
+        "date": "2027-01-04",
+        "questions": [
+            {
+                "meaning": "헬스장에 가다 / 운동하러 가다",
+                "answers": ["hit the gym"],
+                "sentence": "I try to ___ before work every morning."
+            },
+            {
+                "meaning": "운동하다",
+                "answers": ["work out", "working out"],
+                "sentence": "I've been ___ three times a week since January."
+            },
+            {
+                "meaning": "(근육이) 뻐근한 / 알이 배긴",
+                "answers": ["sore"],
+                "sentence": "My legs are so ___ after yesterday's workout."
+            },
+            {
+                "meaning": "준비운동을 하다",
+                "answers": ["warm up"],
+                "sentence": "Always ___ for ten minutes before lifting anything heavy."
+            },
+            {
+                "meaning": "마무리 운동을 하다 / 몸을 식히다",
+                "answers": ["cool down"],
+                "sentence": "Walk slowly for five minutes to ___ after running."
+            },
+            {
+                "meaning": "근육을 다치다 / 근육이 놀라다",
+                "answers": ["pull a muscle", "pulled a muscle"],
+                "sentence": "I ___ in my back while moving the sofa."
+            },
+            {
+                "meaning": "몸이 엉망인 / 체력이 떨어진",
+                "answers": ["out of shape"],
+                "sentence": "I'm so ___ that I got tired after two flights of stairs."
+            },
+            {
+                "meaning": "몸을 만들다 / 건강한 몸이 되다",
+                "answers": ["get in shape"],
+                "sentence": "I really want to ___ before the summer vacation."
+            },
+            {
+                "meaning": "땀을 흘리다",
+                "answers": ["sweat", "sweating"],
+                "sentence": "I was ___ buckets after the spinning class."
+            },
+            {
+                "meaning": "등록하다 / 가입하다",
+                "answers": ["sign up", "signed up"],
+                "sentence": "I finally ___ for a gym near my office."
+            },
+            {
+                "meaning": "(결심을 지키다가) 다시 예전으로 돌아가다 / 작심삼일이 되다",
+                "answers": ["fall off the wagon", "fell off the wagon"],
+                "sentence": "I ___ after just two weeks of going to the gym."
+            },
+            {
+                "meaning": "(몸을) 탄탄하게 만들다",
+                "answers": ["tone up"],
+                "sentence": "I'm doing push-ups every day to ___ my arms."
+            },
+            {
+                "meaning": "숨이 찬",
+                "answers": ["out of breath"],
+                "sentence": "I was completely ___ after running up the hill."
+            },
+            {
+                "meaning": "(운동할 때 옆에서) 보조해 주다",
+                "answers": ["spot"],
+                "sentence": "Can you ___ me while I do this bench press?"
+            },
+            {
+                "meaning": "꾸준한",
+                "answers": ["consistent"],
+                "sentence": "The key is to stay ___, not to train hard once in a while."
+            }
+        ]
+    },
+
+    {
+        "title": "Hair Salon & Beauty 💇",
+        "date": "2027-01-11",
+        "questions": [
+            {
+                "meaning": "(머리끝을) 살짝 다듬다",
+                "answers": ["trim"],
+                "sentence": "Just a ___, please. I want to keep the length."
+            },
+            {
+                "meaning": "앞머리",
+                "answers": ["bangs"],
+                "sentence": "I'm thinking of getting ___ to cover my forehead."
+            },
+            {
+                "meaning": "염색하다",
+                "answers": ["dye", "dyed"],
+                "sentence": "She ___ her hair dark brown before starting her new job."
+            },
+            {
+                "meaning": "(새로 자라 나온) 머리 뿌리",
+                "answers": ["roots"],
+                "sentence": "My ___ are showing, so I need to dye my hair again."
+            },
+            {
+                "meaning": "갈라진 머리끝 / 상한 머리끝",
+                "answers": ["split ends"],
+                "sentence": "Cutting off the ___ will make your hair look healthier."
+            },
+            {
+                "meaning": "숱을 치다",
+                "answers": ["thin out"],
+                "sentence": "Could you ___ my hair a little? It's too thick and heavy."
+            },
+            {
+                "meaning": "(머리가) 부스스한",
+                "answers": ["frizzy"],
+                "sentence": "My hair gets so ___ when it's humid."
+            },
+            {
+                "meaning": "가르마를 타다",
+                "answers": ["part"],
+                "sentence": "I usually ___ my hair on the left side."
+            },
+            {
+                "meaning": "머리가 마음대로 안 되는 날",
+                "answers": ["bad hair day"],
+                "sentence": "I'm having a ___, so I'm wearing a hat today."
+            },
+            {
+                "meaning": "(머리를) 기르다",
+                "answers": ["grow out", "growing out"],
+                "sentence": "I'm ___ my hair, so please don't cut too much."
+            },
+            {
+                "meaning": "미용사",
+                "answers": ["hairdresser"],
+                "sentence": "My ___ always knows exactly what I want."
+            },
+            {
+                "meaning": "예약 없이 온 손님",
+                "answers": ["walk-in", "walk-ins"],
+                "sentence": "Sorry, we don't take ___ on weekends."
+            },
+            {
+                "meaning": "비듬",
+                "answers": ["dandruff"],
+                "sentence": "This shampoo is supposed to help with ___."
+            },
+            {
+                "meaning": "(색이) 바래다 / 빠지다",
+                "answers": ["fade", "faded"],
+                "sentence": "My pink hair color ___ after just two weeks."
+            },
+            {
+                "meaning": "(피부에) 뭔가 나다 / 뒤집어지다",
+                "answers": ["break out", "broke out"],
+                "sentence": "My skin ___ after I tried a new face cream."
+            }
+        ]
+    },
+
+    {
+        "title": "Year-End Tax Settlement 🧾",
+        "date": "2027-01-18",
+        "questions": [
+            {
+                "meaning": "연말정산",
+                "answers": ["year-end tax settlement"],
+                "sentence": "I'm busy collecting documents for my ___."
+            },
+            {
+                "meaning": "세금 환급",
+                "answers": ["tax refund"],
+                "sentence": "I got a big ___ this year, so I'm treating myself."
+            },
+            {
+                "meaning": "공제",
+                "answers": ["deduction", "deductions"],
+                "sentence": "Medical expenses and donations are eligible for tax ___."
+            },
+            {
+                "meaning": "원천징수하다 / (급여에서) 떼다",
+                "answers": ["withhold", "withheld"],
+                "sentence": "Income tax is ___ from my paycheck every month."
+            },
+            {
+                "meaning": "(돈을) 더 내야 하다 / 빚지다",
+                "answers": ["owe"],
+                "sentence": "This year I actually ___ the government money."
+            },
+            {
+                "meaning": "부양가족",
+                "answers": ["dependent", "dependents"],
+                "sentence": "You can list your parents as ___ if they live with you."
+            },
+            {
+                "meaning": "기부금",
+                "answers": ["donation", "donations"],
+                "sentence": "Keep the records of your ___ to get a deduction."
+            },
+            {
+                "meaning": "(세금을) 신고하다",
+                "answers": ["file", "filed"],
+                "sentence": "I ___ my taxes online in just ten minutes."
+            },
+            {
+                "meaning": "서류 작업",
+                "answers": ["paperwork"],
+                "sentence": "There's so much ___ at the start of every year."
+            },
+            {
+                "meaning": "실수령액",
+                "answers": ["take-home pay"],
+                "sentence": "My ___ is a lot lower than my contract salary."
+            },
+            {
+                "meaning": "소득세율 구간",
+                "answers": ["tax bracket"],
+                "sentence": "My raise pushed me into a higher ___."
+            },
+            {
+                "meaning": "제출하다",
+                "answers": ["submit", "submitted"],
+                "sentence": "I ___ all my documents to HR yesterday."
+            },
+            {
+                "meaning": "의료비",
+                "answers": ["medical expenses"],
+                "sentence": "I saved all my hospital receipts to claim ___."
+            },
+            {
+                "meaning": "연금",
+                "answers": ["pension"],
+                "sentence": "Part of my salary goes into the national ___ every month."
+            },
+            {
+                "meaning": "(서류를) 작성하다",
+                "answers": ["fill out", "filled out"],
+                "sentence": "I ___ the form and sent it to the accounting team."
+            }
+        ]
+    },
+
+    {
+        "title": "Online Shopping & Delivery 📦",
+        "date": "2027-01-25",
+        "questions": [
+            {
+                "meaning": "배송하다 / 발송하다",
+                "answers": ["ship", "shipped"],
+                "sentence": "Your order has been ___ and will arrive tomorrow."
+            },
+            {
+                "meaning": "배송 조회하다 / 추적하다",
+                "answers": ["track", "tracking"],
+                "sentence": "I've been ___ my package all day."
+            },
+            {
+                "meaning": "배송 출발 / 배송 중",
+                "answers": ["out for delivery"],
+                "sentence": "The app says my package is ___ right now."
+            },
+            {
+                "meaning": "택배 / 소포",
+                "answers": ["package"],
+                "sentence": "The courier left the ___ in front of my door."
+            },
+            {
+                "meaning": "반품하다",
+                "answers": ["return", "returned"],
+                "sentence": "I ___ the jacket because it was too small."
+            },
+            {
+                "meaning": "환불받다 / 돈을 돌려받다",
+                "answers": ["get my money back", "got my money back"],
+                "sentence": "It took two weeks, but I finally ___."
+            },
+            {
+                "meaning": "무료 배송",
+                "answers": ["free shipping"],
+                "sentence": "This store offers ___ on orders over 30,000 won."
+            },
+            {
+                "meaning": "(물건이) 빠진 / 누락된",
+                "answers": ["missing"],
+                "sentence": "One item was ___ from my order."
+            },
+            {
+                "meaning": "오배송 (다른 물건)",
+                "answers": ["wrong item"],
+                "sentence": "They sent me the ___, so I have to send it back."
+            },
+            {
+                "meaning": "익일 배송 / 다음 날 배송",
+                "answers": ["next-day delivery"],
+                "sentence": "I paid extra for ___ because I needed it for the trip."
+            },
+            {
+                "meaning": "택배 도둑",
+                "answers": ["porch pirate", "porch pirates"],
+                "sentence": "Someone stole my package. I think it was ___."
+            },
+            {
+                "meaning": "(사지 않고) 둘러보다",
+                "answers": ["browse", "browsing"],
+                "sentence": "I spent an hour ___ but didn't buy anything."
+            },
+            {
+                "meaning": "싸게 잘 산 물건 / 특가",
+                "answers": ["bargain"],
+                "sentence": "This coat was a real ___ at half price."
+            },
+            {
+                "meaning": "사기",
+                "answers": ["scam"],
+                "sentence": "That website looks like a ___. The prices are way too low."
+            },
+            {
+                "meaning": "문 앞 / 현관 앞",
+                "answers": ["doorstep"],
+                "sentence": "I found a box on my ___ when I got home."
+            }
+        ]
+    },
+
+    {
+        "title": "Lunar New Year (Seollal) 🧧",
+        "date": "2027-02-01",
+        "questions": [
+            {
+                "meaning": "설날 / 음력 설",
+                "answers": ["Lunar New Year"],
+                "sentence": "We visit my grandparents every ___."
+            },
+            {
+                "meaning": "세배하다 / 절하다",
+                "answers": ["bow", "bowed"],
+                "sentence": "The kids ___ to their grandparents and wished them good health."
+            },
+            {
+                "meaning": "차례 / 제사",
+                "answers": ["ancestral rites"],
+                "sentence": "My family still holds ___ on the morning of Seollal."
+            },
+            {
+                "meaning": "고향",
+                "answers": ["hometown"],
+                "sentence": "Millions of people travel to their ___ during the holiday."
+            },
+            {
+                "meaning": "교통 체증",
+                "answers": ["traffic jam"],
+                "sentence": "We were stuck in a ___ for seven hours on the highway."
+            },
+            {
+                "meaning": "친척",
+                "answers": ["relatives"],
+                "sentence": "I only see my ___ twice a year."
+            },
+            {
+                "meaning": "잔소리하다",
+                "answers": ["nag", "nagging"],
+                "sentence": "My aunt kept ___ me about getting married."
+            },
+            {
+                "meaning": "떡국",
+                "answers": ["rice cake soup"],
+                "sentence": "In Korea, eating ___ means you're one year older."
+            },
+            {
+                "meaning": "세뱃돈",
+                "answers": ["New Year's money"],
+                "sentence": "The kids counted their ___ after the bows."
+            },
+            {
+                "meaning": "차려입다",
+                "answers": ["dress up", "dressed up"],
+                "sentence": "We all ___ in hanbok for the family photo."
+            },
+            {
+                "meaning": "연휴 / 긴 주말",
+                "answers": ["long weekend"],
+                "sentence": "This year Seollal gives us a five-day ___."
+            },
+            {
+                "meaning": "(기름에) 부치다 / 튀기다",
+                "answers": ["fry", "frying"],
+                "sentence": "My mom spent the whole morning ___ jeon in the kitchen."
+            },
+            {
+                "meaning": "운세",
+                "answers": ["fortune"],
+                "sentence": "I checked my ___ for the new year online."
+            },
+            {
+                "meaning": "번창하는 / 복 많은",
+                "answers": ["prosperous"],
+                "sentence": "Wishing you a happy and ___ new year!"
+            },
+            {
+                "meaning": "시댁 / 처가 (배우자의 가족)",
+                "answers": ["in-laws"],
+                "sentence": "She spends the first day of the holiday with her ___."
+            }
+        ]
+    },
+
+    {
+        "title": "Hotel & Accommodation 🏨",
+        "date": "2027-02-08",
+        "questions": [
+            {
+                "meaning": "빈 방",
+                "answers": ["vacancy", "vacancies"],
+                "sentence": "Sorry, we have no ___ tonight."
+            },
+            {
+                "meaning": "세면도구",
+                "answers": ["toiletries"],
+                "sentence": "I forgot to pack my ___, so I bought some at the convenience store."
+            },
+            {
+                "meaning": "방해하지 마세요",
+                "answers": ["do not disturb"],
+                "sentence": "I hung the ___ sign on the door and slept until noon."
+            },
+            {
+                "meaning": "초과 예약하다",
+                "answers": ["overbook", "overbooked"],
+                "sentence": "The hotel was ___, so they moved us to another one."
+            },
+            {
+                "meaning": "(호텔) 부대 비용",
+                "answers": ["incidentals"],
+                "sentence": "They put a hold on my card for ___."
+            },
+            {
+                "meaning": "모닝콜",
+                "answers": ["wake-up call"],
+                "sentence": "Could I get a ___ at 6 a.m. tomorrow?"
+            },
+            {
+                "meaning": "(기간을) 연장하다",
+                "answers": ["extend", "extended"],
+                "sentence": "We loved the place so much that we ___ our stay by two nights."
+            },
+            {
+                "meaning": "(벽이) 종이처럼 얇은",
+                "answers": ["paper-thin"],
+                "sentence": "The walls were ___, so we could hear everything next door."
+            },
+            {
+                "meaning": "이층 침대",
+                "answers": ["bunk bed"],
+                "sentence": "The kids fought over who would sleep on the top of the ___."
+            },
+            {
+                "meaning": "환불 불가의",
+                "answers": ["non-refundable"],
+                "sentence": "I booked a ___ room because it was cheaper."
+            },
+            {
+                "meaning": "(짐을) 보관하다 / 맡기다",
+                "answers": ["store"],
+                "sentence": "Can we ___ our luggage here until check-in time?"
+            },
+            {
+                "meaning": "객실 요금",
+                "answers": ["room rate"],
+                "sentence": "The ___ goes up a lot during the holidays."
+            },
+            {
+                "meaning": "예약이 꽉 찬",
+                "answers": ["booked up"],
+                "sentence": "Every hotel near the beach was completely ___."
+            },
+            {
+                "meaning": "공용 욕실",
+                "answers": ["shared bathroom"],
+                "sentence": "The room was cheap, but it had a ___."
+            },
+            {
+                "meaning": "금연의",
+                "answers": ["smoke-free"],
+                "sentence": "All rooms in this hotel are ___."
+            }
+        ]
+    },
+
+    {
+        "title": "Public Transportation 🚇",
+        "date": "2027-02-15",
+        "questions": [
+            {
+                "meaning": "(열차를) 갈아타다 / 환승하다",
+                "answers": ["change trains"],
+                "sentence": "You need to ___ at City Hall Station."
+            },
+            {
+                "meaning": "(교통카드를) 충전하다",
+                "answers": ["top up", "topped up"],
+                "sentence": "I ___ my transit card with 10,000 won."
+            },
+            {
+                "meaning": "(교통) 요금",
+                "answers": ["fare"],
+                "sentence": "The bus ___ went up again this year."
+            },
+            {
+                "meaning": "꽉 찬 / 붐비는",
+                "answers": ["packed"],
+                "sentence": "The subway is always ___ in the morning."
+            },
+            {
+                "meaning": "놓치다",
+                "answers": ["miss", "missed"],
+                "sentence": "I ___ the bus by just one minute."
+            },
+            {
+                "meaning": "막차",
+                "answers": ["last train"],
+                "sentence": "The ___ leaves at 11:50 p.m., so let's hurry."
+            },
+            {
+                "meaning": "정류장 / 정거장",
+                "answers": ["stop"],
+                "sentence": "Get off at the next ___ and walk straight."
+            },
+            {
+                "meaning": "노약자석 / 교통약자석",
+                "answers": ["priority seat", "priority seats"],
+                "sentence": "Young people usually don't sit in the ___."
+            },
+            {
+                "meaning": "자리를 양보하다",
+                "answers": ["give up my seat", "gave up my seat"],
+                "sentence": "I ___ to an elderly man with a cane."
+            },
+            {
+                "meaning": "비집고 들어가다",
+                "answers": ["squeeze in", "squeezed in"],
+                "sentence": "I somehow ___ before the doors closed."
+            },
+            {
+                "meaning": "깜빡 졸다",
+                "answers": ["doze off", "dozed off"],
+                "sentence": "I ___ on the subway and passed my station."
+            },
+            {
+                "meaning": "급행",
+                "answers": ["express"],
+                "sentence": "Take the ___ train. It skips the small stations."
+            },
+            {
+                "meaning": "통근 / 출퇴근 (길)",
+                "answers": ["commute"],
+                "sentence": "My ___ takes about an hour each way."
+            },
+            {
+                "meaning": "(일정보다) 늦어지다 / 지연되다",
+                "answers": ["run late", "running late"],
+                "sentence": "The bus is ___ because of the snow."
+            },
+            {
+                "meaning": "개찰구",
+                "answers": ["turnstile"],
+                "sentence": "My card didn't work at the ___, so I had to tap it again."
+            }
+        ]
+    },
+
+    {
+        "title": "Pets & Animals 🐶",
+        "date": "2027-02-22",
+        "questions": [
+            {
+                "meaning": "입양하다",
+                "answers": ["adopt", "adopted"],
+                "sentence": "We ___ a cat from an animal shelter last year."
+            },
+            {
+                "meaning": "털이 빠지다",
+                "answers": ["shed", "sheds"],
+                "sentence": "My dog ___ so much every spring."
+            },
+            {
+                "meaning": "중성화하다",
+                "answers": ["neuter", "neutered"],
+                "sentence": "Is your cat ___ yet?"
+            },
+            {
+                "meaning": "개를 산책시키다",
+                "answers": ["walk the dog"],
+                "sentence": "It's your turn to ___ tonight."
+            },
+            {
+                "meaning": "(개) 목줄",
+                "answers": ["leash"],
+                "sentence": "Please keep your dog on a ___ in the park."
+            },
+            {
+                "meaning": "예방접종 (주사)",
+                "answers": ["shots"],
+                "sentence": "My puppy needs to get his ___ next week."
+            },
+            {
+                "meaning": "짖다",
+                "answers": ["bark", "barking"],
+                "sentence": "The dog next door keeps ___ at night."
+            },
+            {
+                "meaning": "배변 훈련을 시키다",
+                "answers": ["potty-train", "potty-trained"],
+                "sentence": "Our puppy is finally ___."
+            },
+            {
+                "meaning": "길 잃은 / 떠돌이 (동물)",
+                "answers": ["stray"],
+                "sentence": "We feed a ___ cat that lives near our apartment."
+            },
+            {
+                "meaning": "돌보다 / 봐 주다",
+                "answers": ["look after"],
+                "sentence": "Can you ___ my cat while I'm on vacation?"
+            },
+            {
+                "meaning": "물어뜯다 / 씹다",
+                "answers": ["chew", "chewed"],
+                "sentence": "My puppy ___ my new shoes."
+            },
+            {
+                "meaning": "고양이 화장실",
+                "answers": ["litter box"],
+                "sentence": "Don't forget to clean the ___ every day."
+            },
+            {
+                "meaning": "(동물의) 털",
+                "answers": ["fur"],
+                "sentence": "There's dog ___ all over my black coat."
+            },
+            {
+                "meaning": "(꼬리를) 흔들다",
+                "answers": ["wag", "wags"],
+                "sentence": "He always ___ his tail when I come home."
+            },
+            {
+                "meaning": "(고양이가) 가르랑거리다",
+                "answers": ["purr", "purring"],
+                "sentence": "My cat starts ___ when I pet her."
+            }
+        ]
+    },
+
+    {
+        "title": "Job Hunting & Interviews 👔",
+        "date": "2027-03-01",
+        "questions": [
+            {
+                "meaning": "이력서",
+                "answers": ["resume"],
+                "sentence": "I rewrote my ___ and sent it to five companies."
+            },
+            {
+                "meaning": "자기소개서",
+                "answers": ["cover letter"],
+                "sentence": "Each company wants a different ___."
+            },
+            {
+                "meaning": "지원하다",
+                "answers": ["apply for", "applied for"],
+                "sentence": "I ___ a marketing position last week."
+            },
+            {
+                "meaning": "취직하다 / 일자리를 얻다",
+                "answers": ["land a job", "landed a job"],
+                "sentence": "After six months of searching, she finally ___."
+            },
+            {
+                "meaning": "채용 공고 / 일자리",
+                "answers": ["job opening", "job openings"],
+                "sentence": "There are a lot of ___ in spring."
+            },
+            {
+                "meaning": "자격 요건",
+                "answers": ["qualifications"],
+                "sentence": "Please check the ___ before you apply."
+            },
+            {
+                "meaning": "(서류) 합격하다 / 후보에 오르다",
+                "answers": ["shortlisted"],
+                "sentence": "I got ___ for the second interview!"
+            },
+            {
+                "meaning": "추천인 / 평판 조회",
+                "answers": ["references"],
+                "sentence": "Can you give us two ___ from your previous jobs?"
+            },
+            {
+                "meaning": "채용 제안 / 최종 합격",
+                "answers": ["job offer"],
+                "sentence": "I finally got a ___ from my dream company!"
+            },
+            {
+                "meaning": "협상하다",
+                "answers": ["negotiate"],
+                "sentence": "Don't be afraid to ___ your salary."
+            },
+            {
+                "meaning": "약점 / 단점",
+                "answers": ["weakness"],
+                "sentence": "What would you say is your biggest ___?"
+            },
+            {
+                "meaning": "완벽하게 해내다",
+                "answers": ["nail", "nailed"],
+                "sentence": "I think I totally ___ the interview!"
+            },
+            {
+                "meaning": "불합격 / 거절",
+                "answers": ["rejection"],
+                "sentence": "I got another ___ email today."
+            },
+            {
+                "meaning": "이직 준비 중인 / 쉬고 있는",
+                "answers": ["between jobs"],
+                "sentence": "I'm ___ right now, so I'm studying for a certificate."
+            },
+            {
+                "meaning": "신입의 / 초급의",
+                "answers": ["entry-level"],
+                "sentence": "This is an ___ position, so no experience is needed."
+            }
+        ]
+    },
+
+    {
+        "title": "Company Life Part 3: Meetings & Emails 📧",
+        "date": "2027-03-08",
+        "questions": [
+            {
+                "meaning": "(일정을) 미루다",
+                "answers": ["push back", "pushed back"],
+                "sentence": "The client call has been ___ to Thursday."
+            },
+            {
+                "meaning": "(일정을) 앞당기다",
+                "answers": ["move up", "moved up"],
+                "sentence": "We ___ the launch date by two weeks."
+            },
+            {
+                "meaning": "회의록",
+                "answers": ["minutes"],
+                "sentence": "Who's taking the ___ today?"
+            },
+            {
+                "meaning": "첨부된",
+                "answers": ["attached"],
+                "sentence": "Please check the ___ file and let me know what you think."
+            },
+            {
+                "meaning": "(나중에) 다시 이야기하다",
+                "answers": ["circle back"],
+                "sentence": "Let's ___ to this issue next week."
+            },
+            {
+                "meaning": "촉박하게 / 갑작스럽게",
+                "answers": ["on short notice"],
+                "sentence": "Sorry for asking ___, but can you join the call at 3?"
+            },
+            {
+                "meaning": "미리 알려 줌",
+                "answers": ["heads-up"],
+                "sentence": "Thanks for the ___ about the change in plans."
+            },
+            {
+                "meaning": "(상사에게) 의견을 물어보다",
+                "answers": ["run it by"],
+                "sentence": "Let me ___ my team leader first."
+            },
+            {
+                "meaning": "결재하다 / 승인하다",
+                "answers": ["sign off on", "signed off on"],
+                "sentence": "The director finally ___ the new budget."
+            },
+            {
+                "meaning": "전체 답장",
+                "answers": ["reply all"],
+                "sentence": "Please don't hit ___ just to say thank you."
+            },
+            {
+                "meaning": "해야 할 일 (실행 항목)",
+                "answers": ["action item", "action items"],
+                "sentence": "Let's go over the ___ before we finish."
+            },
+            {
+                "meaning": "~에 관하여",
+                "answers": ["regarding"],
+                "sentence": "I'm writing ___ the invoice from last month."
+            },
+            {
+                "meaning": "일을 시작하다 / 첫발을 떼다",
+                "answers": ["get the ball rolling"],
+                "sentence": "Let's ___ with a quick update from each team."
+            },
+            {
+                "meaning": "질질 끌다",
+                "answers": ["drag on", "dragged on"],
+                "sentence": "The meeting ___ for three hours."
+            },
+            {
+                "meaning": "(이야기를) 꺼내다",
+                "answers": ["bring up", "brought up"],
+                "sentence": "She ___ the pay issue at the end of the meeting."
+            }
+        ]
+    },
+
+    {
+        "title": "Home Repairs & Appliances 🔧",
+        "date": "2027-03-15",
+        "questions": [
+            {
+                "meaning": "(물이) 새다",
+                "answers": ["leak", "leaking"],
+                "sentence": "Water is ___ from the bathroom ceiling."
+            },
+            {
+                "meaning": "(배수구가) 막힌",
+                "answers": ["clogged"],
+                "sentence": "The kitchen drain is ___ again."
+            },
+            {
+                "meaning": "고장 나다",
+                "answers": ["break down", "broke down"],
+                "sentence": "Our washing machine ___ last night."
+            },
+            {
+                "meaning": "수리 기사",
+                "answers": ["repairman"],
+                "sentence": "The ___ is coming to fix the fridge tomorrow."
+            },
+            {
+                "meaning": "교체하다",
+                "answers": ["replace"],
+                "sentence": "We need to ___ the light bulb in the bathroom."
+            },
+            {
+                "meaning": "곰팡이",
+                "answers": ["mold"],
+                "sentence": "There's black ___ growing in the corner of the bathroom."
+            },
+            {
+                "meaning": "외풍이 드는 / 웃풍이 있는",
+                "answers": ["drafty"],
+                "sentence": "Our old apartment is really ___ in winter."
+            },
+            {
+                "meaning": "품질 보증 (기간)",
+                "answers": ["warranty"],
+                "sentence": "The fridge is still under ___, so the repair is free."
+            },
+            {
+                "meaning": "(불빛이) 깜빡거리다",
+                "answers": ["flicker", "flickering"],
+                "sentence": "The light in the hallway keeps ___."
+            },
+            {
+                "meaning": "헐거운 / 느슨한",
+                "answers": ["loose"],
+                "sentence": "This door handle is ___. It might fall off."
+            },
+            {
+                "meaning": "수압",
+                "answers": ["water pressure"],
+                "sentence": "The ___ in the shower is too weak."
+            },
+            {
+                "meaning": "콘센트",
+                "answers": ["outlet"],
+                "sentence": "Is there an ___ near the bed where I can charge my phone?"
+            },
+            {
+                "meaning": "(차단기가) 내려가다",
+                "answers": ["trip", "tripped"],
+                "sentence": "The breaker ___ when I used the microwave and the heater at the same time."
+            },
+            {
+                "meaning": "바닥 난방",
+                "answers": ["floor heating"],
+                "sentence": "I love Korean ___ on cold winter nights."
+            },
+            {
+                "meaning": "(수도관이) 터지다",
+                "answers": ["burst"],
+                "sentence": "The pipes ___ because of the freezing weather."
+            }
+        ]
     }
 ]
