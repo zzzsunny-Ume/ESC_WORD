@@ -225,6 +225,12 @@
 <div id="app">
     <div id="main-screen">
         <h1>💌Daily Mission💌</h1>
+        <!-- 오늘 날짜 세트가 있을 때만 보이는 공지 문구 카드 -->
+        <div id="mission-card" class="widget-card hidden">
+            <div style="font-weight:700; color:#8E8E93; font-size:0.9em; margin-bottom:10px;">📋 오늘의 공지 문구</div>
+            <pre id="mission-text" style="white-space:pre-wrap; word-break:break-word; font-family:inherit; font-size:0.95em; line-height:1.5; margin:0 0 14px 0; padding:14px; background:#F2F2F7; border-radius:14px; user-select:text; -webkit-user-select:text;"></pre>
+            <button id="btn-copy-mission" class="widget-button btn-primary" style="margin-bottom:0;" onclick="copyMissionText()">📋 복사하기</button>
+        </div>
         <div style="position: relative; margin-bottom: 16px;">
             <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); pointer-events:none; line-height:1; font-size:0.85em;">🔍</span>
             <input type="text" id="search-input" placeholder="퀴즈 제목 검색..." oninput="onSearch()" autocomplete="off"
@@ -590,6 +596,54 @@
         document.getElementById('completed-time').innerText = `📅 완성 시각: ${hours}:${minutes}:${seconds}`;
     }
 
+    function getTodayStr() {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    }
+
+    // 오늘 날짜 세트가 있으면 공지 문구 카드 표시 (주제만 바뀜)
+    function renderMissionCard() {
+        const todayStr = getTodayStr();
+        const todayQuiz = [...quizzes].reverse().find(q => q.date === todayStr);
+        const card = document.getElementById('mission-card');
+        if (!todayQuiz) { card.classList.add('hidden'); return; }
+        document.getElementById('mission-text').textContent =
+`💌Monday's Mission : Voca💌
+"${todayQuiz.title}"
+
+✅ Don't forget to screenshot your test result and post it here!
+시험 결과를 스크린샷하여 이 방에 공유해주세요
+✅ You need to get at least 60% right to see the 'Mission Complete' message
+적어도 60퍼센트 이상의 정답을 맞추어야 미션 컴플리트 결과창을 보실 수 있습니다
+✅ This test is also counted as part of the homework.
+해당 단어시험도 숙제 카운팅에 포함됩니다
+
+https://escword.netlify.app/`;
+        card.classList.remove('hidden');
+    }
+
+    async function copyMissionText() {
+        const text = document.getElementById('mission-text').textContent;
+        const btn = document.getElementById('btn-copy-mission');
+        let ok = false;
+        try {
+            await navigator.clipboard.writeText(text);
+            ok = true;
+        } catch (e) {
+            // 클립보드 API가 막힌 환경용 대체 방법
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            ok = document.execCommand('copy');
+            document.body.removeChild(ta);
+        }
+        btn.innerText = ok ? '✅ 복사됨!' : '⚠️ 복사 실패 — 직접 선택해서 복사해주세요';
+        setTimeout(() => { btn.innerText = '📋 복사하기'; }, 1800);
+    }
+
     // 초기 실행: data.json 비동기 로드
     async function init() {
         try {
@@ -600,6 +654,7 @@
             console.error('데이터 로드 실패:', e);
             quizzes = [];
         }
+        renderMissionCard();
         renderQuizList();
     }
     init();
