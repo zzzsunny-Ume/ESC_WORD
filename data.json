@@ -4261,83 +4261,83 @@
     },
 
     {
-        "title": "Life Milestones & Generations 🌱",
-        "date": "2026-12-21",
+        "title": "Christmas & Year-End Expressions 🎄",
+        "date": "2026-12-14",
         "questions": [
             {
-                "meaning": "독립하다 / 집을 나와 살다",
-                "answers": ["move out", "moved out"],
-                "sentence": "She finally ___ of her parents' house after getting her first full-time job."
+                "meaning": "(트리·집을) 장식하다",
+                "answers": ["decorate", "decorated"],
+                "sentence": "We ___ the Christmas tree with lights and ornaments last night."
             },
             {
-                "meaning": "철이 들다 / 성숙해지다",
-                "answers": ["mature", "matured"],
-                "sentence": "He has really ___ a lot since he started living on his own."
+                "meaning": "(양말에 넣는) 작은 크리스마스 선물",
+                "answers": ["stocking stuffer", "stocking stuffers"],
+                "sentence": "Chocolate and lip balm make great ___ for the kids."
             },
             {
-                "meaning": "세대 차이",
-                "answers": ["generation gap"],
-                "sentence": "Sometimes I feel a huge ___ when I talk about pop culture with my parents."
+                "meaning": "마니또 / 비밀 선물 교환",
+                "answers": ["Secret Santa"],
+                "sentence": "Our team is doing ___ this year, and the price limit is $20."
             },
             {
-                "meaning": "은퇴하다",
-                "answers": ["retire", "retired"],
-                "sentence": "My father ___ last year after working at the same company for thirty years."
+                "meaning": "(선물·물건을) 남에게 되돌려 주다 / 재선물하다",
+                "answers": ["regift", "regifted"],
+                "sentence": "She ___ the scented candle she got last year to her coworker."
             },
             {
-                "meaning": "정착하다",
-                "answers": ["settle down"],
-                "sentence": "After traveling the world in his twenties, he decided to ___ in a quiet town."
+                "meaning": "송년회 / 연말 파티",
+                "answers": ["year-end party"],
+                "sentence": "Our company ___ is at a fancy hotel this Friday."
             },
             {
-                "meaning": "사춘기",
-                "answers": ["puberty"],
-                "sentence": "Many teenagers experience sudden mood swings when they go through ___."
+                "meaning": "(연말에) 한 해를 마무리하다",
+                "answers": ["wrap up", "wrapping up"],
+                "sentence": "We're ___ the year with a big dinner with the whole team."
             },
             {
-                "meaning": "성인기 / 어른이 된 시기",
-                "answers": ["adulthood"],
-                "sentence": "Paying your own bills and taxes is a big part of entering ___."
+                "meaning": "새해 결심",
+                "answers": ["resolution"],
+                "sentence": "My New Year's ___ is to go to the gym at least three times a week."
             },
             {
-                "meaning": "자립적인 / 스스로 해내는",
-                "answers": ["self-reliant", "self reliant"],
-                "sentence": "Living abroad for a year taught me how to become much more ___."
+                "meaning": "(축하하며) 새해를 맞이하다",
+                "answers": ["ring in", "rang in"],
+                "sentence": "We ___ the new year with fireworks and champagne."
             },
             {
-                "meaning": "전환점",
-                "answers": ["turning point"],
-                "sentence": "Meeting that mentor was a major ___ in my career."
+                "meaning": "(축하하며) 건배하다",
+                "answers": ["toast", "toasted"],
+                "sentence": "Everyone raised their glasses and ___ to a happy new year."
             },
             {
-                "meaning": "(아이를) 키우다 / 양육하다",
-                "answers": ["raise", "raised"],
-                "sentence": "My grandmother ___ four children all by herself in a small village."
+                "meaning": "(가족과) 명절을 보내러 고향에 가다",
+                "answers": ["head home", "heading home"],
+                "sentence": "I'm ___ for the holidays to see my parents next week."
             },
             {
-                "meaning": "20대 중반의 위기 / 진로 방황기",
-                "answers": ["quarter-life crisis", "quarter life crisis"],
-                "sentence": "A lot of people in their twenties go through a ___ while figuring out their future."
+                "meaning": "(친목) 모임",
+                "answers": ["get-together"],
+                "sentence": "We're having a small holiday ___ at my place on Saturday."
             },
             {
-                "meaning": "중년의",
-                "answers": ["middle-aged", "middle aged"],
-                "sentence": "The fitness class is very popular among ___ people who want to stay active."
+                "meaning": "(성탄) 캐럴을 부르다",
+                "answers": ["carol", "caroling"],
+                "sentence": "The kids went ___ around the neighborhood on Christmas Eve."
             },
             {
-                "meaning": "자라다 / 성장하다",
-                "answers": ["grow up", "grew up"],
-                "sentence": "I ___ in a small coastal town where everyone knew each other."
+                "meaning": "명절 연휴의 우울감",
+                "answers": ["holiday blues"],
+                "sentence": "Spending Christmas alone gave him a bad case of the ___."
             },
             {
-                "meaning": "가정을 꾸리다",
-                "answers": ["start a family", "starting a family"],
-                "sentence": "They want to buy a bigger house before ___."
+                "meaning": "(연말에) 과식하다 / 잔뜩 먹다",
+                "answers": ["pig out", "pigged out"],
+                "sentence": "I totally ___ on turkey and pie at the Christmas dinner."
             },
             {
-                "meaning": "(과거를) 회상하다 / 추억에 잠기다",
-                "answers": ["reminisce", "reminiscing"],
-                "sentence": "We spent the whole evening ___ about our crazy high school memories."
+                "meaning": "새 출발",
+                "answers": ["fresh start"],
+                "sentence": "I'm looking forward to a ___ in the new year."
             }
         ]
     }

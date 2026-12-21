@@ -552,12 +552,17 @@
         }
     }
 
+    // 정답 비교용: 소문자, 하이픈→공백, 둥근 따옴표→일반 따옴표, 연속 공백 정리
+    function normalizeAnswer(s) {
+        return s.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+
     document.getElementById('answer-input').addEventListener('input', function(e) {
         if (isProcessing) return;
-        const userAnswer = e.target.value.trim().toLowerCase();
-        
-        // 수정: .some()을 사용하여 배열 중 하나라도 일치하는지 확인
-        const correctAnswers = currentQuiz.questions[currentQIndex].answers.map(a => a.trim().toLowerCase());
+        const userAnswer = normalizeAnswer(e.target.value);
+
+        // 하이픈(-)과 띄어쓰기는 같은 것으로 처리 (예: year-end = year end)
+        const correctAnswers = currentQuiz.questions[currentQIndex].answers.map(normalizeAnswer);
         if (correctAnswers.includes(userAnswer)) {
             handleAnswerFeedback(true);
         }
