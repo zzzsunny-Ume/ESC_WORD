@@ -4340,5 +4340,87 @@
                 "sentence": "I'm looking forward to a ___ in the new year."
             }
         ]
+    },
+
+    {
+        "title": "Life Milestones & Generations 🌱",
+        "date": "2026-12-21",
+        "questions": [
+            {
+                "meaning": "독립하다 / 집을 나와 살다",
+                "answers": ["move out", "moved out"],
+                "sentence": "She finally ___ of her parents' house after getting her first full-time job."
+            },
+            {
+                "meaning": "철이 들다 / 성숙해지다",
+                "answers": ["mature", "matured"],
+                "sentence": "He has really ___ a lot since he started living on his own."
+            },
+            {
+                "meaning": "세대 차이",
+                "answers": ["generation gap"],
+                "sentence": "Sometimes I feel a huge ___ when I talk about pop culture with my parents."
+            },
+            {
+                "meaning": "은퇴하다",
+                "answers": ["retire", "retired"],
+                "sentence": "My father ___ last year after working at the same company for thirty years."
+            },
+            {
+                "meaning": "정착하다",
+                "answers": ["settle down"],
+                "sentence": "After traveling the world in his twenties, he decided to ___ in a quiet town."
+            },
+            {
+                "meaning": "사춘기",
+                "answers": ["puberty"],
+                "sentence": "Many teenagers experience sudden mood swings when they go through ___."
+            },
+            {
+                "meaning": "성인기 / 어른이 된 시기",
+                "answers": ["adulthood"],
+                "sentence": "Paying your own bills and taxes is a big part of entering ___."
+            },
+            {
+                "meaning": "자립적인 / 스스로 해내는",
+                "answers": ["self-reliant", "self reliant"],
+                "sentence": "Living abroad for a year taught me how to become much more ___."
+            },
+            {
+                "meaning": "전환점",
+                "answers": ["turning point"],
+                "sentence": "Meeting that mentor was a major ___ in my career."
+            },
+            {
+                "meaning": "(아이를) 키우다 / 양육하다",
+                "answers": ["raise", "raised"],
+                "sentence": "My grandmother ___ four children all by herself in a small village."
+            },
+            {
+                "meaning": "20대 중반의 위기 / 진로 방황기",
+                "answers": ["quarter-life crisis", "quarter life crisis"],
+                "sentence": "A lot of people in their twenties go through a ___ while figuring out their future."
+            },
+            {
+                "meaning": "중년의",
+                "answers": ["middle-aged", "middle aged"],
+                "sentence": "The fitness class is very popular among ___ people who want to stay active."
+            },
+            {
+                "meaning": "자라다 / 성장하다",
+                "answers": ["grow up", "grew up"],
+                "sentence": "I ___ in a small coastal town where everyone knew each other."
+            },
+            {
+                "meaning": "가정을 꾸리다",
+                "answers": ["start a family", "starting a family"],
+                "sentence": "They want to buy a bigger house before ___."
+            },
+            {
+                "meaning": "(과거를) 회상하다 / 추억에 잠기다",
+                "answers": ["reminisce", "reminiscing"],
+                "sentence": "We spent the whole evening ___ about our crazy high school memories."
+            }
+        ]
     }
 ]
