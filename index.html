@@ -5,396 +5,442 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#ffffff">
     <title>💌Daily Mission💌</title>
+    <link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" media="print" onload="this.media='all'">
     <style>
-        /* 이모지 크기 약간 축소 (클리핑 방지) */
         @font-face {
-            font-family: 'EmojiSize';
-            src: local('Apple Color Emoji'), local('Segoe UI Emoji'), local('Noto Color Emoji'), local('Segoe UI Symbol');
-            unicode-range: U+1F000-1FFFF, U+1FA00-1FAFF, U+2600-27FF, U+FE0F;
-            size-adjust: 90%;
+            font-family: "Lexend";
+            src: url("fonts/lexend.woff2") format("woff2");
+            font-weight: 100 900;
+            font-display: swap;
+            unicode-range: U+0020-007E, U+00B7, U+2018-201D, U+2026;
         }
 
-        /* iOS 스타일 폰트 및 배경 설정 */
-        * { -webkit-tap-highlight-color: transparent; }
+        /* 톤온톤 팔레트 (ESC_SPEAKING 과 동일): --hue 를 바꾸면 전체 색이 함께 바뀝니다. */
+        :root {
+            --hue: 163;
+            --white: #fff;
+            --tone-2: oklch(0.965 0.010 var(--hue));   /* 옅은 면 */
+            --tone-3: oklch(0.905 0.018 var(--hue));   /* 선, 비활성 */
+            --tone-4: oklch(0.78 0.045 var(--hue));    /* 진행 중, 화살표 */
+            --tone-5: oklch(0.42 0.022 var(--hue));    /* 보조 글자 */
+            --tone-6: oklch(0.47 0.105 var(--hue));    /* 주요 버튼 */
+            --tone-7: oklch(0.39 0.082 var(--hue));    /* 주요 버튼 옆면 */
+            --tone-8: oklch(0.22 0.035 var(--hue));    /* 글자, 어두운 면 */
+            --glow: oklch(0.88 0.165 var(--hue));      /* 어두운 면 위의 강조 */
+            --on-dark: oklch(0.92 0.02 var(--hue));
+            --line-dark: oklch(0.48 0.06 var(--hue) / 0.7);
+            --px: max(20px, env(safe-area-inset-left), env(safe-area-inset-right));
+            --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
         html { -webkit-text-size-adjust: 100%; }
-
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", 'EmojiSize', sans-serif;
-            background-color: #F2F2F7;
-            color: #1C1C1E;
             margin: 0;
-            padding: 20px;
-            padding-left: max(20px, env(safe-area-inset-left));
-            padding-right: max(20px, env(safe-area-inset-right));
-            padding-bottom: max(20px, env(safe-area-inset-bottom));
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            min-height: 100vh;
-            box-sizing: border-box;
+            background: var(--white);
+            color: var(--tone-8);
+            font-family: "Lexend", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+            -webkit-font-smoothing: antialiased;
         }
-
-        #app {
-            width: 100%;
-            max-width: 560px;
-            padding: 20px 0;
-            position: relative;
-        }
-
-        h1, h2, h3 {
-            text-align: center;
-            font-weight: 700;
-            margin-bottom: 24px;
-            line-height: 1.5;
-            padding: 4px 0;
-        }
-        
+        button, input { font: inherit; color: inherit; touch-action: manipulation; }
+        button { cursor: pointer; user-select: none; -webkit-user-select: none; }
+        :focus-visible { outline: 2px solid var(--tone-6); outline-offset: 2px; }
+        svg.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
         .hidden { display: none !important; }
-        
-        /* 공통 위젯 박스 스타일 */
-        .widget-box-base {
-            background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 65%, #F8F8FA 100%);
-            border-radius: 24px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.12), inset 0 -2px 0 rgba(0,0,0,0.01);
-            border: 1px solid rgba(0,0,0,0.03);
-            transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
-            box-sizing: border-box;
-        }
-        .widget-box-base:active {
-            transform: scale(0.97); 
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-            background: #F8F8FA;
-        }
 
-        .widget-card {
-            background: #FFFFFF;
-            border-radius: 24px;
-            padding: 24px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.04);
-            margin-bottom: 16px;
-            position: relative;
-        }
+        #app { max-width: 680px; margin: 0 auto; }
+        .screen { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; padding: max(20px, env(safe-area-inset-top)) var(--px) max(20px, env(safe-area-inset-bottom)); }
 
-        /* 메인 리스트 뷰 */
-        .quiz-item {
-            background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 65%, #F8F8FA 100%);
-            border-radius: 24px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.12), inset 0 -2px 0 rgba(0,0,0,0.01);
-            border: 1px solid rgba(0,0,0,0.03);
-            padding: 24px 20px; 
-            margin-bottom: 16px; 
-            cursor: pointer; 
-            display: flex; 
-            flex-direction: column;
-            gap: 8px;
-        }
-        .quiz-item:active { transform: scale(0.96); box-shadow: 0 4px 10px rgba(0,0,0,0.08); background: #F8F8FA; }
-        .quiz-title { font-weight: 700; font-size: 1.2em; color: #1C1C1E; letter-spacing: -0.3px; }
-        .quiz-date { color: #8E8E93; font-size: 0.9em; font-weight: 500; }
+        /* ---------- 공통 버튼 ---------- */
+        .btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 56px; padding: 14px; border: 0; border-radius: 17px; font-size: 17px; font-weight: 650; transition: transform 0.08s, box-shadow 0.08s; }
+        .btn-primary { background: var(--tone-6); box-shadow: 0 4px 0 var(--tone-7); color: var(--white); }
+        .btn-primary:active { transform: translateY(4px); box-shadow: 0 0 0 var(--tone-7); }
+        .btn-key { background: var(--white); box-shadow: inset 0 0 0 1px var(--tone-3), 0 4px 0 var(--tone-4); }
+        .btn-key:active { transform: translateY(4px); box-shadow: inset 0 0 0 1px var(--tone-3), 0 0 0 var(--tone-4); }
+        .btn-glow { background: var(--glow); color: var(--tone-8); }
+        .btn-outline { background: transparent; box-shadow: inset 0 0 0 1.5px oklch(0.62 0.07 var(--hue)); color: var(--white); }
+        .btn-glow:active, .btn-outline:active, .btn-light:active { transform: scale(0.97); }
+        .btn-light { background: var(--white); color: var(--tone-8); }
+        .btn:disabled { background: var(--tone-2); box-shadow: none; color: var(--tone-4); cursor: default; transform: none; }
+        .btn-group { display: flex; gap: 10px; padding-bottom: 4px; }
 
-        /* 화면 공통 */
-        .question-box { text-align: center; margin: 20px 0; }
-        .meaning { font-size: 1.1em; color: #007AFF; font-weight: 600; margin-bottom: 12px; }
-        .sentence { font-size: 1.6em; font-weight: 700; margin-bottom: 30px; line-height: 1.4; word-break: keep-all; }
-        
-        /* 입력창 */
-        #answer-input { 
-            width: 100%; padding: 18px; font-size: 1.3em; font-weight: 600; text-align: center; 
-            background-color: #F2F2F7; border: 2px solid transparent; border-radius: 18px; 
-            outline: none; box-sizing: border-box; transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
-        }
-        #answer-input:focus { border-color: rgba(0,0,0,0.1); background-color: #FFFFFF; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); }
-        #answer-input:disabled { opacity: 0.6; background-color: #E5E5EA; } 
-        
-        /* 피드백 이모지 */
-        #feedback-emoji {
-            position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%);
-            font-size: 6em; z-index: 10; pointer-events: none;
-            animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-        }
-        @keyframes popIn {
-            0% { transform: translate(-50%, -50%) scale(0.3); opacity: 0; }
-            50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
-            100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
-        }
+        /* ---------- 어두운 카드 ---------- */
+        .dark-card { position: relative; overflow: hidden; border-radius: 24px; background: linear-gradient(150deg, var(--tone-8) 35%, var(--tone-7)); color: var(--white); }
+        .dark-card > :not(.card-clover) { position: relative; }
+        .card-clover { position: absolute; right: -58px; bottom: -66px; width: 250px; height: 250px; fill: var(--glow); opacity: 0.13; pointer-events: none; }
+        .dark-card :focus-visible { outline-color: var(--glow); }
 
-        /* 버튼 터치 최적화 */
-        button, input { touch-action: manipulation; }
+        /* ---------- 홈 ---------- */
+        .brand { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 21px; font-weight: 650; letter-spacing: -0.02em; }
+        .brand svg { width: 28px; height: 28px; margin-left: -3px; fill: var(--tone-6); }
+        .search-box { display: flex; align-items: center; gap: 10px; height: 46px; margin-bottom: 14px; padding: 0 6px 0 16px; border-radius: 14px; background: var(--tone-2); color: var(--tone-5); }
+        .search-box:focus-within { background: var(--white); box-shadow: 0 0 0 2px var(--tone-6); }
+        .search-box input { flex: 1; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--tone-8); font-size: 16px; }
+        .search-box input::placeholder { color: var(--tone-5); opacity: 1; }
+        .icon-btn { display: grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--tone-5); }
+        .icon-btn:active { background: var(--tone-2); }
 
-        /* 공통 위젯 버튼 스타일 */
-        .widget-button {
-            background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 65%, #F8F8FA 100%);
-            border-radius: 20px; box-shadow: 0 6px 16px rgba(0,0,0,0.12), inset 0 -2px 0 rgba(0,0,0,0.01);
-            border: 1px solid rgba(0,0,0,0.03); transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, opacity 0.15s ease;
-            box-sizing: border-box; display: flex; justify-content: center; align-items: center;
-            width: 100%; padding: 18px; font-size: 1.1em; font-weight: 600; cursor: pointer; margin-bottom: 12px; color: #1C1C1E; 
-        }
-        .widget-button:active { transform: scale(0.97); box-shadow: 0 3px 8px rgba(0,0,0,0.08); background: #F8F8FA; }
-        .widget-button:disabled { opacity: 0.5; pointer-events: none; box-shadow: none; }
+        .featured { padding: 20px; margin-bottom: 26px; }
+        .featured-head { display: flex; justify-content: space-between; gap: 12px; color: var(--on-dark); font-size: 14px; }
+        .featured-head b { color: var(--glow); font-weight: 550; }
+        .featured-title { margin: 14px 0 4px; font-size: 25px; font-weight: 650; line-height: 1.25; letter-spacing: -0.025em; }
+        .featured-meta { margin-bottom: 26px; color: var(--on-dark); font-size: 14px; }
+        .featured .btn { min-height: 50px; font-size: 16px; }
 
-        .btn-primary { color: #007AFF; } 
-        .btn-test { color: #FF9500; } 
-        .btn-study { color: #34C759; } 
-        .btn-pass { color: #FF3B30; margin-top: 24px; } 
-        .btn-secondary { color: #48484A; } 
-        .btn-delete { width: auto; padding: 10px 16px; border-radius: 14px; font-size: 0.9em; color: #FF3B30; margin-bottom: 0; } 
-        .btn-load-more { color: #8E8E93; font-size: 1em; margin-top: 10px; background: #E5E5EA; box-shadow: none; border: none; }
+        .list-label { padding-bottom: 4px; color: var(--tone-5); font-size: 14px; font-weight: 500; }
+        .quiz-item { display: flex; align-items: center; gap: 14px; width: 100%; padding: 16px 0; border: 0; border-bottom: 1px solid var(--tone-3); background: transparent; text-align: left; }
+        .quiz-item > .icon { width: 18px; height: 18px; color: var(--tone-4); }
+        .quiz-icon { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 15px; background: oklch(0.94 0.035 var(--hue)); font-size: 22px; line-height: 1; isolation: isolate; transition: transform 0.2s var(--ease); }
+        .quiz-icon span { mix-blend-mode: luminosity; } /* 이모지 색을 배경 톤에 맞춥니다. */
+        .quiz-item:active .quiz-icon { transform: scale(0.9); }
+        .quiz-body { flex: 1; min-width: 0; }
+        .quiz-title { font-size: 17px; font-weight: 600; line-height: 1.3; letter-spacing: -0.015em; overflow-wrap: anywhere; }
+        .quiz-title mark { border-radius: 4px; background: var(--glow); color: inherit; }
+        .quiz-date { margin-top: 4px; color: var(--tone-5); font-size: 13px; }
+        @media (hover: hover) { .quiz-item:hover .quiz-title, .quiz-item:hover > .icon { color: var(--tone-6); } }
+        .empty { padding: 72px 0; color: var(--tone-5); font-size: 15px; text-align: center; }
+        .footer { margin-top: auto; padding-top: 28px; color: var(--tone-5); font-size: 12px; text-align: center; }
 
-        .btn-group { display: flex; gap: 12px; margin-bottom: 12px; }
-        .btn-group .widget-button { margin-bottom: 0; }
+        /* ---------- 상단 바 (선택, 학습, 테스트) ---------- */
+        .top-bar { display: flex; align-items: center; gap: 12px; min-height: 44px; margin-bottom: 18px; }
+        .top-bar .icon-btn { margin-left: -12px; }
+        .top-bar .icon-btn .icon { width: 24px; height: 24px; }
+        .track { display: flex; flex: 1; gap: 3px; }
+        .track i { flex: 1; height: 6px; border-radius: 3px; background: var(--tone-3); transition: background-color 0.3s; }
+        .track i.done { background: var(--tone-6); }
+        .track i.now { background: var(--tone-4); }
+        .count { min-width: 52px; color: var(--tone-5); font-size: 14px; font-weight: 550; font-variant-numeric: tabular-nums; text-align: right; }
 
-        /* 결과 화면 */
-        .result-box { text-align: center; padding: 40px 20px; }
-        .result-quiz-title { font-size: 1.1em; font-weight: 700; color: #8E8E93; letter-spacing: -0.3px; margin-bottom: 10px; }
-        .mission-complete { font-size: 2.2em; font-weight: 800; margin-bottom: 24px; letter-spacing: -0.5px; }
-        .mission-complete.success { color: #34C759; }
-        .mission-complete.fail { color: #FF3B30; }
-        .score-widget { background: #F2F2F7; padding: 20px; border-radius: 18px; margin-bottom: 30px; }
-        .score { font-size: 1.4em; font-weight: 700; margin-bottom: 8px; }
-        .time-taken { font-size: 1.1em; color: #8E8E93; font-weight: 500; }
-        
-        .footer { text-align: center; margin-top: 40px; color: #C7C7CC; font-size: 0.85em; cursor: default; user-select: none; padding: 10px; font-weight: 500; }
+        /* ---------- 모드 선택 ---------- */
+        .mode-card { display: flex; flex: 1; flex-direction: column; max-height: 520px; min-height: 340px; padding: 26px; border-radius: 30px; }
+        .mode-card .card-clover { top: -50px; right: -80px; bottom: auto; width: 330px; height: 330px; }
+        .mode-card h2 { margin: auto 0 8px; padding-top: 40px; font-size: clamp(30px, 9vw, 40px); font-weight: 650; line-height: 1.12; letter-spacing: -0.035em; }
+        .mode-card p { margin: 0 0 28px; color: var(--on-dark); font-size: 15px; }
+        .mode-card .btn + .btn { margin-top: 10px; }
 
-        /* 발음 버튼 */
-        .btn-speak {
-            background: #F2F2F7; border: none; border-radius: 14px;
-            padding: 10px 18px; font-size: 0.95em; font-weight: 600;
-            color: #007AFF; cursor: pointer;
-            transition: background 0.15s, transform 0.1s;
-        }
-        .btn-speak:active { background: #E5E5EA; transform: scale(0.95); }
-        .btn-speak.speaking { background: #007AFF; color: #FFFFFF; }
+        /* ---------- 학습 ---------- */
+        .study-card { display: flex; flex: 1; flex-direction: column; max-height: 560px; min-height: 360px; margin-bottom: 18px; padding: 26px; border-radius: 30px; }
+        .study-card.enter { animation: cardIn 0.32s var(--ease); }
+        .s-meaning { color: var(--on-dark); font-size: 17px; font-weight: 500; line-height: 1.45; word-break: keep-all; }
+        .s-word { margin: auto 0; padding: 20px 0; color: var(--glow); font-size: clamp(34px, 11vw, 52px); font-weight: 650; line-height: 1.1; letter-spacing: -0.035em; overflow-wrap: break-word; }
+        .s-word.long { font-size: clamp(28px, 8vw, 40px); }
+        .s-sentence { padding-top: 18px; border-top: 1px solid var(--line-dark); font-size: 19px; font-weight: 450; line-height: 1.5; }
+        .s-sentence b { color: var(--glow); font-weight: 600; }
+        .speak-row { display: flex; gap: 8px; margin-top: 20px; }
+        .btn-speak { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 16px 0 13px; border: 0; border-radius: 999px; background: oklch(0.42 0.06 var(--hue) / 0.7); font-size: 15px; font-weight: 550; transition: background-color 0.15s, transform 0.1s; }
+        .btn-speak:active { transform: scale(0.95); }
+        .btn-speak.speaking { background: var(--glow); color: var(--tone-8); }
 
-        /* ── 소형 폰 (~ 374px) ── */
-        @media (max-width: 374px) {
-            body { padding: 12px; }
-            #app { padding: 12px 0; }
-            h1 { font-size: 1.35em; }
-            .quiz-item { padding: 18px 14px; }
-            .quiz-title { font-size: 1.05em; }
-            .widget-button { padding: 15px; font-size: 1em; }
-            .widget-card { padding: 18px 16px; }
-            .sentence { font-size: 1.35em; }
-            #s-word { font-size: 2.4em !important; }
-            #answer-input { font-size: 1.15em; padding: 14px; }
-            .mission-complete { font-size: 1.8em; }
-            .btn-speak { padding: 8px 14px; font-size: 0.85em; }
-        }
+        /* ---------- 테스트 ---------- */
+        .q-meaning { margin: 0 0 18px; font-size: clamp(21px, 6vw, 26px); font-weight: 650; line-height: 1.4; letter-spacing: -0.02em; word-break: keep-all; }
+        .q-tray { margin-bottom: 18px; padding: 18px 20px; border-radius: 20px; background: var(--tone-2); font-size: 20px; font-weight: 500; line-height: 2.1; overflow-wrap: anywhere; transition: background-color 0.25s, box-shadow 0.25s; }
+        #answer-input { width: 230px; max-width: 100%; height: 44px; margin: 0 2px; padding: 0 12px; border: 0; border-radius: 12px; outline: 0; background: var(--white); box-shadow: inset 0 0 0 1px var(--tone-4); color: var(--tone-6); font-size: 20px; font-weight: 600; line-height: 1.3; text-align: center; vertical-align: middle; }
+        #answer-input:focus { box-shadow: inset 0 0 0 2px var(--tone-6); }
+        .is-correct .q-tray { background: oklch(0.90 0.09 var(--hue)); box-shadow: inset 0 0 0 2px var(--tone-6); }
+        .is-wrong .q-tray { background: var(--tone-8); color: var(--white); }
+        .is-wrong #answer-input { background: var(--glow); box-shadow: none; color: var(--tone-8); }
+        .q-status { min-height: 24px; margin-bottom: 14px; color: var(--tone-5); font-size: 15px; font-weight: 500; }
+        .is-correct .q-status, .is-wrong .q-status { color: var(--tone-8); font-weight: 650; }
+        .is-correct #btn-pass, .is-wrong #btn-pass { visibility: hidden; }
 
-        /* ── 태블릿 (768px ~) ── */
-        @media (min-width: 768px) {
-            body { padding: 36px 40px; }
-            #app { max-width: 680px; padding: 28px 0; }
-            h1 { font-size: 2.1em; margin-bottom: 28px; }
-            h2 { font-size: 1.15em; }
-            h3 { font-size: 1.3em; }
-            .quiz-item { padding: 28px 24px; border-radius: 28px; margin-bottom: 18px; }
-            .quiz-title { font-size: 1.35em; }
-            .quiz-date { font-size: 1em; }
-            .widget-card { padding: 32px; border-radius: 28px; margin-bottom: 18px; }
-            .widget-button { padding: 20px; font-size: 1.2em; border-radius: 22px; margin-bottom: 14px; }
-            .btn-group { gap: 16px; margin-bottom: 14px; }
-            .meaning { font-size: 1.25em; }
-            .sentence { font-size: 2em; }
-            #s-word { font-size: 3.6em !important; }
-            #answer-input { font-size: 1.5em; padding: 22px; border-radius: 20px; }
-            .result-box { padding: 52px 28px; }
-            .mission-complete { font-size: 2.8em; }
-            .score { font-size: 1.6em; }
-            .time-taken { font-size: 1.25em; }
-            .btn-speak { padding: 13px 24px; font-size: 1.05em; border-radius: 16px; }
-            #feedback-emoji { font-size: 7em; }
+        /* ---------- 결과 ---------- */
+        .result-wrap { display: flex; flex: 1; flex-direction: column; justify-content: center; align-items: center; padding-bottom: 24px; }
+        .result-card { display: flex; flex-direction: column; width: 100%; max-width: 380px; min-height: min(440px, 62vh); padding: 26px; border-radius: 30px; animation: cardIn 0.6s var(--ease); }
+        .result-card .card-clover { top: -50px; right: -80px; bottom: auto; width: 330px; height: 330px; opacity: 0.16; }
+        .result-brand { font-size: 14px; font-weight: 600; }
+        .result-title { margin: auto 0 18px; padding-top: 40px; color: var(--glow); font-size: clamp(40px, 12vw, 52px); font-weight: 650; line-height: 1.08; letter-spacing: -0.04em; white-space: pre-line; }
+        .result-quiz-title { font-size: 17px; font-weight: 600; line-height: 1.45; }
+        .result-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line-dark); color: var(--on-dark); font-size: 14px; font-variant-numeric: tabular-nums; }
+        /* 실패는 색을 뺀 밝은 카드로 구분합니다. */
+        .result-card.fail { background: var(--tone-2); color: var(--tone-8); }
+        .result-card.fail .result-title { color: var(--tone-8); }
+        .result-card.fail .card-clover { fill: var(--tone-4); opacity: 0.35; }
+        .result-card.fail .result-meta { border-color: var(--tone-3); color: var(--tone-5); }
+
+        /* ---------- 정답 효과 ---------- */
+        #burst { position: fixed; inset: 0; z-index: 20; overflow: hidden; pointer-events: none; }
+        #burst svg { position: absolute; top: 38%; left: 50%; width: var(--size); height: var(--size); fill: var(--tone); animation: burstOut 0.9s cubic-bezier(0.1, 0.8, 0.3, 1) forwards; }
+
+        /* ---------- 안내 시트 ---------- */
+        .sheet-back { position: fixed; inset: 0; z-index: 30; display: flex; justify-content: center; align-items: flex-end; background: oklch(0.22 0.035 var(--hue) / 0.5); animation: fadeIn 0.2s; }
+        .sheet { width: 100%; max-width: 680px; padding: 28px 24px max(24px, env(safe-area-inset-bottom)); border-radius: 28px 28px 0 0; background: var(--tone-8); color: var(--white); animation: sheetIn 0.35s var(--ease); }
+        .sheet :focus-visible { outline-color: var(--glow); }
+        .sheet h2 { margin: 0 0 8px; font-size: 24px; font-weight: 650; letter-spacing: -0.02em; }
+        .sheet p { margin: 0 0 26px; color: var(--on-dark); font-size: 16px; line-height: 1.55; word-break: keep-all; }
+
+        @keyframes cardIn { from { transform: translateY(20px) scale(0.97); opacity: 0; } }
+        @keyframes sheetIn { from { transform: translateY(100%); } }
+        @keyframes fadeIn { from { opacity: 0; } }
+        @keyframes burstOut {
+            from { transform: translate(-50%, -50%) scale(0.3); opacity: 1; }
+            60% { opacity: 1; }
+            to { transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) rotate(var(--turn)); opacity: 0; }
         }
 
-        /* ── 대형 태블릿 / 데스크톱 (1024px ~) ── */
-        @media (min-width: 1024px) {
-            body { padding: 48px 60px; }
-            #app { max-width: 780px; }
-            h1 { font-size: 2.4em; }
-            .quiz-item { padding: 32px 28px; }
-            .widget-button { padding: 22px; font-size: 1.25em; }
-            .sentence { font-size: 2.2em; }
-            #s-word { font-size: 4em !important; }
-            #answer-input { font-size: 1.6em; padding: 24px; }
+        @media (min-width: 500px) { :root { --px: 32px; } .screen { padding-top: 36px; } }
+        @media (max-height: 640px) {
+            .study-card { min-height: 0; padding: 20px; }
+            .s-word { padding: 12px 0; font-size: 32px; }
+            .s-sentence { font-size: 17px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+            #burst { display: none; }
         }
     </style>
 </head>
 <body>
 
+<!-- 공용 심볼 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+        <path id="leaf" d="M12 11.6C7.4 9.4 6.4 3.9 9.3 3c1.4-.4 2.5.6 2.7 1.7.2-1.1 1.3-2.1 2.7-1.7 2.9.9 1.9 6.4-2.7 8.6Z"/>
+        <symbol id="clover" viewBox="0 0 24 24">
+            <g transform="rotate(45 12 12)">
+                <use href="#leaf"/>
+                <use href="#leaf" transform="rotate(90 12 12)"/>
+                <use href="#leaf" transform="rotate(180 12 12)"/>
+                <use href="#leaf" transform="rotate(270 12 12)"/>
+            </g>
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+        <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+        <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+        <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4ZM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></symbol>
+    </defs>
+</svg>
+
 <div id="app">
-    <div id="main-screen">
-        <h1>💌Daily Mission💌</h1>
-        <div style="position: relative; margin-bottom: 16px;">
-            <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); pointer-events:none; line-height:1; font-size:0.85em;">🔍</span>
-            <input type="text" id="search-input" placeholder="퀴즈 제목 검색..." oninput="onSearch()" autocomplete="off"
-                style="width:100%; padding:16px 20px 16px 42px; font-size:1em; font-weight:500; background:#FFFFFF;
-                       border:none; border-radius:20px; box-sizing:border-box; outline:none;
-                       box-shadow:0 4px 12px rgba(0,0,0,0.07);">
-            <button id="btn-search-clear" class="hidden" onclick="clearSearch()"
-                style="position:absolute; right:16px; top:50%; transform:translateY(-50%);
-                       background:none; border:none; font-size:1.1em; cursor:pointer; color:#8E8E93; padding:4px;">✕</button>
+    <main id="main-screen" class="screen">
+        <h1 class="brand"><svg aria-hidden="true"><use href="#clover"/></svg>Daily Mission</h1>
+        <div class="search-box">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input type="text" id="search-input" placeholder="퀴즈 제목 검색" aria-label="퀴즈 제목 검색" autocomplete="off" enterkeyhint="search">
+            <button id="btn-search-clear" class="icon-btn hidden" aria-label="검색어 지우기"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
         </div>
-        <div id="quiz-list"><div class="widget-card" style="text-align:center; color:#8E8E93; font-weight:500; padding: 40px 20px;">⏳ 로딩 중...</div></div>
-        <button id="btn-load-more" class="widget-button btn-load-more hidden" onclick="loadMoreQuizzes()">🔽 더보기</button>
+        <div id="quiz-list"><div class="empty">로딩 중...</div></div>
         <div class="footer">© 2026 Quiz App</div>
-    </div>
+    </main>
 
-    <div id="mode-select-screen" class="hidden">
-        <h2 style="color: #8E8E93; font-size: 1.1em; font-weight: 600;">🤔 무엇을 할까요?</h2>
-        <div class="widget-card" style="text-align: center; padding-top: 30px; padding-bottom: 30px;">
-            <h3 id="selected-quiz-title" style="margin-bottom: 30px; font-size: 1.4em;"></h3>
-            <button class="widget-button btn-study" onclick="startStudyMode()">📖 학습 모드</button>
-            <button class="widget-button btn-test" onclick="startTestMode()">📝 테스트 모드</button>
+    <section id="mode-select-screen" class="screen hidden">
+        <div class="top-bar">
+            <button id="btn-mode-back" class="icon-btn" aria-label="메인으로 돌아가기"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></button>
         </div>
-        <button class="widget-button btn-secondary" onclick="showScreen('main-screen')">🔙 메인으로 돌아가기</button>
-    </div>
+        <div class="dark-card mode-card">
+            <svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>
+            <h2 id="selected-quiz-title"></h2>
+            <p id="selected-quiz-meta"></p>
+            <button id="btn-start-study" class="btn btn-glow">학습 모드</button>
+            <button id="btn-start-test" class="btn btn-outline">테스트 모드</button>
+        </div>
+    </section>
 
-    <div id="study-screen" class="hidden">
-        <h2 id="study-header" style="color: #8E8E93; font-size: 1em; font-weight: 600;">📖 학습 진행 중</h2>
-        <div class="widget-card question-box" style="padding: 40px 20px;">
-            <div id="s-meaning" class="meaning" style="color: #8E8E93;"></div>
-            <div id="s-word" style="font-size: 3em; font-weight: 800; color: #1C1C1E; margin: 15px 0 16px 0;"></div>
-            <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 24px;">
-                <button id="btn-speak-word" class="btn-speak" onclick="speakWord()">🔊 단어</button>
-                <button id="btn-speak-sentence" class="btn-speak" onclick="speakSentence()">🔊 예문</button>
+    <section id="study-screen" class="screen hidden">
+        <div class="top-bar">
+            <button id="btn-study-exit" class="icon-btn" aria-label="학습 종료하기"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+            <div id="study-track" class="track" aria-hidden="true"></div>
+            <div id="study-count" class="count"></div>
+        </div>
+        <div id="study-card" class="dark-card study-card">
+            <svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>
+            <div id="s-meaning" class="s-meaning"></div>
+            <div id="s-word" class="s-word" lang="en"></div>
+            <div id="s-sentence" class="s-sentence" lang="en"></div>
+            <div class="speak-row">
+                <button id="btn-speak-word" class="btn-speak" aria-label="단어 발음 듣기"><svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg>단어</button>
+                <button id="btn-speak-sentence" class="btn-speak" aria-label="예문 발음 듣기"><svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg>예문</button>
             </div>
-            <div id="s-sentence" class="sentence" style="font-size: 1.4em; color: #48484A;"></div>
         </div>
         <div class="btn-group">
-            <button id="btn-study-prev" class="widget-button btn-secondary">⬅️ 이전</button>
-            <button id="btn-study-next" class="widget-button btn-primary">다음 ➡️</button>
+            <button id="btn-study-prev" class="btn btn-key">이전</button>
+            <button id="btn-study-next" class="btn btn-primary">다음</button>
         </div>
-        <button class="widget-button btn-secondary" style="margin-top: 10px;" onclick="showScreen('mode-select-screen')">⏹️ 학습 종료하기</button>
-    </div>
+    </section>
 
-    <div id="quiz-screen" class="hidden">
-        <h2 id="quiz-header" style="color: #8E8E93; font-size: 1em; font-weight: 600;">📝 테스트 진행 중</h2>
-        <div class="widget-card question-box">
-            <div id="feedback-emoji" class="hidden"></div>
-            <div id="q-meaning" class="meaning"></div>
-            <div id="q-sentence" class="sentence"></div>
-            <input type="text" id="answer-input" autocomplete="off" /*placeholder="👉     "*/>
+    <section id="quiz-screen" class="screen hidden">
+        <div class="top-bar">
+            <button id="btn-quiz-exit" class="icon-btn" aria-label="테스트 종료하기"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+            <div id="quiz-track" class="track" aria-hidden="true"></div>
+            <div id="quiz-count" class="count"></div>
         </div>
-        <button id="btn-pass" class="widget-button btn-pass">🤷‍♂️ 모르겠음 (Pass)</button>
-    </div>
+        <p id="q-meaning" class="q-meaning"></p>
+        <div class="q-tray" lang="en"><span id="q-before"></span><input type="text" id="answer-input" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="빈칸에 들어갈 영어"><span id="q-after"></span></div>
+        <div id="q-status" class="q-status" role="status"></div>
+        <button id="btn-pass" class="btn btn-key">모르겠음 (Pass)</button>
+    </section>
 
-    <div id="result-screen" class="hidden">
-        <div class="widget-card result-box">
-            <div id="result-quiz-title" class="result-quiz-title"></div>
-            <div id="result-title" class="mission-complete"></div>
-            <div class="score-widget">
-                <div id="final-score" class="score"></div>
-                <div id="completed-time" class="time-taken"></div>
+    <section id="result-screen" class="screen hidden">
+        <div class="result-wrap">
+            <div id="result-card" class="dark-card result-card">
+                <svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>
+                <div class="result-brand">Daily Mission</div>
+                <div id="result-title" class="result-title"></div>
+                <div id="result-quiz-title" class="result-quiz-title"></div>
+                <div class="result-meta">
+                    <span id="final-score"></span>
+                    <span id="completed-time"></span>
+                </div>
             </div>
-            <button class="widget-button btn-primary" onclick="showScreen('main-screen')">🏠 홈으로 돌아가기</button>
+        </div>
+        <button id="btn-home" class="btn btn-primary">홈으로 돌아가기</button>
+    </section>
+</div>
+
+<div id="burst" aria-hidden="true"></div>
+
+<div id="sheet" class="sheet-back hidden">
+    <div class="sheet" role="alertdialog" aria-modal="true" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+        <h2 id="sheet-title"></h2>
+        <p id="sheet-text"></p>
+        <div class="btn-group">
+            <button id="sheet-close" class="btn btn-outline">닫기</button>
+            <button id="sheet-action" class="btn btn-glow">테스트 시작</button>
         </div>
     </div>
-
 </div>
 
 <script>
+    const $ = id => document.getElementById(id);
+
     let quizzes = [];
-    let currentQuizIndex = -1;
     let currentQuiz = null;
     let currentQIndex = 0;
     let correctCount = 0;
     let isProcessing = false;
-
-    // --- 최적화: 렌더링 제한 ---
-    let displayLimit = 20;
+    let feedbackTimer;      // 정답/오답 표시 후 다음 문제로 넘어가는 타이머
     let searchQuery = '';
+    let homeScroll = 0;     // 홈으로 돌아올 때 보던 위치로 복원
+
+    function el(tag, className, text) {
+        const node = document.createElement(tag);
+        node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+    }
+
+    function icon(name, className = 'icon') {
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('class', className);
+        svg.setAttribute('aria-hidden', 'true');
+        svg.innerHTML = `<use href="#${name}"/>`;
+        return svg;
+    }
 
     function showScreen(screenId) {
-        document.querySelectorAll('#app > div').forEach(div => div.classList.add('hidden'));
-        document.getElementById(screenId).classList.remove('hidden');
-
-        if (screenId === 'main-screen') {
-            displayLimit = 20;
-            renderQuizList();
-        }
+        if (!$('main-screen').classList.contains('hidden')) homeScroll = window.scrollY;
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        document.querySelectorAll('.screen').forEach(screen => screen.classList.toggle('hidden', screen.id !== screenId));
+        window.scrollTo(0, screenId === 'main-screen' ? homeScroll : 0);
     }
 
-    function onSearch() {
-        searchQuery = document.getElementById('search-input').value.trim().toLowerCase();
-        document.getElementById('btn-search-clear').classList.toggle('hidden', searchQuery === '');
-        displayLimit = 20;
+    // "Cafe & Coffee Order ☕" → 제목 / 끝의 이모지로 나눕니다.
+    function splitTitle(title) {
+        const match = title.trim().match(/^(.*?)\s*((?:\p{RI}{2}|\p{Extended_Pictographic}(?:\uFE0F|\p{Emoji_Modifier}|\u200D\p{Extended_Pictographic}\uFE0F?)*)?)$/su);
+        return { name: match[1], emoji: match[2] };
+    }
+
+    const formatDate = date => date.replaceAll('-', '.');
+    const pad = n => String(n).padStart(2, '0');
+
+    // 로컬 기준 YYYY-MM-DD
+    function todayString() {
+        const now = new Date();
+        return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    }
+
+    // --- 홈 ---
+    function setSearch(value) {
+        searchQuery = value.trim().toLowerCase();
+        $('btn-search-clear').classList.toggle('hidden', value === '');
         renderQuizList();
     }
 
-    function clearSearch() {
-        document.getElementById('search-input').value = '';
-        searchQuery = '';
-        document.getElementById('btn-search-clear').classList.add('hidden');
-        displayLimit = 20;
-        renderQuizList();
-    }
-
-    function highlight(text, query) {
-        if (!query) return text;
-        const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        return text.replace(new RegExp(`(${escaped})`, 'gi'), '<mark style="background:#FFD60A; border-radius:4px; padding:0 2px;">$1</mark>');
-    }
+    $('search-input').addEventListener('input', e => setSearch(e.target.value));
+    $('btn-search-clear').addEventListener('click', () => {
+        $('search-input').value = '';
+        setSearch('');
+        $('search-input').focus();
+    });
 
     function renderQuizList() {
-        const listDiv = document.getElementById('quiz-list');
-        listDiv.innerHTML = '';
+        const list = $('quiz-list');
+        const today = todayString();
 
-        if (quizzes.length === 0) {
-            listDiv.innerHTML = '<div class="widget-card" style="text-align:center; color:#8E8E93; font-weight:500;">📭 등록된 퀴즈가 없습니다.</div>';
-            document.getElementById('btn-load-more').classList.add('hidden');
+        // 최신순 정렬 → 미래 날짜 제외(예약 공개) → 검색 필터
+        const opened = [...quizzes].reverse().filter(quiz => quiz.date <= today);
+        const found = opened.filter(quiz => quiz.title.toLowerCase().includes(searchQuery));
+
+        if (found.length === 0) {
+            list.replaceChildren(el('div', 'empty', opened.length ? '검색 결과가 없습니다.' : '등록된 퀴즈가 없습니다.'));
             return;
         }
 
-        // 오늘 날짜 (로컬 기준 YYYY-MM-DD)
-        const today = new Date();
-        const todayStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
-
-        // 최신순 정렬 → 미래 날짜 제외 → 검색 필터
-        const reversed = [...quizzes].map((quiz, i) => ({ quiz, originalIndex: i })).reverse();
-        const filtered = reversed
-            .filter(({ quiz }) => quiz.date <= todayStr)
-            .filter(({ quiz }) => !searchQuery || quiz.title.toLowerCase().includes(searchQuery));
-
-        if (filtered.length === 0) {
-            listDiv.innerHTML = '<div class="widget-card" style="text-align:center; color:#8E8E93; font-weight:500;">🔍 검색 결과가 없습니다.</div>';
-            document.getElementById('btn-load-more').classList.add('hidden');
-            return;
-        }
-
-        const itemsToShow = filtered.slice(0, displayLimit);
-
-        itemsToShow.forEach(({ quiz, originalIndex: index }) => {
-            const item = document.createElement('div');
-            item.className = 'quiz-item';
-            item.innerHTML = `
-                <span class="quiz-title">${highlight(quiz.title, searchQuery)}</span>
-                <span class="quiz-date">📅 ${quiz.date}</span>
-            `;
-            item.onclick = () => openModeSelect(index);
-            listDiv.appendChild(item);
-        });
-
-        // 더보기 버튼 표시 여부 (미래 날짜 제외 + 검색 반영)
-        const totalFiltered = filtered.length;
-
-        if (totalFiltered > displayLimit) {
-            document.getElementById('btn-load-more').classList.remove('hidden');
+        if (searchQuery) {
+            list.replaceChildren(el('div', 'list-label', `퀴즈 ${found.length}개`), ...found.map(createQuizItem));
         } else {
-            document.getElementById('btn-load-more').classList.add('hidden');
+            const [latest, ...rest] = found;
+            list.replaceChildren(createFeatured(latest), el('div', 'list-label', `지난 퀴즈 ${rest.length}개`), ...rest.map(createQuizItem));
         }
     }
 
-    function loadMoreQuizzes() {
-        displayLimit += 20;
-        renderQuizList();
+    function createFeatured(quiz) {
+        const card = el('section', 'dark-card featured');
+        const head = el('div', 'featured-head');
+        head.append(el('b', '', '이번 주 단어'), el('span', '', formatDate(quiz.date)));
+
+        const study = el('button', 'btn btn-glow', '학습');
+        const test = el('button', 'btn btn-outline', '테스트');
+        study.onclick = () => { selectQuiz(quiz); startStudyMode(); };
+        test.onclick = () => { selectQuiz(quiz); startTestMode(); };
+        const buttons = el('div', 'btn-group');
+        buttons.append(study, test);
+
+        card.append(icon('clover', 'card-clover'), head, el('div', 'featured-title', splitTitle(quiz.title).name), el('div', 'featured-meta', `단어 ${quiz.questions.length}개`), buttons);
+        return card;
     }
 
-    function openModeSelect(index) {
-        currentQuizIndex = index;
-        currentQuiz = quizzes[index];
-        document.getElementById('selected-quiz-title').innerText = `"${currentQuiz.title}"`;
-        showScreen('mode-select-screen');
+    function createQuizItem(quiz) {
+        const { name, emoji } = splitTitle(quiz.title);
+        const item = el('button', 'quiz-item');
+
+        const tile = el('span', 'quiz-icon');
+        tile.setAttribute('aria-hidden', 'true');
+        tile.append(el('span', '', emoji));
+
+        const title = el('div', 'quiz-title');
+        const at = searchQuery ? name.toLowerCase().indexOf(searchQuery) : -1;
+        if (at < 0) title.textContent = name;
+        else title.append(name.slice(0, at), el('mark', '', name.slice(at, at + searchQuery.length)), name.slice(at + searchQuery.length));
+
+        const body = el('span', 'quiz-body');
+        body.append(title, el('div', 'quiz-date', `${formatDate(quiz.date)} · 단어 ${quiz.questions.length}개`));
+
+        item.append(tile, body, icon('i-next'));
+        item.onclick = () => { selectQuiz(quiz); showScreen('mode-select-screen'); };
+        return item;
+    }
+
+    function selectQuiz(quiz) {
+        currentQuiz = quiz;
+        $('selected-quiz-title').textContent = splitTitle(quiz.title).name;
+        $('selected-quiz-meta').textContent = `단어 ${quiz.questions.length}개 · ${formatDate(quiz.date)}`;
+    }
+
+    $('btn-mode-back').addEventListener('click', () => showScreen('main-screen'));
+    $('btn-home').addEventListener('click', () => showScreen('main-screen'));
+    $('btn-start-study').addEventListener('click', startStudyMode);
+    $('btn-start-test').addEventListener('click', startTestMode);
+
+    function renderProgress(name) {
+        const total = currentQuiz.questions.length;
+        $(`${name}-count`).textContent = `${currentQIndex + 1} / ${total}`;
+        $(`${name}-track`).replaceChildren(...currentQuiz.questions.map((_, i) =>
+            el('i', i < currentQIndex ? 'done' : i === currentQIndex ? 'now' : '')
+        ));
     }
 
     // --- 학습 모드 로직 ---
@@ -406,29 +452,60 @@
 
     function loadStudyCard() {
         const q = currentQuiz.questions[currentQIndex];
-        document.getElementById('study-header').innerText = `📖 ${currentQuiz.title} (${currentQIndex + 1} / ${currentQuiz.questions.length})`;
-        document.getElementById('s-meaning').innerText = `💡 뜻: ${q.meaning}`;
+        renderProgress('study');
+        $('s-meaning').textContent = q.meaning;
+        $('s-word').textContent = q.answers[0];
+        $('s-word').classList.toggle('long', q.answers[0].length > 14);
 
-        const allAnswers = q.answers[0];
-        document.getElementById('s-word').innerText = allAnswers;
+        // 예문에는 문법에 맞는 마지막 정답을 채웁니다.
+        const [before, after = ''] = q.sentence.split('___');
+        $('s-sentence').replaceChildren(before, el('b', '', q.answers[q.answers.length - 1]), after);
 
-        // 문장 안에는 첫 번째 정답을 대표로 표시
-        const filledSentence = q.sentence.replace(/___/g, `<span style="color: #007AFF; text-decoration: underline;">${q.answers[q.answers.length - 1]}</span>`);
-        document.getElementById('s-sentence').innerHTML = filledSentence;
+        $('btn-study-prev').disabled = currentQIndex === 0;
+        $('btn-study-next').textContent = currentQIndex === currentQuiz.questions.length - 1 ? '학습 완료' : '다음';
 
-        const btnPrev = document.getElementById('btn-study-prev');
-        const btnNext = document.getElementById('btn-study-next');
-        
-        btnPrev.disabled = (currentQIndex === 0);
-        
-        if (currentQIndex === currentQuiz.questions.length - 1) {
-            btnNext.innerHTML = '✅ 학습 완료';
-            btnNext.style.color = '#34C759'; 
-        } else {
-            btnNext.innerHTML = '다음 ➡️';
-            btnNext.style.color = '#1C1C1E'; 
-        }
+        // 카드 등장 효과를 다시 재생합니다.
+        const card = $('study-card');
+        card.classList.remove('enter');
+        void card.offsetWidth;
+        card.classList.add('enter');
     }
+
+    function moveStudy(step) {
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        currentQIndex += step;
+        loadStudyCard();
+    }
+
+    $('btn-study-prev').addEventListener('click', () => { if (currentQIndex > 0) moveStudy(-1); });
+    $('btn-study-next').addEventListener('click', () => {
+        if (currentQIndex < currentQuiz.questions.length - 1) {
+            moveStudy(1);
+        } else {
+            showScreen('mode-select-screen');
+            openSheet('학습 완료!', '모든 단어를 학습했어요. 이제 테스트에 도전해보세요.', startTestMode);
+        }
+    });
+    $('btn-study-exit').addEventListener('click', () => showScreen('mode-select-screen'));
+
+    // --- 안내 시트 ---
+    let sheetAction = null;
+
+    function openSheet(title, text, action = null) {
+        sheetAction = action;
+        $('sheet-title').textContent = title;
+        $('sheet-text').textContent = text;
+        $('sheet-action').classList.toggle('hidden', !action);
+        $('sheet').classList.remove('hidden');
+        (action ? $('sheet-action') : $('sheet-close')).focus({ focusVisible: false });
+    }
+
+    function closeSheet() { $('sheet').classList.add('hidden'); }
+
+    $('sheet-close').addEventListener('click', closeSheet);
+    $('sheet-action').addEventListener('click', () => { closeSheet(); sheetAction(); });
+    $('sheet').addEventListener('click', e => { if (e.target === $('sheet')) closeSheet(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
 
     // --- 발음 듣기 ---
     // 음성 목록 사전 캐싱 (모바일 브라우저는 비동기로 로드됨)
@@ -442,14 +519,13 @@
         loadVoices();
     }
 
-    function speak(text, btnId) {
+    function speak(text, btn) {
         if (!window.speechSynthesis) {
-            alert('카카오 인앱 브라우저에서는 발음 듣기가 지원되지 않습니다. 우측 아래 세 개의 점 버튼을 눌러 다른 브라우저로 열어주세요.');
+            openSheet('발음을 들을 수 없어요', '카카오 인앱 브라우저에서는 발음 듣기가 지원되지 않습니다. 우측 아래 세 개의 점 버튼을 눌러 다른 브라우저로 열어주세요.');
             return;
         }
         window.speechSynthesis.cancel();
 
-        const btn = document.getElementById(btnId);
         const utt = new SpeechSynthesisUtterance(text);
         utt.lang = 'en-US';
         utt.rate = 0.9;
@@ -461,95 +537,70 @@
                       || voices.find(v => v.lang.startsWith('en'));
         if (engVoice) utt.voice = engVoice;
 
-        utt.onstart = () => btn && btn.classList.add('speaking');
-        utt.onend   = () => btn && btn.classList.remove('speaking');
+        utt.onstart = () => btn.classList.add('speaking');
+        utt.onend   = () => btn.classList.remove('speaking');
         utt.onerror = (e) => {
-            btn && btn.classList.remove('speaking');
-            // interrupted는 cancel()에 의한 정상 중단이므로 무시
-            if (e.error && e.error !== 'interrupted') {
-                alert('발음 재생에 실패했습니다.\n카카오톡 내 브라우저보다 Safari나 Chrome으로 열면 더 잘 작동해요.');
+            btn.classList.remove('speaking');
+            // interrupted, canceled 는 cancel()에 의한 정상 중단이므로 무시
+            if (e.error && e.error !== 'interrupted' && e.error !== 'canceled') {
+                openSheet('발음 재생에 실패했어요', '카카오톡 내 브라우저보다 Safari나 Chrome으로 열면 더 잘 작동해요.');
             }
         };
 
         window.speechSynthesis.speak(utt);
     }
 
-    function speakWord() {
-        const word = document.getElementById('s-word').innerText;
-        speak(word, 'btn-speak-word');
-    }
-
-    function speakSentence() {
-        const q = currentQuiz.questions[currentQIndex];
-        const text = q.sentence.replace(/___/g, q.answers[q.answers.length - 1]);
-        speak(text, 'btn-speak-sentence');
-    }
-
-    document.getElementById('btn-study-prev').addEventListener('click', () => {
-        if (currentQIndex > 0) { currentQIndex--; loadStudyCard(); }
-    });
-
-    document.getElementById('btn-study-next').addEventListener('click', () => {
-        if (currentQIndex < currentQuiz.questions.length - 1) {
-            currentQIndex++; loadStudyCard();
-        } else {
-            alert('🎉 모든 단어 학습을 완료했습니다! 이제 테스트에 도전해보세요.');
-            showScreen('mode-select-screen');
-        }
-    });
+    $('btn-speak-word').addEventListener('click', e => speak($('s-word').textContent, e.currentTarget));
+    $('btn-speak-sentence').addEventListener('click', e => speak($('s-sentence').textContent, e.currentTarget));
 
     // --- 테스트 모드 로직 ---
     function startTestMode() {
-        currentQIndex = 0; correctCount = 0; isProcessing = false;
+        currentQIndex = 0;
+        correctCount = 0;
         showScreen('quiz-screen');
         loadQuestion();
     }
 
     function loadQuestion() {
+        isProcessing = false;
+        $('quiz-screen').classList.remove('is-correct', 'is-wrong');
         if (currentQIndex >= currentQuiz.questions.length) { endQuiz(); return; }
+
         const q = currentQuiz.questions[currentQIndex];
-        document.getElementById('quiz-header').innerText = `📝 ${currentQuiz.title} (${currentQIndex + 1} / ${currentQuiz.questions.length})`;
-        document.getElementById('q-meaning').innerText = `💡 ${q.meaning}`;
-        document.getElementById('q-sentence').innerText = q.sentence;
-        
-        const inputEl = document.getElementById('answer-input');
-        inputEl.value = ''; inputEl.disabled = false;
-        setTimeout(() => inputEl.focus(), 10);
+        renderProgress('quiz');
+        $('q-meaning').textContent = q.meaning;
+        const [before, after = ''] = q.sentence.split('___');
+        $('q-before').textContent = before;
+        $('q-after').textContent = after;
+        $('q-status').textContent = '빈칸에 들어갈 영어를 입력하세요';
+
+        const input = $('answer-input');
+        input.value = '';
+        input.readOnly = false;
+        input.focus({ preventScroll: true });
     }
 
     function handleAnswerFeedback(isCorrect) {
         if (isProcessing) return;
         isProcessing = true;
-        const inputEl = document.getElementById('answer-input');
-        const feedbackEl = document.getElementById('feedback-emoji');
-        inputEl.disabled = true; 
-        
+        const input = $('answer-input');
+        input.readOnly = true;
+        $('quiz-screen').classList.add(isCorrect ? 'is-correct' : 'is-wrong');
+
         if (isCorrect) {
-            feedbackEl.innerText = '✅';
             correctCount++;
-            feedbackEl.classList.remove('hidden');
-            setTimeout(() => {
-                feedbackEl.classList.add('hidden');
-                currentQIndex++; isProcessing = false; loadQuestion();
-            }, 500);
+            $('q-status').textContent = '정답이에요!';
+            showBurst();
         } else {
-            feedbackEl.innerText = '❌';
-            feedbackEl.classList.remove('hidden');
-            // 정답 표시
-            // --- 👇 여기를 수정해 주세요! 👇 ---
-            const q = currentQuiz.questions[currentQIndex]; // 이 줄을 새로 추가해 주세요!
-            const answer = q.answers[q.answers.length - 1];
-            // ------------------------------------ 
-            inputEl.value = answer;
-            inputEl.style.color = '#FF3B30';
-            inputEl.style.fontStyle = 'italic';
-            setTimeout(() => {
-                feedbackEl.classList.add('hidden');
-                inputEl.style.color = '';
-                inputEl.style.fontStyle = '';
-                currentQIndex++; isProcessing = false; loadQuestion();
-            }, 1800);
+            const { answers } = currentQuiz.questions[currentQIndex];
+            input.value = answers[answers.length - 1];
+            $('q-status').textContent = '정답을 확인하세요';
         }
+
+        feedbackTimer = setTimeout(() => {
+            currentQIndex++;
+            loadQuestion();
+        }, isCorrect ? 600 : 1800);
     }
 
     // 정답 비교용: 소문자, 하이픈→공백, 둥근 따옴표→일반 따옴표, 연속 공백 정리
@@ -557,37 +608,46 @@
         return s.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
     }
 
-    document.getElementById('answer-input').addEventListener('input', function(e) {
+    // 정답을 입력하는 즉시 맞은 것으로 처리합니다.
+    $('answer-input').addEventListener('input', e => {
         if (isProcessing) return;
-        const userAnswer = normalizeAnswer(e.target.value);
-
-        // 하이픈(-)과 띄어쓰기는 같은 것으로 처리 (예: year-end = year end)
-        const correctAnswers = currentQuiz.questions[currentQIndex].answers.map(normalizeAnswer);
-        if (correctAnswers.includes(userAnswer)) {
-            handleAnswerFeedback(true);
-        }
+        const answers = currentQuiz.questions[currentQIndex].answers.map(normalizeAnswer);
+        if (answers.includes(normalizeAnswer(e.target.value))) handleAnswerFeedback(true);
     });
 
-    document.getElementById('btn-pass').addEventListener('click', () => { handleAnswerFeedback(false); });
+    $('btn-pass').addEventListener('click', () => handleAnswerFeedback(false));
+    $('btn-quiz-exit').addEventListener('click', () => {
+        clearTimeout(feedbackTimer);
+        showScreen('mode-select-screen');
+    });
+
+    // 같은 색조의 클로버 조각이 퍼지는 정답 효과
+    function showBurst() {
+        const tones = ['--tone-4', '--tone-6', '--tone-7', '--glow'];
+        for (let i = 0; i < 14; i++) {
+            const leaf = icon('clover', '');
+            leaf.style.setProperty('--tone', `var(${tones[i % tones.length]})`);
+            leaf.style.setProperty('--size', `${16 + Math.random() * 26}px`);
+            leaf.style.setProperty('--tx', `${(Math.random() - 0.5) * 340}px`);
+            leaf.style.setProperty('--ty', `${(Math.random() - 0.5) * 340}px`);
+            leaf.style.setProperty('--turn', `${(Math.random() - 0.5) * 240}deg`);
+            $('burst').append(leaf);
+            setTimeout(() => leaf.remove(), 1000);
+        }
+    }
 
     function endQuiz() {
-        showScreen('result-screen');
         const total = currentQuiz.questions.length;
         const passed = (correctCount / total) >= 0.6;
-
-        document.getElementById('result-quiz-title').innerText = currentQuiz.title;
-
-        const titleEl = document.getElementById('result-title');
-        titleEl.className = `mission-complete ${passed ? 'success' : 'fail'}`;
-        titleEl.innerText = passed ? '🎉 미션 컴플리트! 🏆' : '😢 미션 실패...';
-
-        document.getElementById('final-score').innerText = `🎯 총 ${total}문제 중 ${correctCount}개 정답`;
-
         const now = new Date();
-        const hours = String(now.getHours()).padStart(2, '0');
-        const minutes = String(now.getMinutes()).padStart(2, '0');
-        const seconds = String(now.getSeconds()).padStart(2, '0');
-        document.getElementById('completed-time').innerText = `📅 완성 시각: ${hours}:${minutes}:${seconds}`;
+
+        $('answer-input').blur();
+        $('result-card').classList.toggle('fail', !passed);
+        $('result-title').textContent = passed ? 'Mission\nComplete!' : '미션 실패';
+        $('result-quiz-title').textContent = splitTitle(currentQuiz.title).name;
+        $('final-score').textContent = `${total}문제 중 ${correctCount}개 정답`;
+        $('completed-time').textContent = `${formatDate(todayString())} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+        showScreen('result-screen');
     }
 
     // 초기 실행: data.json 비동기 로드
