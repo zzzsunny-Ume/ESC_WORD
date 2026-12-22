@@ -143,13 +143,14 @@
         .quiz-header .icon-btn { margin-left: -12px; }
         #quiz-name { flex: 1; overflow: hidden; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
         #quiz-count { min-width: 44px; font-variant-numeric: tabular-nums; text-align: right; }
-        .question-box { position: relative; margin-bottom: 14px; padding: 22px 20px 20px; border-radius: 24px; background: var(--white); box-shadow: 0 8px 24px oklch(0.22 0.035 var(--hue) / 0.06); text-align: center; }
+        /* 문장이 한 줄에 길게 들어가도록 좌우 여백을 좁게 둡니다. */
+        .question-box { position: relative; margin: 0 -8px 14px; padding: 22px 12px 14px; border-radius: 24px; background: var(--white); box-shadow: 0 8px 24px oklch(0.22 0.035 var(--hue) / 0.06); text-align: center; }
         .meaning { margin-bottom: 8px; color: var(--tone-6); font-size: 18px; font-weight: 600; line-height: 1.4; word-break: keep-all; }
-        .sentence { margin-bottom: 20px; font-size: 25.6px; font-weight: 700; line-height: 1.38; overflow-wrap: break-word; text-wrap: balance; }
+        .sentence { margin-bottom: 20px; font-size: 25.6px; font-weight: 700; line-height: 1.38; letter-spacing: -0.02em; overflow-wrap: break-word; }
         #answer-input { width: 100%; padding: 16px; border: 2px solid transparent; border-radius: 18px; outline: none; background: var(--tone-2); font-size: 21px; font-weight: 600; text-align: center; transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s; }
         #answer-input:focus { border-color: var(--tone-4); background: var(--white); box-shadow: 0 4px 12px oklch(0.22 0.035 var(--hue) / 0.1); }
         #answer-input.answer { color: var(--tone-6); font-style: italic; }
-        .btn-pass { min-height: 54px; border-radius: 20px; background: var(--white); box-shadow: 0 6px 16px oklch(0.22 0.035 var(--hue) / 0.1); color: var(--tone-7); }
+        .btn-pass { width: auto; min-height: 54px; margin: 0 -8px; border-radius: 20px; background: var(--white); box-shadow: 0 6px 16px oklch(0.22 0.035 var(--hue) / 0.1); color: var(--tone-7); }
         .btn-pass:active { transform: scale(0.97); }
         #feedback-mark { position: absolute; top: 40%; left: 50%; z-index: 10; display: grid; place-items: center; width: 100px; height: 100px; border-radius: 28px; background: var(--tone-6); color: var(--white); pointer-events: none; transform: translate(-50%, -50%); animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
         #feedback-mark.wrong { background: var(--tone-8); color: var(--glow); }
