@@ -51,6 +51,10 @@
 "할머니",
 "ah-BWEH-lah"
 ],
+"abuelos": [
+"조부모",
+"ah-BWEH-lohs"
+],
 "acaba": [
 "끝난다",
 "ah-KAH-bah"
@@ -135,6 +139,10 @@
 "나는 양념했다",
 "ah-doh-BEH"
 ],
+"adolescencia": [
+"사춘기, 청소년기",
+"ah-doh-les-THEN-thyah"
+],
 "aduana": [
 "세관",
 "ah-DWAH-nah"
@@ -174,6 +182,10 @@
 "aguante": [
 "인내, 주량",
 "ah-GWAN-teh"
+],
+"aguinaldo": [
+"연말 팁, 연말 선물 돈",
+"ah-gee-NAHL-doh"
 ],
 "agujeros": [
 "구멍들",
@@ -427,9 +439,17 @@
 "배운다",
 "ah-PREN-deh"
 ],
+"aprender": [
+"배우다",
+"ah-pren-DER"
+],
 "apretarnos": [
 "조이다 (apretarse el cinturón)",
 "ah-preh-TAR-nohs"
+],
+"aprobar": [
+"합격하다",
+"ah-proh-BAR"
 ],
 "aprobé": [
 "나는 합격했다",
@@ -554,6 +574,10 @@
 "aterrice": [
 "착륙하다 (접속법)",
 "ah-teh-RREE-seh"
+],
+"atiborré": [
+"(내가) 잔뜩 먹었다",
+"ah-tee-boh-RREH"
 ],
 "atienden": [
 "응대한다",
@@ -891,6 +915,10 @@
 "팔들",
 "BRAH-sohs"
 ],
+"brecha": [
+"틈, 격차",
+"BREH-chah"
+],
 "brevedad": [
 "신속함",
 "breh-beh-DAHD"
@@ -998,6 +1026,10 @@
 "café": [
 "커피, 카페",
 "kah-FEH"
+],
+"cafés": [
+"커피 (여러 잔)",
+"kah-FEHS"
 ],
 "caja": [
 "계산대, 상자",
@@ -1123,6 +1155,10 @@
 "트럭",
 "kah-mee-OHN"
 ],
+"canas": [
+"흰머리",
+"KAH-nahs"
+],
 "cancelaron": [
 "취소했다",
 "kahn-seh-LAH-rohn"
@@ -1143,9 +1179,17 @@
 "노래한다",
 "KAHN-tah"
 ],
+"cantan": [
+"(그들이) 노래하다",
+"KAHN-tahn"
+],
 "capricho": [
 "충동적 사치",
 "kah-PREE-choh"
+],
+"capuchino": [
+"카푸치노",
+"kah-poo-CHEE-noh"
 ],
 "cara": [
 "얼굴, 비싼",
@@ -1199,6 +1243,10 @@
 "폴더",
 "kar-PEH-tah"
 ],
+"carrera": [
+"(대학) 전공 과정",
+"kah-RREH-rah"
+],
 "carril": [
 "차선",
 "kah-RREEL"
@@ -1222,6 +1270,10 @@
 "cartílago": [
 "연골",
 "kar-TEE-lah-goh"
+],
+"cartón": [
+"종이, 판지",
+"kar-TOHN"
 ],
 "carísimo": [
 "아주 비싼",
@@ -1291,6 +1343,10 @@
 "저녁 식사",
 "SEH-nah"
 ],
+"cenamos": [
+"(우리가) 저녁을 먹다",
+"theh-NAH-mohs"
+],
 "cenar": [
 "저녁 먹다",
 "seh-NAR"
@@ -1338,6 +1394,10 @@
 "cervezas": [
 "맥주들",
 "ser-BEH-sahs"
+],
+"cesta": [
+"바구니",
+"THES-tah"
 ],
 "chafado": [
 "실망한",
@@ -1443,6 +1503,10 @@
 "다섯",
 "SEEN-koh"
 ],
+"cincuenta": [
+"50",
+"theen-KWEN-tah"
+],
 "cinta": [
 "러닝머신",
 "SEEN-tah"
@@ -1539,6 +1603,10 @@
 "나는 요리한다",
 "koh-SEE-noh"
 ],
+"codos": [
+"팔꿈치",
+"KOH-dohs"
+],
 "coge": [
 "잡아라, 타라",
 "KOH-heh"
@@ -1594,6 +1662,10 @@
 "come": [
 "먹는다",
 "KOH-meh"
+],
+"comemos": [
+"(우리가) 먹다",
+"koh-MEH-mohs"
 ],
 "comen": [
 "먹는다",
@@ -1655,9 +1727,17 @@
 "동료들",
 "kom-pah-NYEH-rohs"
 ],
+"completa": [
+"완전한 (jornada completa: 풀타임)",
+"kohm-PLEH-tah"
+],
 "compra": [
 "장보기, 구매",
 "KOM-prah"
+],
+"compramos": [
+"(우리가) 사다",
+"kohm-PRAH-mohs"
 ],
 "comprar": [
 "사다",
@@ -1698,6 +1778,10 @@
 "compré": [
 "나는 샀다",
 "kom-PREH"
+],
+"compró": [
+"샀다",
+"kohm-PROH"
 ],
 "compulsar": [
 "공증하다",
@@ -1887,6 +1971,10 @@
 "사본",
 "KOH-pee-ah"
 ],
+"copiar": [
+"베끼다",
+"koh-PYAR"
+],
 "corazonada": [
 "예감",
 "koh-rah-soh-NAH-dah"
@@ -1979,6 +2067,10 @@
 "수다쟁이",
 "koh-TEE-yah"
 ],
+"crecido": [
+"자란",
+"kreh-THEE-doh"
+],
 "cree": [
 "믿는다",
 "KREH-eh"
@@ -1995,9 +2087,17 @@
 "잘난 척하는",
 "kreh-EE-doh"
 ],
+"criar": [
+"키우다",
+"kree-AR"
+],
 "crimen": [
 "범죄",
 "KREE-men"
+],
+"crisis": [
+"위기",
+"KREE-sees"
 ],
 "cristales": [
 "렌즈, 유리",
@@ -2010,6 +2110,10 @@
 "crossfit": [
 "크로스핏",
 "KROHS-feet"
+],
+"cruasán": [
+"크루아상",
+"krwah-SAHN"
 ],
 "cruda": [
 "날것의",
@@ -2099,6 +2203,10 @@
 "조심",
 "kwee-DAH-doh"
 ],
+"cumple": [
+"채우다, (나이를) 맞다",
+"KOOM-pleh"
+],
 "cumpleaños": [
 "생일",
 "koom-pleh-AH-nyohs"
@@ -2130,6 +2238,10 @@
 "cómete": [
 "먹어라",
 "KOH-meh-teh"
+],
+"cómo": [
+"얼마나, 어떻게",
+"KOH-moh"
 ],
 "d": [
 "D (비타민 D)",
@@ -2190,6 +2302,10 @@
 "deben": [
 "~해야 한다 (3인칭 복수)",
 "DEH-ben"
+],
+"deberes": [
+"숙제",
+"deh-BEH-rehs"
 ],
 "debo": [
 "나는 빚지고 있다, ~해야 한다",
@@ -2303,6 +2419,10 @@
 "너무",
 "deh-mah-see-AH-doh"
 ],
+"demasiados": [
+"너무 많은",
+"deh-mah-SYAH-dohs"
+],
 "dentro": [
 "안에",
 "DEN-troh"
@@ -2362,6 +2482,10 @@
 "desatasque": [
 "배수구 뚫기",
 "des-ah-TAHS-keh"
+],
+"descafeinado": [
+"디카페인의",
+"des-kah-fay-NAH-doh"
 ],
 "descargó": [
 "(배터리가) 나갔다",
@@ -2539,6 +2663,10 @@
 "열",
 "dee-ES"
 ],
+"difícil": [
+"어려운",
+"dee-FEE-theel"
+],
 "digestión": [
 "소화",
 "dee-hes-tee-OHN"
@@ -2554,6 +2682,10 @@
 "dimisión": [
 "사직",
 "dee-mee-see-OHN"
+],
+"dimos": [
+"(우리가) 주었다",
+"DEE-mohs"
 ],
 "dinero": [
 "돈",
@@ -2731,6 +2863,10 @@
 "~하는 성향 (echada para adelante)",
 "eh-CHAH-dah"
 ],
+"echado": [
+"던진 (echar raíces: 뿌리내리다)",
+"eh-CHAH-doh"
+],
 "echamos": [
 "우리는 던진다, 한다",
 "eh-CHAH-mohs"
@@ -2738,6 +2874,10 @@
 "echaron": [
 "쫓아냈다, 해고했다",
 "eh-CHAH-rohn"
+],
+"echas": [
+"(네가) 넣다",
+"EH-chahs"
 ],
 "eches": [
 "넣다 (접속법)",
@@ -2758,6 +2898,14 @@
 "economía": [
 "경제",
 "eh-koh-noh-MEE-ah"
+],
+"económicas": [
+"경제학",
+"eh-koh-NOH-mee-kahs"
+],
+"edad": [
+"나이",
+"eh-DAHD"
 ],
 "edificio": [
 "건물",
@@ -2946,6 +3094,10 @@
 "enferma": [
 "아픈 (여성)",
 "en-FER-mah"
+],
+"enfermo": [
+"아픈",
+"en-FER-moh"
 ],
 "enfurruñó": [
 "삐졌다",
@@ -3155,6 +3307,10 @@
 "기대했다, 기다렸다",
 "es-peh-RAH-bah"
 ],
+"esperan": [
+"(그들이) 기다리다",
+"es-PEH-rahn"
+],
 "esperar": [
 "기다리다",
 "es-peh-RAR"
@@ -3174,6 +3330,10 @@
 "esposaron": [
 "수갑을 채웠다",
 "es-poh-SAH-rohn"
+],
+"espuma": [
+"거품",
+"es-POO-mah"
 ],
 "esquina": [
 "모퉁이",
@@ -3255,6 +3415,10 @@
 "망치다, 상하다",
 "es-troh-peh-AR"
 ],
+"estudiantes": [
+"학생들",
+"es-too-DYAHN-tes"
+],
 "estudiar": [
 "공부하다",
 "es-too-dee-AR"
@@ -3266,6 +3430,10 @@
 "estudié": [
 "나는 공부했다",
 "es-too-dee-EH"
+],
+"estudió": [
+"공부했다",
+"es-too-DYOH"
 ],
 "estuve": [
 "나는 ~한 상태였다",
@@ -3407,6 +3575,14 @@
 "날짜",
 "FEH-chah"
 ],
+"fechas": [
+"날짜",
+"FEH-chahs"
+],
+"felicitar": [
+"축하하다",
+"feh-lee-thee-TAR"
+],
 "festivo": [
 "공휴일",
 "fes-TEE-boh"
@@ -3431,6 +3607,10 @@
 "파티",
 "fee-ES-tah"
 ],
+"fiestas": [
+"명절, 연휴",
+"FYES-tahs"
+],
 "fijo": [
 "정기의",
 "FEE-hoh"
@@ -3454,6 +3634,10 @@
 "finde": [
 "주말 (구어)",
 "FEEN-deh"
+],
+"fines": [
+"끝 (fines de semana: 주말)",
+"FEE-nehs"
 ],
 "firma": [
 "서명",
@@ -3502,6 +3686,10 @@
 "forma": [
 "형태, 몸매",
 "FOR-mah"
+],
+"formar": [
+"이루다, 만들다",
+"for-MAR"
 ],
 "formato": [
 "형식",
@@ -3723,6 +3911,10 @@
 "종아리",
 "heh-MEH-loh"
 ],
+"generacional": [
+"세대의",
+"heh-neh-rah-thyoh-NAHL"
+],
 "gente": [
 "사람들",
 "HEN-teh"
@@ -3803,6 +3995,10 @@
 "졸업하다",
 "grah-doo-AR-meh"
 ],
+"gradúa": [
+"졸업하다 (graduarse)",
+"grah-DOO-ah"
+],
 "gramos": [
 "그램",
 "GRAH-mohs"
@@ -3822,6 +4018,10 @@
 "granel": [
 "무게 단위 판매 (a granel)",
 "grah-NEL"
+],
+"granizado": [
+"그라니사도 (슬러시 음료)",
+"grah-nee-THAH-doh"
 ],
 "grapadora": [
 "스테이플러",
@@ -4123,6 +4323,10 @@
 "자녀들",
 "EE-hohs"
 ],
+"hincar": [
+"박다, 꽂다",
+"een-KAR"
+],
 "hinchado": [
 "부은",
 "een-CHAH-doh"
@@ -4130,6 +4334,10 @@
 "hipoteca": [
 "주택 담보 대출",
 "ee-poh-TEH-kah"
+],
+"historia": [
+"역사",
+"ees-TOH-ryah"
 ],
 "hizo": [
 "했다",
@@ -4142,6 +4350,10 @@
 "hojas": [
 "잎, 종이 장",
 "OH-hahs"
+],
+"hombre": [
+"남자",
+"OHM-breh"
 ],
 "hora": [
 "시간, 시",
@@ -4299,9 +4511,17 @@
 "불편한",
 "een-KOH-moh-doh"
 ],
+"independicé": [
+"(내가) 독립했다",
+"een-deh-pen-dee-THEH"
+],
 "inflamación": [
 "염증",
 "een-flah-mah-see-OHN"
+],
+"inflexión": [
+"변곡 (punto de inflexión: 전환점)",
+"een-flek-SYOHN"
 ],
 "informe": [
 "보고서",
@@ -4391,6 +4611,10 @@
 "투자한다",
 "een-bee-ER-teh"
 ],
+"invisible": [
+"보이지 않는",
+"een-bee-SEE-bleh"
+],
 "invita": [
 "초대한다, 산다",
 "een-BEE-tah"
@@ -4478,6 +4702,10 @@
 "juan": [
 "후안 (이름)",
 "hwahn"
+],
+"jubila": [
+"은퇴하다 (jubilarse)",
+"hoo-BEE-lah"
 ],
 "juego": [
 "게임",
@@ -4695,6 +4923,10 @@
 "자유로운, 쉬는",
 "LEE-bres"
 ],
+"libro": [
+"책",
+"LEE-broh"
+],
 "licor": [
 "술 (독주)",
 "lee-KOR"
@@ -4883,6 +5115,10 @@
 "그 (남성 복수 정관사)",
 "lohs"
 ],
+"lotería": [
+"복권",
+"loh-teh-REE-ah"
+],
 "luego": [
 "나중에, 그러고 나서",
 "LWEH-goh"
@@ -4935,9 +5171,17 @@
 "나는 일찍 일어난다",
 "mah-DROO-goh"
 ],
+"madurado": [
+"성숙해진",
+"mah-doo-RAH-doh"
+],
 "magnitud": [
 "규모",
 "mahg-nee-TOOD"
+],
+"magos": [
+"마법사 (Reyes Magos: 동방박사)",
+"MAH-gohs"
 ],
 "maja": [
 "착한 (여성)",
@@ -5002,6 +5246,10 @@
 "mandona": [
 "대장 노릇하는",
 "mahn-DOH-nah"
+],
+"mandé": [
+"(내가) 보냈다",
+"mahn-DEH"
 ],
 "manga": [
 "소매",
@@ -5111,6 +5359,10 @@
 "더 큰",
 "mah-YOR"
 ],
+"mayoría": [
+"다수 (mayoría de edad: 성년)",
+"mah-yoh-REE-ah"
+],
 "mayúscula": [
 "대문자",
 "mah-YOOS-koo-lah"
@@ -5134,6 +5386,14 @@
 "media": [
 "절반, 반",
 "MEH-dee-ah"
+],
+"mediana": [
+"중간의 (mediana edad: 중년)",
+"meh-DYAH-nah"
+],
+"medianoche": [
+"자정",
+"meh-dyah-NOH-cheh"
 ],
 "medicina": [
 "약, 의학",
@@ -5355,6 +5615,10 @@
 "조립한다",
 "MOHN-tah"
 ],
+"montar": [
+"조립하다, 세우다",
+"mohn-TAR"
+],
 "montaña": [
 "산",
 "mohn-TAH-nyah"
@@ -5386,6 +5650,10 @@
 "mostrador": [
 "카운터",
 "mohs-trah-DOR"
+],
+"moto": [
+"오토바이",
+"MOH-toh"
 ],
 "movimientos": [
 "거래 내역, 움직임",
@@ -5523,6 +5791,10 @@
 "오렌지",
 "nah-RAHN-hah"
 ],
+"navidad": [
+"크리스마스",
+"nah-bee-DAHD"
+],
 "necesito": [
 "나는 필요하다",
 "neh-seh-SEE-toh"
@@ -5555,6 +5827,10 @@
 "아이",
 "NEE-nyoh"
 ],
+"niños": [
+"아이들",
+"NEE-nyohs"
+],
 "no": [
 "아니, ~하지 않다",
 "noh"
@@ -5563,9 +5839,17 @@
 "밤",
 "NOH-cheh"
 ],
+"nochebuena": [
+"크리스마스이브",
+"noh-cheh-BWEH-nah"
+],
 "noches": [
 "밤들",
 "NOH-ches"
+],
+"nochevieja": [
+"12월 31일 밤",
+"noh-cheh-BYEH-hah"
 ],
 "nos": [
 "우리를, 우리에게",
@@ -5606,6 +5890,10 @@
 "noviembre": [
 "11월",
 "noh-bee-EM-breh"
+],
+"novillos": [
+"어린 소 (hacer novillos: 땡땡이치다)",
+"noh-BEE-yohs"
 ],
 "novio": [
 "남자 친구, 신랑",
@@ -5666,6 +5954,10 @@
 "obligas": [
 "강요한다 (너)",
 "oh-BLEE-gahs"
+],
+"obligatorio": [
+"의무적인",
+"oh-blee-gah-TOH-ryoh"
 ],
 "obras": [
 "공사",
@@ -5795,6 +6087,10 @@
 "아버지",
 "PAH-dreh"
 ],
+"padres": [
+"부모님",
+"PAH-drehs"
+],
 "paella": [
 "파에야",
 "pah-EH-yah"
@@ -5850,6 +6146,10 @@
 "pan": [
 "빵",
 "pahn"
+],
+"panadería": [
+"빵집",
+"pah-nah-deh-REE-ah"
 ],
 "pantalla": [
 "화면",
@@ -5915,6 +6215,10 @@
 "실업, 멈춤",
 "PAH-roh"
 ],
+"parque": [
+"공원",
+"PAR-keh"
+],
 "parrilla": [
 "그릴",
 "pah-RREE-yah"
@@ -5958,6 +6262,10 @@
 "pasar": [
 "지나가다, 통과하다",
 "pah-SAR"
+],
+"pasaron": [
+"(시간을) 보냈다",
+"pah-SAH-rohn"
 ],
 "pasas": [
 "너는 지나간다",
@@ -6138,6 +6446,10 @@
 "pera": [
 "배 (과일)",
 "PEH-rah"
+],
+"perder": [
+"잃다",
+"per-DER"
 ],
 "perderlos": [
 "그것들을 잃어버리다",
@@ -6471,6 +6783,10 @@
 "그것을 넣어라",
 "POHN-lah"
 ],
+"ponme": [
+"나한테 줘",
+"POHN-meh"
+],
 "ponte": [
 "써라, 입어라",
 "POHN-teh"
@@ -6510,6 +6826,10 @@
 "prefiero": [
 "나는 더 좋아한다",
 "preh-fee-EH-roh"
+],
+"preguntando": [
+"물으면서",
+"preh-goon-TAHN-doh"
 ],
 "preocupe": [
 "걱정하다 (접속법)",
@@ -6634,6 +6954,10 @@
 "propongo": [
 "나는 제안한다",
 "proh-POHN-goh"
+],
+"propósitos": [
+"결심, 목표",
+"proh-POH-see-tohs"
 ],
 "pros": [
 "장점들",
@@ -6867,6 +7191,10 @@
 "없앴다",
 "kee-TOH"
 ],
+"quién": [
+"누구",
+"kee-EHN"
+],
 "qué": [
 "무엇, 얼마나",
 "keh"
@@ -6935,6 +7263,10 @@
 "이유, 옳음 (tener razón)",
 "rrah-SOHN"
 ],
+"raíces": [
+"뿌리",
+"rah-EE-thehs"
+],
 "rebozado": [
 "튀김옷을 입힌",
 "rreh-boh-SAH-doh"
@@ -6987,6 +7319,10 @@
 "권장된",
 "rreh-koh-men-DAH-dah"
 ],
+"recordando": [
+"떠올리며",
+"reh-kor-DAHN-doh"
+],
 "recortar": [
 "줄이다",
 "rreh-kor-TAR"
@@ -7027,6 +7363,10 @@
 "선선해진다",
 "rreh-FRES-kah"
 ],
+"refrescante": [
+"상쾌한",
+"reh-fres-KAHN-teh"
+],
 "refrescos": [
 "청량음료",
 "rreh-FRES-kohs"
@@ -7038,6 +7378,14 @@
 "regalitos": [
 "작은 선물들",
 "rreh-gah-LEE-tohs"
+],
+"regalos": [
+"선물들",
+"reh-GAH-lohs"
+],
+"regaló": [
+"선물했다",
+"reh-gah-LOH"
 ],
 "regla": [
 "규칙, 자",
@@ -7094,6 +7442,10 @@
 "repartidor": [
 "배달원",
 "rreh-par-tee-DOR"
+],
+"repaso": [
+"(내가) 복습하다",
+"reh-PAH-soh"
 ],
 "repente": [
 "갑자기 (de repente)",
@@ -7214,6 +7566,10 @@
 "revés": [
 "백핸드",
 "rreh-BES"
+],
+"reyes": [
+"왕들",
+"REH-yes"
 ],
 "reír": [
 "웃다",
@@ -7339,6 +7695,10 @@
 "알게 될 것이다",
 "sah-BRAH"
 ],
+"sabático": [
+"안식의 (año sabático: 안식년)",
+"sah-BAH-tee-koh"
+],
 "sabía": [
 "알고 있었다",
 "sah-BEE-ah"
@@ -7354,6 +7714,10 @@
 "sacar": [
 "꺼내다, (돈을) 뽑다",
 "sah-KAR"
+],
+"sacó": [
+"받았다, 꺼냈다",
+"sah-KOH"
 ],
 "sal": [
 "소금",
@@ -7550,6 +7914,10 @@
 "sentado": [
 "앉아 있는",
 "sen-TAH-doh"
+],
+"sentamos": [
+"(우리가) 앉다",
+"sen-TAH-mohs"
 ],
 "sentí": [
 "나는 느꼈다",
@@ -7899,6 +8267,10 @@
 "낙제한",
 "soos-pen-DEE-doh"
 ],
+"suspenso": [
+"낙제점",
+"soos-PEN-soh"
+],
 "susto": [
 "깜짝 놀람",
 "SOOS-toh"
@@ -8010,6 +8382,10 @@
 "tarjetas": [
 "카드들",
 "tar-HEH-tahs"
+],
+"tarta": [
+"케이크",
+"TAR-tah"
 ],
 "taxi": [
 "택시",
@@ -8167,6 +8543,10 @@
 "시간, 날씨",
 "tee-EM-poh"
 ],
+"tiempos": [
+"시절",
+"TYEM-pohs"
+],
 "tienda": [
 "가게",
 "tee-EN-dah"
@@ -8174,6 +8554,10 @@
 "tiene": [
 "가지고 있다 (3인칭)",
 "tee-EH-neh"
+],
+"tienen": [
+"(그들이) 가지고 있다",
+"TYEH-nen"
 ],
 "tienes": [
 "너는 가지고 있다",
@@ -8299,6 +8683,10 @@
 "나는 마신다, 먹는다",
 "TOH-moh"
 ],
+"tomé": [
+"(내가) 가졌다, 했다",
+"toh-MEH"
+],
 "tonificar": [
 "탄력 있게 만들다",
 "toh-nee-fee-KAR"
@@ -8350,6 +8738,10 @@
 "trabajado": [
 "일한",
 "trah-bah-HAH-doh"
+],
+"trabajando": [
+"일하면서",
+"trah-bah-HAHN-doh"
 ],
 "trabajar": [
 "일하다",
@@ -8487,6 +8879,10 @@
 "차례, 순번",
 "TOOR-noh"
 ],
+"turrón": [
+"투론 (누가 과자)",
+"too-RROHN"
+],
 "tus": [
 "너의 (복수)",
 "toos"
@@ -8611,6 +9007,10 @@
 "포도 (de mala uva: 기분 나쁜)",
 "OO-bah"
 ],
+"uvas": [
+"포도",
+"OO-bahs"
+],
 "va": [
 "간다 (3인칭)",
 "bah"
@@ -8642,6 +9042,10 @@
 "vas": [
 "너는 간다",
 "bahs"
+],
+"vaso": [
+"컵",
+"BAH-soh"
 ],
 "vasos": [
 "컵들",
@@ -8811,6 +9215,10 @@
 "금요일",
 "bee-ER-nes"
 ],
+"villancicos": [
+"크리스마스 캐럴",
+"bee-yahn-THEE-kohs"
+],
 "vino": [
 "와인, 왔다",
 "BEE-noh"
@@ -8895,6 +9303,10 @@
 "돌아오세요",
 "BWEL-bah"
 ],
+"vuelven": [
+"(그들이) 돌아가다",
+"BWEL-ben"
+],
 "vuelvo": [
 "나는 돌아간다",
 "BWEL-boh"
@@ -8963,6 +9375,10 @@
 "심판",
 "AR-bee-troh"
 ],
+"árbol": [
+"나무",
+"AR-bohl"
+],
 "échate": [
 "발라라, 뿌려라",
 "EH-chah-teh"
@@ -8990,6 +9406,10 @@
 "últimas": [
 "마지막의",
 "OOL-tee-mahs"
+],
+"último": [
+"마지막",
+"OOL-tee-moh"
 ],
 "único": [
 "유일한",

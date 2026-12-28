@@ -3645,6 +3645,330 @@
         ]
     },
     {
+        "title": "En la cafetería (카페 주문) ☕",
+        "date": "2026-11-30",
+        "questions": [
+            {
+                "meaning": "종이컵에 (담아서)",
+                "answers": ["en vaso de cartón"],
+                "sentence": "¿Me lo pones ___? Es que me lo llevo."
+            },
+            {
+                "meaning": "코르타도 (우유를 조금 넣은 에스프레소)",
+                "answers": ["un cortado"],
+                "sentence": "Para mí, ___ y un cruasán, por favor."
+            },
+            {
+                "meaning": "주문하다",
+                "answers": ["pedir"],
+                "sentence": "Voy a la barra a ___ los cafés."
+            },
+            {
+                "meaning": "디카페인의",
+                "answers": ["descafeinado"],
+                "sentence": "Por la noche solo tomo café ___."
+            },
+            {
+                "meaning": "(에스프레소) 더블로",
+                "answers": ["doble"],
+                "sentence": "Ponme un café ___, que hoy no he dormido."
+            },
+            {
+                "meaning": "(가게에서) 줄 순서를 잡다 (누가 마지막인지 묻기)",
+                "answers": ["pedir la vez"],
+                "sentence": "Al entrar en la panadería, hay que ___ preguntando quién es el último."
+            },
+            {
+                "meaning": "거스름돈",
+                "answers": ["la vuelta"],
+                "sentence": "Aquí tiene ___: dos euros con cincuenta."
+            },
+            {
+                "meaning": "적립 카드",
+                "answers": ["la tarjeta de puntos"],
+                "sentence": "Con ___, el décimo café es gratis."
+            },
+            {
+                "meaning": "직원 (카페·식당의 서빙하는 사람)",
+                "answers": ["el camarero", "El camarero"],
+                "sentence": "___ nos trajo los cafés a la mesa."
+            },
+            {
+                "meaning": "팁을 두고 가다",
+                "answers": ["dejar propina"],
+                "sentence": "En España no es obligatorio ___."
+            },
+            {
+                "meaning": "거품",
+                "answers": ["la espuma"],
+                "sentence": "Me encanta ___ del capuchino."
+            },
+            {
+                "meaning": "다 떨어지다 (품절되다)",
+                "answers": ["acabarse", "se ha acabado"],
+                "sentence": "Lo siento, la tarta de queso ___."
+            },
+            {
+                "meaning": "야외 테이블 / 테라스",
+                "answers": ["la terraza"],
+                "sentence": "Hace buen día, ¿nos sentamos en ___?"
+            },
+            {
+                "meaning": "(설탕을) 넣다",
+                "answers": ["echar", "echas"],
+                "sentence": "¿Le ___ azúcar al café?"
+            },
+            {
+                "meaning": "상쾌한 / 시원한",
+                "answers": ["refrescante"],
+                "sentence": "Un granizado de café es muy ___ en verano."
+            }
+        ]
+    },
+    {
+        "title": "Estudios y clases (공부·학교) 📚",
+        "date": "2026-12-07",
+        "questions": [
+            {
+                "meaning": "열심히 공부하다 (책상에 팔꿈치를 박다)",
+                "answers": ["hincar los codos"],
+                "sentence": "Si quieres aprobar, vas a tener que ___."
+            },
+            {
+                "meaning": "수업을 빼먹다 / 땡땡이치다",
+                "answers": ["hacer novillos", "hacía novillos"],
+                "sentence": "De pequeño, a veces ___ para ir al parque."
+            },
+            {
+                "meaning": "결석하다",
+                "answers": ["faltar a clase"],
+                "sentence": "Estuve enfermo y tuve que ___ dos días."
+            },
+            {
+                "meaning": "1년 쉬다 (휴학하다)",
+                "answers": ["tomarse un año sabático", "tomé un año sabático"],
+                "sentence": "Antes de buscar trabajo, me ___."
+            },
+            {
+                "meaning": "(대학의) 전공·학과 과정",
+                "answers": ["la carrera"],
+                "sentence": "Estudié ___ de Económicas en Madrid."
+            },
+            {
+                "meaning": "숙제",
+                "answers": ["los deberes", "deberes"],
+                "sentence": "Los niños tienen demasiados ___ los fines de semana."
+            },
+            {
+                "meaning": "등록금",
+                "answers": ["la matrícula", "La matrícula"],
+                "sentence": "___ de la universidad cuesta 1.500 euros al año."
+            },
+            {
+                "meaning": "베끼다",
+                "answers": ["copiar"],
+                "sentence": "No está bien ___ los deberes de un compañero."
+            },
+            {
+                "meaning": "암기하다 (통째로 외우다)",
+                "answers": ["aprender de memoria"],
+                "sentence": "Tuve que ___ todas las fechas de historia."
+            },
+            {
+                "meaning": "복습하다",
+                "answers": ["repasar", "repaso"],
+                "sentence": "Antes de dormir, ___ los apuntes del día."
+            },
+            {
+                "meaning": "낙제점을 받다",
+                "answers": ["sacar un suspenso", "sacó un suspenso"],
+                "sentence": "Estudió muy poco y ___ en química."
+            },
+            {
+                "meaning": "졸업하다",
+                "answers": ["graduarse", "gradúa"],
+                "sentence": "Mi hermana se ___ en junio."
+            },
+            {
+                "meaning": "필기하다",
+                "answers": ["tomar apuntes"],
+                "sentence": "El profesor habla tan rápido que no me da tiempo a ___."
+            },
+            {
+                "meaning": "커닝 페이퍼를 만들다",
+                "answers": ["hacer una chuleta", "haciendo una chuleta"],
+                "sentence": "Se pasó la noche ___ en vez de estudiar."
+            },
+            {
+                "meaning": "오픈북으로 (책을 보며)",
+                "answers": ["a libro abierto"],
+                "sentence": "Mañana tenemos un examen ___, así que podemos usar el libro."
+            }
+        ]
+    },
+    {
+        "title": "Navidad y fin de año (크리스마스·연말) 🎄",
+        "date": "2026-12-14",
+        "questions": [
+            {
+                "meaning": "트리를 세우다",
+                "answers": ["montar el árbol"],
+                "sentence": "Este fin de semana vamos a ___ de Navidad."
+            },
+            {
+                "meaning": "마니또 (비밀 선물 교환)",
+                "answers": ["el amigo invisible"],
+                "sentence": "En la oficina hacemos ___ con regalos de diez euros."
+            },
+            {
+                "meaning": "(회사가 주는) 크리스마스 선물 바구니",
+                "answers": ["una cesta de Navidad"],
+                "sentence": "La empresa nos regaló ___ con jamón y vino."
+            },
+            {
+                "meaning": "크리스마스이브",
+                "answers": ["Nochebuena"],
+                "sentence": "En ___ cenamos con toda la familia."
+            },
+            {
+                "meaning": "12월 31일 밤 (섣달그믐)",
+                "answers": ["Nochevieja"],
+                "sentence": "En ___ nos comemos doce uvas a medianoche."
+            },
+            {
+                "meaning": "새해 결심",
+                "answers": ["los propósitos de Año Nuevo", "propósitos"],
+                "sentence": "Uno de mis ___ es ir al gimnasio."
+            },
+            {
+                "meaning": "동방박사 (1월 6일 선물을 주는 세 왕)",
+                "answers": ["los Reyes Magos"],
+                "sentence": "Los niños esperan a ___ el 6 de enero."
+            },
+            {
+                "meaning": "(명절에) 집에 돌아가다 / 고향에 가다",
+                "answers": ["volver a casa", "vuelven a casa"],
+                "sentence": "Muchos estudiantes ___ por Navidad."
+            },
+            {
+                "meaning": "크리스마스 캐럴",
+                "answers": ["los villancicos", "villancicos"],
+                "sentence": "En el colegio, los niños cantan ___."
+            },
+            {
+                "meaning": "잔뜩 먹다 (배가 터지도록)",
+                "answers": ["atiborrarse", "atiborré"],
+                "sentence": "En la cena de Navidad me ___ de turrón."
+            },
+            {
+                "meaning": "크리스마스 복권 (스페인 연말 복권)",
+                "answers": ["la lotería de Navidad"],
+                "sentence": "Todos los años compramos un décimo de ___."
+            },
+            {
+                "meaning": "투론 (크리스마스 누가 과자)",
+                "answers": ["el turrón"],
+                "sentence": "En Navidad nunca falta ___ en la mesa."
+            },
+            {
+                "meaning": "처음부터 새로 시작하다",
+                "answers": ["empezar de cero"],
+                "sentence": "Con el año nuevo quiero ___."
+            },
+            {
+                "meaning": "연말 팁 / 연말 선물 돈",
+                "answers": ["el aguinaldo"],
+                "sentence": "Le dimos ___ al portero del edificio."
+            },
+            {
+                "meaning": "연말 인사를 하다",
+                "answers": ["felicitar las fiestas"],
+                "sentence": "Mandé un mensaje a mis amigos para ___."
+            }
+        ]
+    },
+    {
+        "title": "Etapas de la vida (인생의 단계·세대) 🌱",
+        "date": "2026-12-21",
+        "questions": [
+            {
+                "meaning": "독립하다 (부모 집에서 나오다)",
+                "answers": ["independizarse", "independicé"],
+                "sentence": "Me ___ a los 25 años, cuando encontré trabajo."
+            },
+            {
+                "meaning": "성숙해지다 / 철이 들다",
+                "answers": ["madurar", "madurado"],
+                "sentence": "Desde que trabaja, ha ___ mucho."
+            },
+            {
+                "meaning": "세대 차이",
+                "answers": ["la brecha generacional", "brecha generacional"],
+                "sentence": "Entre mis padres y yo hay una gran ___."
+            },
+            {
+                "meaning": "은퇴하다",
+                "answers": ["jubilarse", "jubila"],
+                "sentence": "Mi padre se ___ el año que viene."
+            },
+            {
+                "meaning": "뿌리내리다 / 정착하다",
+                "answers": ["echar raíces", "echado raíces"],
+                "sentence": "Llevo diez años en Busan; aquí he ___."
+            },
+            {
+                "meaning": "사춘기 / 청소년기",
+                "answers": ["la adolescencia", "adolescencia"],
+                "sentence": "Mi hijo está en plena ___ y no me habla."
+            },
+            {
+                "meaning": "성년 (법적 성인 나이)",
+                "answers": ["la mayoría de edad"],
+                "sentence": "En España se cumple ___ a los 18."
+            },
+            {
+                "meaning": "전환점",
+                "answers": ["un punto de inflexión"],
+                "sentence": "Perder el trabajo fue ___ en mi vida."
+            },
+            {
+                "meaning": "(아이를) 키우다",
+                "answers": ["criar"],
+                "sentence": "Es difícil ___ a dos niños trabajando a jornada completa."
+            },
+            {
+                "meaning": "40대의 위기 (중년의 위기)",
+                "answers": ["la crisis de los cuarenta"],
+                "sentence": "Mi tío se compró una moto; dicen que es ___."
+            },
+            {
+                "meaning": "중년의",
+                "answers": ["de mediana edad"],
+                "sentence": "Era un hombre ___, con gafas y canas."
+            },
+            {
+                "meaning": "자라다 / 크다",
+                "answers": ["crecer", "crecido"],
+                "sentence": "¡Cómo has ___! Ya eres más alto que yo."
+            },
+            {
+                "meaning": "가정을 꾸리다",
+                "answers": ["formar una familia"],
+                "sentence": "Quiero ___ antes de los 35."
+            },
+            {
+                "meaning": "옛날 이야기를 하며 추억에 잠기다",
+                "answers": ["recordar viejos tiempos", "recordando viejos tiempos"],
+                "sentence": "Los abuelos se pasaron la tarde ___."
+            },
+            {
+                "meaning": "혼자 힘으로 해내다 / 자립하다",
+                "answers": ["valerse por sí mismo", "vale por sí misma"],
+                "sentence": "Mi abuela tiene 90 años, pero todavía se ___."
+            }
+        ]
+    },
+    {
         "title": "Problemas con el móvil (스마트폰 고장과 문제) 📱",
         "date": "2026-12-28",
         "questions": [

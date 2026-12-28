@@ -4320,6 +4320,390 @@
         ]
     },
     {
+        "title": "在咖啡店点单 (카페 주문) ☕",
+        "date": "2026-11-30",
+        "questions": [
+            {
+                "meaning": "가지고 가다 (포장)",
+                "answers": ["带走"],
+                "reading": "dàizǒu",
+                "sentence": "您好，这杯是在这儿喝还是___？"
+            },
+            {
+                "meaning": "매장에서 먹다",
+                "answers": ["堂食"],
+                "reading": "tángshí",
+                "sentence": "外面太冷了，我们还是___吧。"
+            },
+            {
+                "meaning": "샷 추가",
+                "answers": ["加一份浓缩"],
+                "reading": "jiā yí fèn nóngsuō",
+                "sentence": "太困了，美式再___。"
+            },
+            {
+                "meaning": "디카페인",
+                "answers": ["低因"],
+                "reading": "dīyīn",
+                "sentence": "晚上我只喝___咖啡，不然睡不着。"
+            },
+            {
+                "meaning": "얼음 적게",
+                "answers": ["少冰"],
+                "reading": "shǎo bīng",
+                "sentence": "冰拿铁要___，谢谢。"
+            },
+            {
+                "meaning": "당도 반 (덜 달게)",
+                "answers": ["半糖"],
+                "reading": "bàntáng",
+                "sentence": "奶茶我一般点___，全糖太甜了。"
+            },
+            {
+                "meaning": "다른 맛으로 바꾸다",
+                "answers": ["换个口味"],
+                "reading": "huàn ge kǒuwèi",
+                "sentence": "天天喝美式，今天想___，试试燕麦拿铁。"
+            },
+            {
+                "meaning": "포인트를 모으다",
+                "answers": ["攒积分"],
+                "reading": "zǎn jīfēn",
+                "sentence": "我每次都用小程序付钱，就是为了___。"
+            },
+            {
+                "meaning": "자리가 나기를 기다리다",
+                "answers": ["等位"],
+                "reading": "děngwèi",
+                "sentence": "周末店里人太多，我们得在门口___。"
+            },
+            {
+                "meaning": "대표 메뉴",
+                "answers": ["招牌"],
+                "reading": "zhāopai",
+                "sentence": "这杯桂花拿铁是店里的___。"
+            },
+            {
+                "meaning": "다 팔렸다 (품절)",
+                "answers": ["卖完了"],
+                "reading": "mài wán le",
+                "sentence": "不好意思，草莓蛋糕已经___。"
+            },
+            {
+                "meaning": "갓 간 (원두)",
+                "answers": ["现磨"],
+                "reading": "xiànmó",
+                "sentence": "这家店的咖啡都是___的，特别香。"
+            },
+            {
+                "meaning": "라테 아트",
+                "answers": ["拉花"],
+                "reading": "lāhuā",
+                "sentence": "店员在拿铁上做了一个心形___。"
+            },
+            {
+                "meaning": "개인 컵 지참",
+                "answers": ["自带杯"],
+                "reading": "zìdài bēi",
+                "sentence": "___可以便宜两块钱。"
+            },
+            {
+                "meaning": "정신이 들게 하다 / 졸음을 깨다",
+                "answers": ["提神"],
+                "reading": "tíshén",
+                "sentence": "下午开会前喝杯咖啡___。"
+            }
+        ]
+    },
+    {
+        "title": "学习和学校 (공부·학교) 📚",
+        "date": "2026-12-07",
+        "questions": [
+            {
+                "meaning": "문제를 많이 풀다 (문제집 돌리기)",
+                "answers": ["刷题"],
+                "reading": "shuātí",
+                "sentence": "考试前我每天___三个小时。"
+            },
+            {
+                "meaning": "(결석·휴가를) 신청하다",
+                "answers": ["请假"],
+                "reading": "qǐngjià",
+                "sentence": "我今天发烧，跟老师___了。"
+            },
+            {
+                "meaning": "수강신청",
+                "answers": ["选课"],
+                "reading": "xuǎnkè",
+                "sentence": "___一开始，热门的课马上就满了。"
+            },
+            {
+                "meaning": "재시험을 보다",
+                "answers": ["补考"],
+                "reading": "bǔkǎo",
+                "sentence": "这次没考过，下个月还得___。"
+            },
+            {
+                "meaning": "전공하다",
+                "answers": ["主修"],
+                "reading": "zhǔxiū",
+                "sentence": "我大学___经济学。"
+            },
+            {
+                "meaning": "숙제 / 과제",
+                "answers": ["作业"],
+                "reading": "zuòyè",
+                "sentence": "这周___太多了，每天熬夜。"
+            },
+            {
+                "meaning": "장학금",
+                "answers": ["奖学金"],
+                "reading": "jiǎngxuéjīn",
+                "sentence": "他成绩好，拿到了全额___。"
+            },
+            {
+                "meaning": "숙제를 베끼다",
+                "answers": ["抄作业"],
+                "reading": "chāo zuòyè",
+                "sentence": "他总是___，自己从来不写。"
+            },
+            {
+                "meaning": "외우다 (암기하다)",
+                "answers": ["背"],
+                "reading": "bèi",
+                "sentence": "我每天早上___二十个单词。"
+            },
+            {
+                "meaning": "복습하다",
+                "answers": ["复习"],
+                "reading": "fùxí",
+                "sentence": "上完课马上___，就不容易忘。"
+            },
+            {
+                "meaning": "시험을 망치다",
+                "answers": ["考砸了"],
+                "reading": "kǎo zá le",
+                "sentence": "昨天数学___，心情很差。"
+            },
+            {
+                "meaning": "졸업하다",
+                "answers": ["毕业"],
+                "reading": "bìyè",
+                "sentence": "我明年夏天就要___了。"
+            },
+            {
+                "meaning": "필기하다",
+                "answers": ["记笔记"],
+                "reading": "jì bǐjì",
+                "sentence": "老师讲得很快，我来不及___。"
+            },
+            {
+                "meaning": "학점",
+                "answers": ["学分"],
+                "reading": "xuéfēn",
+                "sentence": "这门课有三个___，一定要拿到。"
+            },
+            {
+                "meaning": "오픈북 시험",
+                "answers": ["开卷考试"],
+                "reading": "kāijuàn kǎoshì",
+                "sentence": "这门课是___，可以带书进去。"
+            }
+        ]
+    },
+    {
+        "title": "圣诞和年末 (크리스마스·연말) 🎄",
+        "date": "2026-12-14",
+        "questions": [
+            {
+                "meaning": "(장소를) 꾸미다 / 장식하다",
+                "answers": ["布置"],
+                "reading": "bùzhì",
+                "sentence": "周末我们一起___了圣诞树。"
+            },
+            {
+                "meaning": "(회사) 연말 행사 / 송년회",
+                "answers": ["年会"],
+                "reading": "niánhuì",
+                "sentence": "公司___上抽奖，我抽到了一台电脑。"
+            },
+            {
+                "meaning": "선물을 교환하다",
+                "answers": ["交换礼物"],
+                "reading": "jiāohuàn lǐwù",
+                "sentence": "朋友们约好在聚会上___。"
+            },
+            {
+                "meaning": "크리스마스이브",
+                "answers": ["平安夜"],
+                "reading": "píng'ānyè",
+                "sentence": "___的时候，中国人喜欢互相送苹果。"
+            },
+            {
+                "meaning": "연말 결산 (한 해 정리 보고)",
+                "answers": ["年终总结"],
+                "reading": "niánzhōng zǒngjié",
+                "sentence": "公司让每个人写一份___。"
+            },
+            {
+                "meaning": "새해 소원 / 새해 목표",
+                "answers": ["新年愿望"],
+                "reading": "xīnnián yuànwàng",
+                "sentence": "我的___是今年减肥十斤。"
+            },
+            {
+                "meaning": "새해를 맞이하다 (카운트다운)",
+                "answers": ["跨年"],
+                "reading": "kuànián",
+                "sentence": "今年___我们去外滩看烟花吧。"
+            },
+            {
+                "meaning": "잔을 부딪치다",
+                "answers": ["碰杯"],
+                "reading": "pèngbēi",
+                "sentence": "大家举起杯子___，祝新年快乐。"
+            },
+            {
+                "meaning": "고향에 가다",
+                "answers": ["回老家"],
+                "reading": "huí lǎojiā",
+                "sentence": "过年我要___陪父母。"
+            },
+            {
+                "meaning": "모임",
+                "answers": ["聚会"],
+                "reading": "jùhuì",
+                "sentence": "年底的___太多了，每周都有。"
+            },
+            {
+                "meaning": "(명절에) 살이 찌다 (3근 늘다)",
+                "answers": ["胖三斤"],
+                "reading": "pàng sān jīn",
+                "sentence": "过个节就___，又要减肥了。"
+            },
+            {
+                "meaning": "연말 두 달 치 월급 (13월의 월급)",
+                "answers": ["年底双薪"],
+                "reading": "niándǐ shuāngxīn",
+                "sentence": "我们公司有___，十二月能拿两个月工资。"
+            },
+            {
+                "meaning": "축하 인사를 보내다",
+                "answers": ["送祝福"],
+                "reading": "sòng zhùfú",
+                "sentence": "新年的时候，我给朋友们发微信___。"
+            },
+            {
+                "meaning": "새로 시작하다",
+                "answers": ["重新开始"],
+                "reading": "chóngxīn kāishǐ",
+                "sentence": "新的一年，一切___。"
+            },
+            {
+                "meaning": "쉬다 / 방학·휴일이 되다",
+                "answers": ["放假"],
+                "reading": "fàngjià",
+                "sentence": "圣诞节在中国不___，还要上班。"
+            }
+        ]
+    },
+    {
+        "title": "人生阶段和代际 (인생의 단계·세대) 🌱",
+        "date": "2026-12-21",
+        "questions": [
+            {
+                "meaning": "(집에서) 나가 살다 / 독립하다",
+                "answers": ["搬出去住"],
+                "reading": "bān chūqu zhù",
+                "sentence": "工作以后，我就从家里___了。"
+            },
+            {
+                "meaning": "철들다",
+                "answers": ["懂事"],
+                "reading": "dǒngshì",
+                "sentence": "孩子长大了，越来越___了。"
+            },
+            {
+                "meaning": "세대 차이",
+                "answers": ["代沟"],
+                "reading": "dàigōu",
+                "sentence": "我和父母之间有很深的___。"
+            },
+            {
+                "meaning": "은퇴하다",
+                "answers": ["退休"],
+                "reading": "tuìxiū",
+                "sentence": "我爸明年就要___了。"
+            },
+            {
+                "meaning": "자리를 잡다 / 정착하다",
+                "answers": ["安定下来"],
+                "reading": "āndìng xiàlai",
+                "sentence": "他换了好几份工作，三十岁才___。"
+            },
+            {
+                "meaning": "사춘기",
+                "answers": ["青春期"],
+                "reading": "qīngchūnqī",
+                "sentence": "儿子正处在___，很叛逆。"
+            },
+            {
+                "meaning": "자립적인 / 독립적인",
+                "answers": ["独立"],
+                "reading": "dúlì",
+                "sentence": "她从小就很___，什么都自己做。"
+            },
+            {
+                "meaning": "전환점",
+                "answers": ["转折点"],
+                "reading": "zhuǎnzhédiǎn",
+                "sentence": "那次留学是我人生的___。"
+            },
+            {
+                "meaning": "아이를 돌보다 / 키우다",
+                "answers": ["带孩子"],
+                "reading": "dài háizi",
+                "sentence": "一边上班一边___，真的很累。"
+            },
+            {
+                "meaning": "서른을 바라보다",
+                "answers": ["奔三"],
+                "reading": "bèn sān",
+                "sentence": "我都快___了，还没想好要做什么。"
+            },
+            {
+                "meaning": "중년의 위기",
+                "answers": ["中年危机"],
+                "reading": "zhōngnián wēijī",
+                "sentence": "我爸最近好像遇到了___，突然买了辆摩托车。"
+            },
+            {
+                "meaning": "자라다 / 크다",
+                "answers": ["长大"],
+                "reading": "zhǎngdà",
+                "sentence": "一转眼，孩子都___了。"
+            },
+            {
+                "meaning": "결혼해서 아이를 낳다",
+                "answers": ["结婚生子"],
+                "reading": "jiéhūn shēngzǐ",
+                "sentence": "父母希望我早点___。"
+            },
+            {
+                "meaning": "회상하다 / 추억하다",
+                "answers": ["回忆"],
+                "reading": "huíyì",
+                "sentence": "爷爷常常___年轻时候的事。"
+            },
+            {
+                "meaning": "노후를 보내다",
+                "answers": ["养老"],
+                "reading": "yǎnglǎo",
+                "sentence": "爷爷奶奶退休后回老家___了。"
+            }
+        ]
+    },
+    {
         "title": "手机出毛病了 (스마트폰 문제) 📱",
         "date": "2026-12-28",
         "questions": [

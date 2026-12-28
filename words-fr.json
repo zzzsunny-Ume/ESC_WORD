@@ -87,6 +87,10 @@
 "십대",
 "ah-DOH"
 ],
+"adolescence": [
+"사춘기, 청소년기",
+"ah-doh-leh-SAHNS"
+],
 "adorables": [
 "사랑스러운",
 "ah-doh-RAH-bluh"
@@ -170,6 +174,14 @@
 "aime": [
 "좋아한다",
 "em"
+],
+"aiment": [
+"(그들이) 좋아하다",
+"em"
+],
+"aimerait": [
+"~하고 싶어 하다",
+"em-REH"
 ],
 "air": [
 "공기, ~처럼 보이다 (avoir l'air)",
@@ -375,6 +387,14 @@
 "가져온",
 "ah-por-TAY"
 ],
+"apprendre": [
+"배우다",
+"ah-PRAHNDR"
+],
+"apprennent": [
+"(그들이) 배우다",
+"ah-PREN"
+],
 "appris": [
 "배운, 알게 된",
 "ah-PREE"
@@ -519,6 +539,10 @@
 "붙다, 매다",
 "ah-tah-SHAY"
 ],
+"atteint": [
+"도달하다",
+"ah-TAN"
+],
 "attend": [
 "기다린다",
 "ah-TAHN"
@@ -602,6 +626,10 @@
 "automatique": [
 "자동의",
 "oh-toh-mah-TEEK"
+],
+"autonome": [
+"자립적인",
+"oh-toh-NOHM"
 ],
 "autoritaire": [
 "권위적인",
@@ -851,6 +879,10 @@
 "막힌",
 "bloh-KAY"
 ],
+"blues": [
+"우울함",
+"blooz"
+],
 "bof": [
 "그저 그래",
 "bof"
@@ -862,6 +894,10 @@
 "bois": [
 "나는 마신다, 나무",
 "bwah"
+],
+"boissons": [
+"음료",
+"bwah-SOHN"
 ],
 "boit": [
 "마신다",
@@ -898,6 +934,10 @@
 "bonne": [
 "좋은 (여성)",
 "bun"
+],
+"bonnes": [
+"좋은",
+"bohn"
 ],
 "bornes": [
 "경계 (dépasser les bornes: 선을 넘다)",
@@ -975,6 +1015,10 @@
 "만취한",
 "boo-RAY"
 ],
+"bourse": [
+"장학금",
+"boors"
+],
 "bout": [
 "끝",
 "boo"
@@ -1018,6 +1062,10 @@
 "bravo": [
 "잘했어",
 "brah-VOH"
+],
+"bretagne": [
+"브르타뉴 (지방)",
+"bruh-TAHNY"
 ],
 "bretonne": [
 "브르타뉴의",
@@ -1071,6 +1119,10 @@
 "짝사랑",
 "bay-GAN"
 ],
+"bûche": [
+"통나무 (bûche de Noël: 통나무 케이크)",
+"bewsh"
+],
 "bœuf": [
 "소고기",
 "buhf"
@@ -1095,12 +1147,20 @@
 "카트",
 "kah-DEE"
 ],
+"cadeaux": [
+"선물들",
+"kah-DOH"
+],
 "cadre": [
 "틀, 관리직",
 "KAH-druh"
 ],
 "café": [
 "커피, 카페",
+"kah-FAY"
+],
+"cafés": [
+"커피 (여러 잔)",
 "kah-FAY"
 ],
 "caisse": [
@@ -1154,6 +1214,10 @@
 "capitaine": [
 "주장, 지정 운전자 (Sam)",
 "kah-pee-TEN"
+],
+"cappuccino": [
+"카푸치노",
+"kah-poo-CHEE-noh"
 ],
 "capte": [
 "신호가 잡힌다",
@@ -1319,6 +1383,10 @@
 "노래하다",
 "shahn-TAY"
 ],
+"chants": [
+"노래",
+"shahn"
+],
 "chapeau": [
 "모자 (porter le chapeau: 덤터기 쓰다)",
 "shah-POH"
@@ -1475,9 +1543,17 @@
 "다섯",
 "sank"
 ],
+"cinquantaine": [
+"50대, 쉰 살 무렵",
+"san-kahn-TEN"
+],
 "cinquante": [
 "쉰",
 "san-KAHNT"
+],
+"cinéma": [
+"영화관",
+"see-nay-MAH"
 ],
 "circuits": [
 "코스들",
@@ -1594,6 +1670,10 @@
 "coloc": [
 "룸메이트",
 "koh-LOK"
+],
+"commander": [
+"주문하다",
+"koh-mahn-DAY"
 ],
 "commandé": [
 "주문한",
@@ -1975,6 +2055,10 @@
 "소리친다",
 "kree"
 ],
+"crise": [
+"위기",
+"kreez"
+],
 "critiqué": [
 "비판받은",
 "kree-tee-KAY"
@@ -1986,6 +2070,10 @@
 "croiser": [
 "마주치다",
 "krwah-ZAY"
+],
+"croissants": [
+"크루아상",
+"krwah-SAHN"
 ],
 "croisé": [
 "크로스의",
@@ -2223,6 +2311,10 @@
 "~해야 하다",
 "duh-VWAHR"
 ],
+"devoirs": [
+"숙제",
+"duh-VWAHR"
+],
 "devons": [
 "~해야 한다 (우리)",
 "duh-VOHN"
@@ -2246,6 +2338,10 @@
 "dimanche": [
 "일요일",
 "dee-MAHNSH"
+],
+"diplôme": [
+"학위, 졸업장",
+"dee-PLOHM"
 ],
 "dira": [
 "말할 것이다",
@@ -2302,6 +2398,10 @@
 "dix": [
 "열",
 "dees"
+],
+"dixième": [
+"열 번째",
+"dee-ZYEM"
 ],
 "dodo": [
 "잠 (métro-boulot-dodo)",
@@ -2451,6 +2551,10 @@
 "시작",
 "day-BEW"
 ],
+"déca": [
+"디카페인 커피",
+"day-KAH"
+],
 "décalage": [
 "차이 (décalage horaire: 시차)",
 "day-kah-LAHZH"
@@ -2490,6 +2594,10 @@
 "décongeler": [
 "해동하다",
 "day-kohn-ZHLAY"
+],
+"décorer": [
+"장식하다",
+"day-koh-RAY"
 ],
 "découvert": [
 "마이너스 통장, 발견한",
@@ -3023,6 +3131,10 @@
 "만들어진, 사실들",
 "feh"
 ],
+"fallait": [
+"~해야 했다",
+"fah-LEH"
+],
 "fallu": [
 "필요했던",
 "fah-LEW"
@@ -3235,8 +3347,16 @@
 "바닥, 안쪽",
 "fohn"
 ],
+"fonder": [
+"세우다, 이루다",
+"fohn-DAY"
+],
 "fonds": [
 "자금",
+"fohn"
+],
+"font": [
+"(그들이) 하다",
 "fohn"
 ],
 "foot": [
@@ -3254,6 +3374,10 @@
 "fort": [
 "강한, 크게",
 "for"
+],
+"fossé": [
+"도랑, 격차",
+"foh-SAY"
 ],
 "foudre": [
 "벼락 (coup de foudre: 첫눈에 반함)",
@@ -3355,6 +3479,10 @@
 "공휴일의",
 "fay-RYAY"
 ],
+"fêtes": [
+"연말연시, 명절",
+"fet"
+],
 "gagne": [
 "번다, 이긴다",
 "gahn-yuh"
@@ -3443,6 +3571,10 @@
 "아이스박스",
 "glah-SYAIR"
 ],
+"glacé": [
+"차가운, 얼음을 넣은",
+"glah-SAY"
+],
 "glander": [
 "빈둥거리다",
 "glahn-DAY"
@@ -3487,6 +3619,10 @@
 "맛",
 "goo"
 ],
+"goûter": [
+"오후 간식",
+"goo-TAY"
+],
 "goûts": [
 "취향",
 "goo"
@@ -3501,6 +3637,14 @@
 ],
 "grand": [
 "큰",
+"grahn"
+],
+"grandissent": [
+"(그들이) 자라다",
+"grahn-DEES"
+],
+"grands": [
+"큰 (grands-parents: 조부모)",
 "grahn"
 ],
 "gratte": [
@@ -3606,6 +3750,10 @@
 "général": [
 "일반의",
 "zhay-nay-RAHL"
+],
+"générations": [
+"세대",
+"zhay-nay-rah-SYOHN"
 ],
 "gênant": [
 "민망한",
@@ -3819,9 +3967,17 @@
 "홍수",
 "ee-nohn-dah-SYOHN"
 ],
+"inscrit": [
+"등록한",
+"an-SKREE"
+],
 "instagram": [
 "인스타그램",
 "an-stah-GRAHM"
+],
+"installe": [
+"자리 잡다 (s'installer)",
+"an-STAHL"
 ],
 "instant": [
 "순간",
@@ -3838,6 +3994,10 @@
 "interpellé": [
 "연행된",
 "an-tair-peh-LAY"
+],
+"interro": [
+"쪽지 시험",
+"an-tay-ROH"
 ],
 "interrogatoire": [
 "심문",
@@ -3975,6 +4135,10 @@
 "젊은이들",
 "zhuhn"
 ],
+"jeunesse": [
+"젊은 시절",
+"zhuh-NES"
+],
 "jisoo": [
 "지수 (이름)",
 "jee-SOO"
@@ -4103,6 +4267,10 @@
 "둔다, 내버려 둬",
 "les"
 ],
+"laisser": [
+"남기다",
+"leh-SAY"
+],
 "laissé": [
 "둔, 남긴",
 "leh-SAY"
@@ -4179,9 +4347,17 @@
 "그들의, 그들에게",
 "lurr"
 ],
+"leurs": [
+"그들의",
+"lur"
+],
 "lever": [
 "일어나다",
 "luh-VAY"
+],
+"levons": [
+"(우리) 들자",
+"luh-VOHN"
 ],
 "levé": [
 "들어 올린 (cul sec: 원샷)",
@@ -4335,6 +4511,10 @@
 "고등학교",
 "lee-SAY"
 ],
+"lyon": [
+"리옹 (도시)",
+"lee-OHN"
+],
 "là": [
 "거기",
 "lah"
@@ -4419,6 +4599,10 @@
 "집",
 "meh-ZOHN"
 ],
+"majorité": [
+"성년",
+"mah-zhoh-ree-TAY"
+],
 "majuscules": [
 "대문자",
 "mah-zhews-KEWL"
@@ -4462,6 +4646,10 @@
 "manqués": [
 "부재중의",
 "mahn-KAY"
+],
+"marathons": [
+"마라톤",
+"mah-rah-TOHN"
 ],
 "marche": [
 "걷는다, 작동한다",
@@ -4771,9 +4959,17 @@
 "죽은",
 "mor"
 ],
+"moto": [
+"오토바이",
+"moh-TOH"
+],
 "mots": [
 "말들",
 "moh"
+],
+"mousse": [
+"거품",
+"moos"
 ],
 "moustique": [
 "모기",
@@ -4871,6 +5067,10 @@
 "같은 (복수)",
 "mem"
 ],
+"mûri": [
+"성숙해진",
+"mew-REE"
+],
 "n'": [
 "~않다 (ne 축약)",
 "n"
@@ -4919,6 +5119,10 @@
 "아주 깨끗한",
 "nee-KEL"
 ],
+"nid": [
+"둥지",
+"nee"
+],
 "noir": [
 "검은",
 "nwahr"
@@ -4926,6 +5130,10 @@
 "noire": [
 "검은 (여성)",
 "nwahr"
+],
+"noisette": [
+"누아제트 (원래 뜻: 헤이즐넛)",
+"nwah-ZET"
 ],
 "nombriliste": [
 "자기중심적인",
@@ -5015,9 +5223,17 @@
 "의무적으로",
 "oh-blee-gah-twahr-MAHN"
 ],
+"obligé": [
+"의무인",
+"oh-blee-ZHAY"
+],
 "obtenir": [
 "얻다",
 "ob-tuh-NEER"
+],
+"obtenu": [
+"얻은",
+"ob-tuh-NEW"
 ],
 "occasion": [
 "중고 (d'occasion)",
@@ -5038,6 +5254,10 @@
 "odeur": [
 "냄새",
 "oh-DURR"
+],
+"offert": [
+"무료로 주는",
+"oh-FEHR"
 ],
 "officialisé": [
 "공식화한",
@@ -5731,6 +5951,10 @@
 "양",
 "por-SYOHN"
 ],
+"portons": [
+"(우리) 하자",
+"por-TOHN"
+],
 "pose": [
 "놓는다, 묻는다",
 "pohz"
@@ -5754,6 +5978,10 @@
 "pot": [
 "단지, 한잔 (prendre un pot)",
 "poh"
+],
+"potassé": [
+"열심히 공부한",
+"poh-tah-SAY"
 ],
 "poule": [
 "암탉",
@@ -5786,6 +6014,10 @@
 "pouvoir": [
 "할 수 있다",
 "poo-VWAHR"
+],
+"poème": [
+"시",
+"poh-EM"
 ],
 "pratique": [
 "편리한",
@@ -6055,6 +6287,10 @@
 "양",
 "kahn-tee-TAY"
 ],
+"quarantaine": [
+"40대, 마흔 살 무렵",
+"kah-rahn-TEN"
+],
 "quarante": [
 "마흔",
 "kah-RAHNT"
@@ -6158,6 +6394,10 @@
 "radio": [
 "라디오",
 "rah-DYOH"
+],
+"rafraîchissant": [
+"상쾌한",
+"rah-freh-shee-SAHN"
 ],
 "ragots": [
 "뒷담화",
@@ -6263,6 +6503,10 @@
 "긁힌",
 "ray-YAY"
 ],
+"rebours": [
+"거꾸로 (compte à rebours: 카운트다운)",
+"ruh-BOOR"
+],
 "recevoir": [
 "받다",
 "ruh-suh-VWAHR"
@@ -6286,6 +6530,10 @@
 "recycle": [
 "재활용한다",
 "ruh-SEE-kluh"
+],
+"redoubler": [
+"유급하다",
+"ruh-doo-BLAY"
 ],
 "redémarrer": [
 "재시작하다",
@@ -6378,6 +6626,10 @@
 "remue": [
 "젓는다",
 "ruh-MEW"
+],
+"remémorer": [
+"떠올리다 (se remémorer)",
+"ruh-may-moh-RAY"
 ],
 "rencard": [
 "데이트 (구어)",
@@ -6751,6 +7003,10 @@
 "예약된",
 "ray-zair-VAY"
 ],
+"résolutions": [
+"결심",
+"ray-zoh-lew-SYOHN"
+],
 "résultats": [
 "결과들",
 "ray-zewl-TAH"
@@ -6771,9 +7027,17 @@
 "성공",
 "ray-ew-SEET"
 ],
+"réveillon": [
+"명절 전날 밤 만찬",
+"ray-veh-YOHN"
+],
 "révisant": [
 "복습하면서",
 "ray-vee-ZAHN"
+],
+"révise": [
+"복습하다",
+"ray-VEEZ"
 ],
 "réviser": [
 "복습하다",
@@ -6855,6 +7119,10 @@
 "~ 없이",
 "sahn"
 ],
+"sapin": [
+"전나무, 크리스마스트리",
+"sah-PAN"
+],
 "sardines": [
 "정어리들",
 "sar-DEEN"
@@ -6903,6 +7171,10 @@
 "부차적인 (effet secondaire: 부작용)",
 "suh-gohn-DAIR"
 ],
+"seconde": [
+"고등학교 1학년",
+"suh-GOHND"
+],
 "secouru": [
 "구조된",
 "suh-koo-REW"
@@ -6910,6 +7182,10 @@
 "secoué": [
 "흔들린",
 "suh-koo-AY"
+],
+"secret": [
+"비밀의",
+"suh-KREH"
 ],
 "sel": [
 "소금",
@@ -6970,6 +7246,10 @@
 "serrurier": [
 "열쇠공",
 "seh-rew-RYAY"
+],
+"serré": [
+"(커피가) 진한",
+"seh-RAY"
 ],
 "serrés": [
 "빽빽한",
@@ -7175,6 +7455,10 @@
 "숨 돌리다",
 "soo-FLAY"
 ],
+"souhaiter": [
+"기원하다, 바라다",
+"sweh-TAY"
+],
 "soulagés": [
 "안도한",
 "soo-lah-ZHAY"
@@ -7259,6 +7543,10 @@
 "설탕",
 "SEW-kruh"
 ],
+"sucrer": [
+"설탕을 넣다",
+"sew-KRAY"
+],
 "suffit": [
 "충분하다",
 "sew-FEE"
@@ -7323,6 +7611,10 @@
 "형광펜 칠한",
 "sewr-lee-NYAY"
 ],
+"surprise": [
+"깜짝 (놀람)",
+"sewr-PREEZ"
+],
 "sursauter": [
 "깜짝 놀라다",
 "sewr-soh-TAY"
@@ -7362,6 +7654,10 @@
 "sécheresse": [
 "가뭄",
 "say-SHRES"
+],
+"séché": [
+"빼먹은",
+"say-SHAY"
 ],
 "sécu": [
 "건강 보험 (구어)",
@@ -7595,6 +7891,10 @@
 "미지근한",
 "tyed"
 ],
+"toast": [
+"건배",
+"tohst"
+],
 "toi": [
 "너",
 "twah"
@@ -7654,6 +7954,10 @@
 "touristes": [
 "관광객들",
 "too-REEST"
+],
+"tournant": [
+"전환점",
+"toor-NAHN"
 ],
 "tournoi": [
 "대회",
@@ -7770,6 +8074,10 @@
 "tribunal": [
 "법원",
 "tree-bew-NAHL"
+],
+"tricher": [
+"커닝하다, 속이다",
+"tree-SHAY"
 ],
 "trie": [
 "분리한다",
@@ -8243,6 +8551,10 @@
 "여행하다",
 "vwah-yah-ZHAY"
 ],
+"voyages": [
+"여행",
+"vwah-YAHZH"
+],
 "vrac": [
 "무게 단위 판매 (en vrac)",
 "vrahk"
@@ -8402,6 +8714,10 @@
 "électricité": [
 "전기",
 "ay-lek-tree-see-TAY"
+],
+"élever": [
+"키우다",
+"ay-luh-VAY"
 ],
 "émettent": [
 "배출한다",
