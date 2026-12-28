@@ -681,7 +681,6 @@
 
         const input = $('answer-input');
         input.value = '';
-        input.readOnly = false;
         input.classList.remove('answer');
         input.focus();
         fitQuizToKeyboard();
@@ -709,7 +708,6 @@
         isProcessing = true;
         const input = $('answer-input');
         const mark = $('feedback-mark');
-        input.readOnly = true;
 
         if (isCorrect) {
             correctCount++;
@@ -742,6 +740,10 @@
         if (answers.includes(normalizeAnswer(e.target.value))) handleAnswerFeedback(true);
     });
 
+    // 정답·오답 표시 중에는 입력만 막는다. 입력칸을 잠그거나(readOnly) 포커스를 빼면
+    // 휴대폰 키보드가 내려가서 문제마다 다시 눌러야 하므로, 키보드는 계속 띄워 둔다.
+    $('answer-input').addEventListener('beforeinput', e => { if (isProcessing) e.preventDefault(); });
+    $('btn-pass').addEventListener('pointerdown', e => e.preventDefault());
     $('btn-pass').addEventListener('click', () => handleAnswerFeedback(false));
     $('btn-quiz-exit').addEventListener('click', () => {
         clearTimeout(feedbackTimer);
