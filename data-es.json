@@ -3402,6 +3402,249 @@
         ]
     },
     {
+        "title": "Medio ambiente y desechables (환경과 일회용품) ♻️",
+        "date": "2026-11-09",
+        "questions": [
+            {
+                "meaning": "일회용의",
+                "answers": ["de usar y tirar"],
+                "sentence": "Intento no comprar vasos ___."
+            },
+            {
+                "meaning": "재활용하다",
+                "answers": ["reciclar", "reciclo"],
+                "sentence": "En casa ___ el papel y el vidrio."
+            },
+            {
+                "meaning": "버리다",
+                "answers": ["tirar", "tiro"],
+                "sentence": "¿Dónde ___ las pilas usadas?"
+            },
+            {
+                "meaning": "분리수거하다",
+                "answers": ["separar la basura", "separamos la basura"],
+                "sentence": "En mi edificio todos ___."
+            },
+            {
+                "meaning": "친환경적인",
+                "answers": ["ecológico"],
+                "sentence": "Este detergente es ___ y no contamina el agua."
+            },
+            {
+                "meaning": "비닐봉지",
+                "answers": ["bolsa de plástico"],
+                "sentence": "En el súper ya cobran la ___."
+            },
+            {
+                "meaning": "빨대",
+                "answers": ["pajita"],
+                "sentence": "¿Me pones el zumo sin ___, por favor?"
+            },
+            {
+                "meaning": "음식물 쓰레기",
+                "answers": ["restos orgánicos"],
+                "sentence": "Los ___ van al contenedor marrón."
+            },
+            {
+                "meaning": "낭비하다",
+                "answers": ["desperdiciar", "desperdicies"],
+                "sentence": "No ___ comida, guarda lo que sobre."
+            },
+            {
+                "meaning": "다회용 컵, 텀블러",
+                "answers": ["taza reutilizable"],
+                "sentence": "Si traes tu ___, te hacen descuento."
+            },
+            {
+                "meaning": "분해되다, 썩다",
+                "answers": ["descomponerse"],
+                "sentence": "El plástico tarda cientos de años en ___."
+            },
+            {
+                "meaning": "쓰레기 매립장",
+                "answers": ["vertedero"],
+                "sentence": "Gran parte de la basura acaba en el ___."
+            },
+            {
+                "meaning": "배출하다",
+                "answers": ["emitir", "emiten"],
+                "sentence": "Los coches viejos ___ más CO2."
+            },
+            {
+                "meaning": "탄소 발자국",
+                "answers": ["huella de carbono"],
+                "sentence": "Viajar en avión aumenta mucho tu ___."
+            },
+            {
+                "meaning": "(대형) 재활용 수거장",
+                "answers": ["punto limpio"],
+                "sentence": "Llevé el sofá viejo al ___."
+            }
+        ]
+    },
+    {
+        "title": "Salud y suplementos (건강과 영양제) 💊",
+        "date": "2026-11-16",
+        "questions": [
+            {
+                "meaning": "영양제, 보충제",
+                "answers": ["suplemento"],
+                "sentence": "Tomo un ___ de vitamina D en invierno."
+            },
+            {
+                "meaning": "면역력",
+                "answers": ["defensas"],
+                "sentence": "Con el frío, me bajan las ___."
+            },
+            {
+                "meaning": "(약을) 먹다",
+                "answers": ["tomarse", "tómate"],
+                "sentence": "___ la pastilla después de comer."
+            },
+            {
+                "meaning": "처방하다",
+                "answers": ["recetar", "recetó"],
+                "sentence": "El médico me ___ antibióticos."
+            },
+            {
+                "meaning": "피로",
+                "answers": ["cansancio"],
+                "sentence": "Llevo semanas con un ___ que no se me quita."
+            },
+            {
+                "meaning": "단백질",
+                "answers": ["proteína"],
+                "sentence": "Después del gimnasio tomo un batido de ___."
+            },
+            {
+                "meaning": "결핍",
+                "answers": ["carencia"],
+                "sentence": "Tengo ___ de hierro."
+            },
+            {
+                "meaning": "처방전 없이",
+                "answers": ["sin receta"],
+                "sentence": "Este jarabe se vende ___."
+            },
+            {
+                "meaning": "연골",
+                "answers": ["cartílago"],
+                "sentence": "Tengo desgastado el ___ de la rodilla."
+            },
+            {
+                "meaning": "염증",
+                "answers": ["inflamación"],
+                "sentence": "El hielo ayuda a bajar la ___."
+            },
+            {
+                "meaning": "항산화제",
+                "answers": ["antioxidante"],
+                "sentence": "El té verde es un buen ___."
+            },
+            {
+                "meaning": "복용량",
+                "answers": ["dosis"],
+                "sentence": "No superes la ___ recomendada."
+            },
+            {
+                "meaning": "회복 중이다, 낫는 중이다",
+                "answers": ["ir mejorando"],
+                "sentence": "Ya estoy tomando el jarabe y voy a ___ poco a poco."
+            },
+            {
+                "meaning": "(몸이) 으슬으슬한, 몸살 기운",
+                "answers": ["destemplado"],
+                "sentence": "Me noto ___, creo que me estoy resfriando."
+            },
+            {
+                "meaning": "유산균 (프로바이오틱스)",
+                "answers": ["probiótico"],
+                "sentence": "Tomo un ___ para la digestión."
+            }
+        ]
+    },
+    {
+        "title": "Dinero y hábitos de gasto (돈 관리와 소비 습관) 💸",
+        "date": "2026-11-23",
+        "questions": [
+            {
+                "meaning": "충동구매",
+                "answers": ["compra compulsiva"],
+                "sentence": "Esa chaqueta fue una ___, nunca me la pongo."
+            },
+            {
+                "meaning": "낭비하다, 펑펑 쓰다",
+                "answers": ["derrochar", "derrochas"],
+                "sentence": "Siempre ___ en ropa y luego no tienes nada."
+            },
+            {
+                "meaning": "근근이 버티다",
+                "answers": ["ir tirando"],
+                "sentence": "Con este sueldo vamos ___, pero sin lujos."
+            },
+            {
+                "meaning": "가성비",
+                "answers": ["relación calidad-precio"],
+                "sentence": "Este móvil tiene muy buena ___."
+            },
+            {
+                "meaning": "저금통",
+                "answers": ["hucha"],
+                "sentence": "Meto las monedas sueltas en la ___."
+            },
+            {
+                "meaning": "돈을 아낌없이 쓰다",
+                "answers": ["tirar la casa por la ventana", "tiraron la casa por la ventana"],
+                "sentence": "Para su boda ___."
+            },
+            {
+                "meaning": "지출을 줄이다",
+                "answers": ["recortar gastos"],
+                "sentence": "Este mes tenemos que ___."
+            },
+            {
+                "meaning": "빈털터리인",
+                "answers": ["sin blanca"],
+                "sentence": "No puedo salir hoy, estoy ___."
+            },
+            {
+                "meaning": "절약하는 사람",
+                "answers": ["ahorrador"],
+                "sentence": "Mi hermano es muy ___ y nunca compra nada caro."
+            },
+            {
+                "meaning": "(형편이) 되다",
+                "answers": ["permitirse", "permitirme"],
+                "sentence": "Ahora mismo no puedo ___ un coche nuevo."
+            },
+            {
+                "meaning": "중고의",
+                "answers": ["de segunda mano"],
+                "sentence": "Compré la bici ___."
+            },
+            {
+                "meaning": "월급날",
+                "answers": ["día de cobro"],
+                "sentence": "Hasta el ___ no salgo a cenar."
+            },
+            {
+                "meaning": "영수증",
+                "answers": ["ticket"],
+                "sentence": "Guarda el ___ por si tienes que devolverlo."
+            },
+            {
+                "meaning": "빚",
+                "answers": ["deuda"],
+                "sentence": "Tiene una ___ enorme con el banco."
+            },
+            {
+                "meaning": "(빚을) 다 갚다",
+                "answers": ["saldar", "saldé"],
+                "sentence": "Por fin ___ el préstamo del coche."
+            }
+        ]
+    },
+    {
         "title": "Problemas con el móvil (스마트폰 고장과 문제) 📱",
         "date": "2026-12-28",
         "questions": [

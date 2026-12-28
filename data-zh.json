@@ -4032,6 +4032,294 @@
         ]
     },
     {
+        "title": "环保与一次性用品 (환경과 일회용품) ♻️",
+        "date": "2026-11-09",
+        "questions": [
+            {
+                "meaning": "일회용의",
+                "answers": ["一次性"],
+                "reading": "yícìxìng",
+                "sentence": "尽量少用___筷子。"
+            },
+            {
+                "meaning": "회수하다, 재활용하다",
+                "answers": ["回收"],
+                "reading": "huíshōu",
+                "sentence": "这些瓶子可以___再利用。"
+            },
+            {
+                "meaning": "버리다",
+                "answers": ["扔掉"],
+                "reading": "rēngdiào",
+                "sentence": "过期的食物都___吧。"
+            },
+            {
+                "meaning": "쓰레기 분리수거",
+                "answers": ["垃圾分类"],
+                "reading": "lājī fēnlèi",
+                "sentence": "上海从2019年开始实行___。"
+            },
+            {
+                "meaning": "친환경적인",
+                "answers": ["环保"],
+                "reading": "huánbǎo",
+                "sentence": "这种袋子很___，可以降解。"
+            },
+            {
+                "meaning": "장바구니를 챙겨 가다",
+                "answers": ["自带购物袋"],
+                "reading": "zìdài gòuwùdài",
+                "sentence": "现在超市不送袋子，最好___。"
+            },
+            {
+                "meaning": "빨대",
+                "answers": ["吸管"],
+                "reading": "xīguǎn",
+                "sentence": "这家店不提供塑料___了。"
+            },
+            {
+                "meaning": "음식물 쓰레기",
+                "answers": ["厨余垃圾"],
+                "reading": "chúyú lājī",
+                "sentence": "___要单独扔到绿色垃圾桶里。"
+            },
+            {
+                "meaning": "낭비하다",
+                "answers": ["浪费"],
+                "reading": "làngfèi",
+                "sentence": "吃不完别点那么多，太___了。"
+            },
+            {
+                "meaning": "보온병, 텀블러",
+                "answers": ["保温杯"],
+                "reading": "bǎowēnbēi",
+                "sentence": "我每天带___上班。"
+            },
+            {
+                "meaning": "분해되다",
+                "answers": ["降解"],
+                "reading": "jiàngjiě",
+                "sentence": "塑料很难___。"
+            },
+            {
+                "meaning": "매립지",
+                "answers": ["填埋场"],
+                "reading": "tiánmáichǎng",
+                "sentence": "大部分垃圾都被运到了___。"
+            },
+            {
+                "meaning": "배출하다",
+                "answers": ["排放"],
+                "reading": "páifàng",
+                "sentence": "工厂要减少废气___。"
+            },
+            {
+                "meaning": "탄소 발자국",
+                "answers": ["碳足迹"],
+                "reading": "tàn zújì",
+                "sentence": "坐飞机会大大增加你的___。"
+            },
+            {
+                "meaning": "음식 남기지 않기 운동",
+                "answers": ["光盘行动"],
+                "reading": "guāngpán xíngdòng",
+                "sentence": "食堂提倡___，吃多少点多少。"
+            }
+        ]
+    },
+    {
+        "title": "健康与保健品 (건강과 영양제) 💊",
+        "date": "2026-11-16",
+        "questions": [
+            {
+                "meaning": "건강식품, 영양제",
+                "answers": ["保健品"],
+                "reading": "bǎojiànpǐn",
+                "sentence": "我妈每天吃好几种___。"
+            },
+            {
+                "meaning": "면역력",
+                "answers": ["免疫力"],
+                "reading": "miǎnyìlì",
+                "sentence": "睡眠不足会降低___。"
+            },
+            {
+                "meaning": "약을 먹다",
+                "answers": ["吃药"],
+                "reading": "chī yào",
+                "sentence": "饭后记得___。"
+            },
+            {
+                "meaning": "처방",
+                "answers": ["处方"],
+                "reading": "chǔfāng",
+                "sentence": "医生给我开了___。"
+            },
+            {
+                "meaning": "피로",
+                "answers": ["疲劳"],
+                "reading": "píláo",
+                "sentence": "长期加班让他非常___。"
+            },
+            {
+                "meaning": "단백질",
+                "answers": ["蛋白质"],
+                "reading": "dànbáizhì",
+                "sentence": "健身以后要补充___。"
+            },
+            {
+                "meaning": "결핍되다",
+                "answers": ["缺乏"],
+                "reading": "quēfá",
+                "sentence": "你可能___维生素D。"
+            },
+            {
+                "meaning": "일반 의약품",
+                "answers": ["非处方药"],
+                "reading": "fēi chǔfāngyào",
+                "sentence": "感冒不严重的话，吃点___就行。"
+            },
+            {
+                "meaning": "연골",
+                "answers": ["软骨"],
+                "reading": "ruǎngǔ",
+                "sentence": "他膝盖的___磨损了。"
+            },
+            {
+                "meaning": "염증이 생기다",
+                "answers": ["发炎"],
+                "reading": "fāyán",
+                "sentence": "嗓子___了，说话很疼。"
+            },
+            {
+                "meaning": "항산화",
+                "answers": ["抗氧化"],
+                "reading": "kàng yǎnghuà",
+                "sentence": "蓝莓有___的作用。"
+            },
+            {
+                "meaning": "복용량",
+                "answers": ["剂量"],
+                "reading": "jìliàng",
+                "sentence": "请按照___服用。"
+            },
+            {
+                "meaning": "회복하다",
+                "answers": ["恢复"],
+                "reading": "huīfù",
+                "sentence": "他做完手术___得很快。"
+            },
+            {
+                "meaning": "증상",
+                "answers": ["症状"],
+                "reading": "zhèngzhuàng",
+                "sentence": "你有什么___？"
+            },
+            {
+                "meaning": "유산균 (프로바이오틱스)",
+                "answers": ["益生菌"],
+                "reading": "yìshēngjūn",
+                "sentence": "喝酸奶补充___。"
+            }
+        ]
+    },
+    {
+        "title": "理财与消费习惯 (돈 관리와 소비 습관) 💸",
+        "date": "2026-11-23",
+        "questions": [
+            {
+                "meaning": "충동 소비",
+                "answers": ["冲动消费"],
+                "reading": "chōngdòng xiāofèi",
+                "sentence": "打折的时候最容易___。"
+            },
+            {
+                "meaning": "돈을 함부로 쓰다",
+                "answers": ["乱花钱"],
+                "reading": "luàn huā qián",
+                "sentence": "你别再___了，下个月还要交房租。"
+            },
+            {
+                "meaning": "꼼꼼히 따져 쓰다",
+                "answers": ["精打细算"],
+                "reading": "jīng dǎ xì suàn",
+                "sentence": "她过日子很___，从不浪费。"
+            },
+            {
+                "meaning": "가성비",
+                "answers": ["性价比"],
+                "reading": "xìngjiàbǐ",
+                "sentence": "这款手机___很高。"
+            },
+            {
+                "meaning": "저축하다",
+                "answers": ["存钱"],
+                "reading": "cún qián",
+                "sentence": "我每个月___准备去旅行。"
+            },
+            {
+                "meaning": "(쇼핑에) 지르다 (손을 자르고 싶다)",
+                "answers": ["剁手"],
+                "reading": "duòshǒu",
+                "sentence": "双十一又___了，买了一堆没用的东西。"
+            },
+            {
+                "meaning": "아껴 쓰다",
+                "answers": ["省着花"],
+                "reading": "shěng zhe huā",
+                "sentence": "这个月钱不多，得___。"
+            },
+            {
+                "meaning": "돈이 없어 흙 먹다 (빈털터리)",
+                "answers": ["吃土"],
+                "reading": "chī tǔ",
+                "sentence": "买完新手机，这个月只能___了。"
+            },
+            {
+                "meaning": "검소하다",
+                "answers": ["节俭"],
+                "reading": "jiéjiǎn",
+                "sentence": "我爷爷一辈子都很___。"
+            },
+            {
+                "meaning": "살 여유가 되다",
+                "answers": ["买得起"],
+                "reading": "mǎi de qǐ",
+                "sentence": "这个价格我还___。"
+            },
+            {
+                "meaning": "중고의",
+                "answers": ["二手"],
+                "reading": "èrshǒu",
+                "sentence": "我买了一辆___车。"
+            },
+            {
+                "meaning": "월급이 나오다",
+                "answers": ["发工资"],
+                "reading": "fā gōngzī",
+                "sentence": "下周五___。"
+            },
+            {
+                "meaning": "재테크하다",
+                "answers": ["理财"],
+                "reading": "lǐcái",
+                "sentence": "她很会___，三十岁就买了房。"
+            },
+            {
+                "meaning": "빚을 지다",
+                "answers": ["欠债"],
+                "reading": "qiànzhài",
+                "sentence": "他做生意失败，___了几十万。"
+            },
+            {
+                "meaning": "가계부를 쓰다",
+                "answers": ["记账"],
+                "reading": "jìzhàng",
+                "sentence": "我用手机App___。"
+            }
+        ]
+    },
+    {
         "title": "手机出毛病了 (스마트폰 문제) 📱",
         "date": "2026-12-28",
         "questions": [

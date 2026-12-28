@@ -4032,6 +4032,294 @@
         ]
     },
     {
+        "title": "環境と使い捨て (환경과 일회용품) ♻️",
+        "date": "2026-11-09",
+        "questions": [
+            {
+                "meaning": "일회용",
+                "answers": ["使い捨て"],
+                "reading": "つかいすて",
+                "sentence": "___のプラスチック容器を減らしたい。"
+            },
+            {
+                "meaning": "재활용 쓰레기",
+                "answers": ["資源ごみ"],
+                "reading": "しげんごみ",
+                "sentence": "火曜日は___の日だ。"
+            },
+            {
+                "meaning": "버리다",
+                "answers": ["捨てる", "捨てて"],
+                "reading": "すてる",
+                "sentence": "空き缶はここに___ください。"
+            },
+            {
+                "meaning": "분리수거",
+                "answers": ["分別"],
+                "reading": "ぶんべつ",
+                "sentence": "ゴミの___をきちんとしよう。"
+            },
+            {
+                "meaning": "친환경적인",
+                "answers": ["環境にやさしい"],
+                "reading": "かんきょうにやさしい",
+                "sentence": "なるべく___商品を選ぶようにしている。"
+            },
+            {
+                "meaning": "장바구니 (에코백)",
+                "answers": ["マイバッグ"],
+                "reading": "まいばっぐ",
+                "sentence": "レジ袋は有料なので、___を持っていく。"
+            },
+            {
+                "meaning": "빨대",
+                "answers": ["ストロー"],
+                "reading": "すとろー",
+                "sentence": "紙の___はすぐふにゃふにゃになる。"
+            },
+            {
+                "meaning": "음식물 쓰레기",
+                "answers": ["生ごみ"],
+                "reading": "なまごみ",
+                "sentence": "___は水気を切ってから捨ててね。"
+            },
+            {
+                "meaning": "아깝다",
+                "answers": ["もったいない"],
+                "reading": "もったいない",
+                "sentence": "まだ食べられるのに捨てるなんて___。"
+            },
+            {
+                "meaning": "텀블러 (개인 물병)",
+                "answers": ["マイボトル"],
+                "reading": "まいぼとる",
+                "sentence": "カフェに___を持っていくと割引になる。"
+            },
+            {
+                "meaning": "분해되다",
+                "answers": ["分解される", "分解され"],
+                "reading": "ぶんかいされる",
+                "sentence": "プラスチックは何百年も___ない。"
+            },
+            {
+                "meaning": "매립지",
+                "answers": ["埋め立て地"],
+                "reading": "うめたてち",
+                "sentence": "ゴミの多くは___に運ばれる。"
+            },
+            {
+                "meaning": "배출",
+                "answers": ["排出"],
+                "reading": "はいしゅつ",
+                "sentence": "工場の二酸化炭素の___を減らす。"
+            },
+            {
+                "meaning": "탈탄소",
+                "answers": ["脱炭素"],
+                "reading": "だつたんそ",
+                "sentence": "会社全体で___に取り組んでいる。"
+            },
+            {
+                "meaning": "줄이다",
+                "answers": ["減らす", "減らそう"],
+                "reading": "へらす",
+                "sentence": "プラスチックの使用を___。"
+            }
+        ]
+    },
+    {
+        "title": "健康とサプリ (건강과 영양제) 💊",
+        "date": "2026-11-16",
+        "questions": [
+            {
+                "meaning": "영양제, 보충제",
+                "answers": ["サプリ"],
+                "reading": "さぷり",
+                "sentence": "毎朝ビタミンの___を飲んでいる。"
+            },
+            {
+                "meaning": "면역력",
+                "answers": ["免疫力"],
+                "reading": "めんえきりょく",
+                "sentence": "睡眠不足だと___が落ちる。"
+            },
+            {
+                "meaning": "(약을) 복용하다",
+                "answers": ["服用する", "服用して"],
+                "reading": "ふくようする",
+                "sentence": "この薬は食後に___ください。"
+            },
+            {
+                "meaning": "처방",
+                "answers": ["処方"],
+                "reading": "しょほう",
+                "sentence": "医者に抗生物質を___された。"
+            },
+            {
+                "meaning": "피로가 쌓이다",
+                "answers": ["疲れがたまる", "疲れがたまって"],
+                "reading": "つかれがたまる",
+                "sentence": "残業続きで___いる。"
+            },
+            {
+                "meaning": "단백질",
+                "answers": ["タンパク質"],
+                "reading": "たんぱくしつ",
+                "sentence": "筋トレの後は___をしっかりとろう。"
+            },
+            {
+                "meaning": "부족, 결핍",
+                "answers": ["不足"],
+                "reading": "ふそく",
+                "sentence": "ビタミンDが___していると言われた。"
+            },
+            {
+                "meaning": "일반 의약품 (처방전 없이 사는 약)",
+                "answers": ["市販薬"],
+                "reading": "しはんやく",
+                "sentence": "軽い風邪なら___で十分だ。"
+            },
+            {
+                "meaning": "연골",
+                "answers": ["軟骨"],
+                "reading": "なんこつ",
+                "sentence": "ひざの___がすり減っている。"
+            },
+            {
+                "meaning": "염증",
+                "answers": ["炎症"],
+                "reading": "えんしょう",
+                "sentence": "のどに___が起きている。"
+            },
+            {
+                "meaning": "항산화",
+                "answers": ["抗酸化"],
+                "reading": "こうさんか",
+                "sentence": "ブルーベリーには___作用がある。"
+            },
+            {
+                "meaning": "복용량, 용량",
+                "answers": ["用量"],
+                "reading": "ようりょう",
+                "sentence": "___を守って飲んでください。"
+            },
+            {
+                "meaning": "회복",
+                "answers": ["回復"],
+                "reading": "かいふく",
+                "sentence": "風邪から___するのに一週間かかった。"
+            },
+            {
+                "meaning": "증상",
+                "answers": ["症状"],
+                "reading": "しょうじょう",
+                "sentence": "どんな___がありますか？"
+            },
+            {
+                "meaning": "유산균",
+                "answers": ["乳酸菌"],
+                "reading": "にゅうさんきん",
+                "sentence": "ヨーグルトの___でお腹の調子がいい。"
+            }
+        ]
+    },
+    {
+        "title": "お金の使い方 (돈 관리와 소비 습관) 💸",
+        "date": "2026-11-23",
+        "questions": [
+            {
+                "meaning": "충동적으로",
+                "answers": ["衝動的に"],
+                "reading": "しょうどうてきに",
+                "sentence": "セールで___買ってしまった。"
+            },
+            {
+                "meaning": "과소비, 너무 많이 씀",
+                "answers": ["使いすぎ"],
+                "reading": "つかいすぎ",
+                "sentence": "今月はカードの___に気をつけないと。"
+            },
+            {
+                "meaning": "지갑을 닫다, 돈을 아끼다",
+                "answers": ["財布のひもを締める", "財布のひもを締め"],
+                "reading": "さいふのひもをしめる",
+                "sentence": "来月まで___なきゃ。"
+            },
+            {
+                "meaning": "가성비",
+                "answers": ["コスパ"],
+                "reading": "こすぱ",
+                "sentence": "この店は量が多くて___がいい。"
+            },
+            {
+                "meaning": "저금",
+                "answers": ["貯金"],
+                "reading": "ちょきん",
+                "sentence": "旅行のために毎月___している。"
+            },
+            {
+                "meaning": "돈을 펑펑 씀",
+                "answers": ["散財"],
+                "reading": "さんざい",
+                "sentence": "ボーナスで___してしまった。"
+            },
+            {
+                "meaning": "지출을 줄이다",
+                "answers": ["出費を抑える", "出費を抑えて"],
+                "reading": "しゅっぴをおさえる",
+                "sentence": "外食を減らして___いる。"
+            },
+            {
+                "meaning": "텅 빈 (빈털터리)",
+                "answers": ["すっからかん"],
+                "reading": "すっからかん",
+                "sentence": "給料日前で財布が___だ。"
+            },
+            {
+                "meaning": "절약가, 알뜰한 사람",
+                "answers": ["節約家"],
+                "reading": "せつやくか",
+                "sentence": "彼は___で、無駄なものは一切買わない。"
+            },
+            {
+                "meaning": "(가격이) 손에 닿다, 살 만하다",
+                "answers": ["手が届く"],
+                "reading": "てがとどく",
+                "sentence": "この値段なら私にも___。"
+            },
+            {
+                "meaning": "중고",
+                "answers": ["中古"],
+                "reading": "ちゅうこ",
+                "sentence": "___のスマホを買った。"
+            },
+            {
+                "meaning": "(월급에서) 공제",
+                "answers": ["天引き"],
+                "reading": "てんびき",
+                "sentence": "税金は給料から___される。"
+            },
+            {
+                "meaning": "포인트 모으기 활동",
+                "answers": ["ポイ活"],
+                "reading": "ぽいかつ",
+                "sentence": "___でコンビニのポイントを貯めている。"
+            },
+            {
+                "meaning": "대출 (할부)",
+                "answers": ["ローン"],
+                "reading": "ろーん",
+                "sentence": "家の___がまだ30年残っている。"
+            },
+            {
+                "meaning": "돈 들 일이 많음",
+                "answers": ["物入り"],
+                "reading": "ものいり",
+                "sentence": "年末は何かと___だ。"
+            }
+        ]
+    },
+    {
         "title": "スマホのトラブル (스마트폰 문제) 📱",
         "date": "2026-12-28",
         "questions": [
