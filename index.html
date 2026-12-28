@@ -161,6 +161,17 @@
         #answer-input { width: 100%; padding: 16px; border: 2px solid transparent; border-radius: 18px; outline: none; background: var(--tone-2); font-size: 21px; font-weight: 600; text-align: center; transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s; }
         #answer-input:focus { border-color: var(--tone-4); background: var(--white); box-shadow: 0 4px 12px oklch(0.22 0.035 var(--hue) / 0.1); }
         #answer-input.answer { color: var(--tone-6); font-style: italic; }
+        /* 일본어·중국어는 띄어쓰기가 없으니 글자 단위로 줄을 바꾼다 (keep-all이면 한 줄로 넘쳐 잘린다) */
+        :lang(ja).sentence, :lang(zh).sentence, :lang(ja).s-sentence, :lang(zh).s-sentence { word-break: normal; line-break: strict; }
+        /* 객관식 (영어 말고 다른 언어: 키보드로 치기 어려워서) */
+        .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .choice { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 64px; padding: 10px 8px; border: 0; border-radius: 16px; background: var(--tone-2); box-shadow: 0 3px 0 var(--tone-3); font-size: 19px; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; transition: transform 0.08s, background-color 0.15s; }
+        .choice:active { transform: translateY(3px); box-shadow: 0 0 0 var(--tone-3); }
+        .choice small { color: var(--tone-5); font-size: 13px; font-weight: 500; }
+        .choice.right { background: var(--tone-6); box-shadow: 0 3px 0 var(--tone-7); color: var(--white); }
+        .choice.right small { color: var(--on-dark); }
+        .choice.picked-wrong { background: var(--tone-8); box-shadow: none; color: var(--white); opacity: 0.85; }
+        .choice:disabled { cursor: default; }
         .btn-pass { width: auto; min-height: 54px; margin: 0 -8px; border-radius: 20px; background: var(--white); box-shadow: 0 6px 16px oklch(0.22 0.035 var(--hue) / 0.1); color: var(--tone-7); }
         .btn-pass:active { transform: scale(0.97); }
         #feedback-mark { position: absolute; top: 40%; left: 50%; z-index: 10; display: grid; place-items: center; width: 100px; height: 100px; border-radius: 28px; background: var(--tone-6); color: var(--white); pointer-events: none; transform: translate(-50%, -50%); animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
@@ -300,6 +311,7 @@
             <div id="feedback-mark" class="hidden" role="status"></div>
             <div id="q-meaning" class="meaning"></div>
             <div id="q-sentence" class="sentence" lang="en"></div>
+            <div id="choices" class="choices hidden"></div>
             <input type="text" id="answer-input" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="빈칸에 들어갈 영어">
         </div>
         <button id="btn-pass" class="btn btn-pass">모르겠음 (Pass)</button>
@@ -728,11 +740,57 @@
         $('q-sentence').textContent = q.sentence;
 
         const input = $('answer-input');
+        const useChoices = lang !== 'en';
+        input.classList.toggle('hidden', useChoices);
+        $('choices').classList.toggle('hidden', !useChoices);
+        if (useChoices) {
+            renderChoices(q);
+            return;
+        }
         input.value = '';
         input.readOnly = false;
         input.classList.remove('answer');
         input.focus();
         fitQuizToKeyboard();
+    }
+
+    // 보기 4개: 정답(예문에 들어갈 형태) + 같은 세트의 다른 단어 3개
+    const lastAnswer = q => q.answers[q.answers.length - 1];
+    function shuffle(list) {
+        for (let i = list.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [list[i], list[j]] = [list[j], list[i]];
+        }
+        return list;
+    }
+
+    function renderChoices(q) {
+        const seen = new Set([normalizeAnswer(lastAnswer(q))]);
+        const others = shuffle(currentQuiz.questions.filter(o => o !== q)).filter(o => {
+            const key = normalizeAnswer(lastAnswer(o));
+            if (seen.has(key)) return false;
+            seen.add(key);
+            return true;
+        }).slice(0, 3);
+
+        $('choices').replaceChildren(...shuffle([q, ...others]).map(o => {
+            const button = el('button', 'choice');
+            const text = lastAnswer(o);
+            button.lang = LANGS[lang].tts.split('-')[0];
+            button.append(text);
+            // 한자 읽기는 기본형일 때만 붙인다 (활용형과 읽기가 다르면 헷갈리니까)
+            if (o.reading && text === o.answers[0]) button.append(el('small', '', o.reading));
+            button.dataset.right = o === q ? '1' : '';
+            button.onclick = () => pickChoice(button);
+            return button;
+        }));
+    }
+
+    function pickChoice(button) {
+        if (isProcessing) return;
+        const correct = button.dataset.right === '1';
+        if (!correct) button.classList.add('picked-wrong');
+        handleAnswerFeedback(correct);
     }
 
     // 키보드가 올라오면 뜻부터 Pass 버튼까지 남은 화면에 들어오도록 스크롤합니다.
@@ -761,11 +819,15 @@
 
         if (isCorrect) {
             correctCount++;
-        } else {
+        } else if (lang === 'en') {
             const { answers } = currentQuiz.questions[currentQIndex];
             input.value = answers[answers.length - 1];
             input.classList.add('answer');
         }
+        $('choices').querySelectorAll('.choice').forEach(choice => {
+            choice.disabled = true;
+            if (choice.dataset.right === '1') choice.classList.add('right');
+        });
 
         mark.setAttribute('aria-label', isCorrect ? '정답' : '오답');
         mark.classList.toggle('wrong', !isCorrect);
