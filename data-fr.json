@@ -2916,6 +2916,492 @@
         ]
     },
     {
+        "title": "La météo et les saisons (날씨와 계절) 🌤️",
+        "date": "2026-09-28",
+        "questions": [
+            {
+                "meaning": "환절기",
+                "answers": ["changement de saison"],
+                "sentence": "Au ___, je tombe toujours malade."
+            },
+            {
+                "meaning": "쌀쌀한",
+                "answers": ["frais"],
+                "sentence": "Le matin, il fait ___, prends un pull."
+            },
+            {
+                "meaning": "따뜻하게 껴입다",
+                "answers": ["se couvrir", "couvre-toi"],
+                "sentence": "Il gèle dehors, ___ bien !"
+            },
+            {
+                "meaning": "체감 온도",
+                "answers": ["température ressentie"],
+                "sentence": "Il fait cinq degrés, mais la ___ est de zéro."
+            },
+            {
+                "meaning": "영하로",
+                "answers": ["sous zéro"],
+                "sentence": "Cette nuit, il fera trois degrés ___."
+            },
+            {
+                "meaning": "매서운 추위",
+                "answers": ["un froid de canard"],
+                "sentence": "Il fait ___ ce matin, j'ai les mains gelées."
+            },
+            {
+                "meaning": "포근한",
+                "answers": ["doux"],
+                "sentence": "Pour un mois de novembre, il fait plutôt ___."
+            },
+            {
+                "meaning": "꽃가루 알레르기",
+                "answers": ["rhume des foins"],
+                "sentence": "Au printemps, mon ___ me fait éternuer sans arrêt."
+            },
+            {
+                "meaning": "대기 오염 (미세먼지)",
+                "answers": ["pollution"],
+                "sentence": "Il y a un pic de ___ aujourd'hui, évitez le sport dehors."
+            },
+            {
+                "meaning": "소나기",
+                "answers": ["averse"],
+                "sentence": "J'ai pris une ___ en rentrant du travail."
+            },
+            {
+                "meaning": "후텁지근한 (폭풍 전처럼)",
+                "answers": ["lourd"],
+                "sentence": "Il fait ___ aujourd'hui, l'orage va éclater."
+            },
+            {
+                "meaning": "폭염",
+                "answers": ["canicule"],
+                "sentence": "Pendant la ___, on a fermé les volets toute la journée."
+            },
+            {
+                "meaning": "열대야",
+                "answers": ["nuit tropicale"],
+                "sentence": "Encore une ___ : impossible de dormir."
+            },
+            {
+                "meaning": "흠뻑 젖은",
+                "answers": ["trempé"],
+                "sentence": "J'ai oublié mon parapluie et je suis arrivé ___."
+            },
+            {
+                "meaning": "(하늘이) 개다",
+                "answers": ["se dégager", "se dégage"],
+                "sentence": "Après la pluie, le ciel ___ enfin."
+            }
+        ]
+    },
+    {
+        "title": "Sortir boire un verre (술자리 표현) 🍻",
+        "date": "2026-10-05",
+        "questions": [
+            {
+                "meaning": "각자 내다",
+                "answers": ["payer chacun sa part", "paie chacun sa part"],
+                "sentence": "On est cinq, on ___ ?"
+            },
+            {
+                "meaning": "숙취",
+                "answers": ["gueule de bois"],
+                "sentence": "J'ai une ___ terrible ce matin."
+            },
+            {
+                "meaning": "필름 끊김",
+                "answers": ["trou noir"],
+                "sentence": "J'ai eu un ___ : je ne me souviens pas comment je suis rentré."
+            },
+            {
+                "meaning": "술고래처럼 마시다",
+                "answers": ["comme un trou"],
+                "sentence": "Son oncle boit ___, mais il n'est jamais ivre."
+            },
+            {
+                "meaning": "술 약한 사람, 약골",
+                "answers": ["petit joueur"],
+                "sentence": "Deux bières et tu rentres ? T'es un ___ !"
+            },
+            {
+                "meaning": "짠! 건배! (구호)",
+                "answers": ["tchin-tchin"],
+                "sentence": "___ ! À notre réussite !"
+            },
+            {
+                "meaning": "맨정신인",
+                "answers": ["sobre"],
+                "sentence": "Il était le seul ___ de la soirée, alors il a conduit."
+            },
+            {
+                "meaning": "알딸딸하게 취한",
+                "answers": ["éméché"],
+                "sentence": "Après deux verres de vin, j'étais déjà ___."
+            },
+            {
+                "meaning": "완전히 꽐라가 된",
+                "answers": ["rond comme une queue de pelle"],
+                "sentence": "Il est rentré ___ et a dormi sur le canapé."
+            },
+            {
+                "meaning": "마지막 한 잔",
+                "answers": ["le dernier pour la route"],
+                "sentence": "Allez, on prend ___ et on rentre."
+            },
+            {
+                "meaning": "한턱 쏘다 (한 잔씩 돌리다)",
+                "answers": ["offrir une tournée", "offre une tournée"],
+                "sentence": "C'est mon anniversaire, j'___ à tout le monde !"
+            },
+            {
+                "meaning": "홀짝홀짝 마시다",
+                "answers": ["siroter", "sirote"],
+                "sentence": "Elle ___ son cocktail tranquillement en terrasse."
+            },
+            {
+                "meaning": "분위기를 풀다",
+                "answers": ["détendre l'atmosphère"],
+                "sentence": "Il a raconté une blague pour ___."
+            },
+            {
+                "meaning": "맥주 한 파인트",
+                "answers": ["pinte"],
+                "sentence": "On se prend une ___ après le boulot ?"
+            },
+            {
+                "meaning": "과음하다, 지나치게 먹다",
+                "answers": ["abuser", "abusé"],
+                "sentence": "J'ai un peu ___ du champagne hier soir."
+            }
+        ]
+    },
+    {
+        "title": "Émotions et humeurs (감정과 기분) 🎭",
+        "date": "2026-10-12",
+        "questions": [
+            {
+                "meaning": "귀찮은 일, 고생",
+                "answers": ["la galère"],
+                "sentence": "Refaire tout le dossier, c'est ___."
+            },
+            {
+                "meaning": "실망한",
+                "answers": ["déçu"],
+                "sentence": "J'étais ___ quand ils ont annulé le concert."
+            },
+            {
+                "meaning": "어색한, 민망한",
+                "answers": ["gênant"],
+                "sentence": "C'était ___ de croiser mon ex dans l'ascenseur."
+            },
+            {
+                "meaning": "(일이 많아) 벅찬",
+                "answers": ["débordé"],
+                "sentence": "Je suis ___ de travail cette semaine."
+            },
+            {
+                "meaning": "숨 막히는, 답답한",
+                "answers": ["étouffant"],
+                "sentence": "Ouvre la fenêtre, c'est ___ ici."
+            },
+            {
+                "meaning": "한시름 놓음",
+                "answers": ["un poids en moins"],
+                "sentence": "Le dossier est rendu : ça me fait ___."
+            },
+            {
+                "meaning": "살얼음판을 걷다, 눈치 보다",
+                "answers": ["marcher sur des œufs"],
+                "sentence": "Avec le nouveau chef, on doit ___."
+            },
+            {
+                "meaning": "어이없는 일, 말도 안 되는 것",
+                "answers": ["n'importe quoi"],
+                "sentence": "Il m'a fait payer deux fois ? C'est du ___ !"
+            },
+            {
+                "meaning": "삐지다, 토라지다",
+                "answers": ["bouder", "boude"],
+                "sentence": "Depuis qu'on ne l'a pas invité, il ___ dans son coin."
+            },
+            {
+                "meaning": "감동한, 벅찬",
+                "answers": ["ému"],
+                "sentence": "J'étais tellement ___ que j'en ai pleuré."
+            },
+            {
+                "meaning": "소름",
+                "answers": ["la chair de poule"],
+                "sentence": "Cette chanson me donne ___."
+            },
+            {
+                "meaning": "신경을 긁다, 거슬리다",
+                "answers": ["taper sur les nerfs", "me tape sur les nerfs"],
+                "sentence": "Ce bruit ___ depuis ce matin."
+            },
+            {
+                "meaning": "주눅 든, 쫀",
+                "answers": ["intimidé"],
+                "sentence": "Devant le directeur, je suis toujours un peu ___."
+            },
+            {
+                "meaning": "소외된",
+                "answers": ["mis à l'écart"],
+                "sentence": "À la soirée, je me suis senti ___."
+            },
+            {
+                "meaning": "기분이 안 좋은, 까칠한",
+                "answers": ["de mauvais poil"],
+                "sentence": "Il est ___ ce matin, ne lui parle pas."
+            }
+        ]
+    },
+    {
+        "title": "Relations et communication (관계와 소통) 🗣️",
+        "date": "2026-10-20",
+        "questions": [
+            {
+                "meaning": "연을 끊다, 손절하다",
+                "answers": ["couper les ponts", "coupé les ponts"],
+                "sentence": "J'ai ___ avec lui après cette histoire."
+            },
+            {
+                "meaning": "(잠수 타서) 소식 없음",
+                "answers": ["signe de vie"],
+                "sentence": "Depuis un mois, il ne donne plus ___."
+            },
+            {
+                "meaning": "계속 연락하다",
+                "answers": ["garder le contact", "gardé le contact"],
+                "sentence": "Même après le lycée, on a ___."
+            },
+            {
+                "meaning": "(약속을) 펑크 내다",
+                "answers": ["faire faux bond", "m'a fait faux bond"],
+                "sentence": "Je l'ai attendu une heure : il ___."
+            },
+            {
+                "meaning": "화해하다",
+                "answers": ["se réconcilier", "se sont réconciliés"],
+                "sentence": "Ils se sont disputés, mais ils ___ le lendemain."
+            },
+            {
+                "meaning": "죽이 잘 맞다, 통하다",
+                "answers": ["accrocher", "accroché"],
+                "sentence": "On a tout de suite ___ tous les deux."
+            },
+            {
+                "meaning": "선을 넘다",
+                "answers": ["dépasser les bornes", "dépasses les bornes"],
+                "sentence": "Là, tu ___ !"
+            },
+            {
+                "meaning": "지인, 아는 사람",
+                "answers": ["connaissance"],
+                "sentence": "Ce n'est pas un ami, juste une ___."
+            },
+            {
+                "meaning": "(밀당하며) 튕기다",
+                "answers": ["jouer les difficiles", "joue les difficiles"],
+                "sentence": "Elle répond après trois jours : elle ___."
+            },
+            {
+                "meaning": "수다쟁이, 소문 퍼뜨리는 사람",
+                "answers": ["commère"],
+                "sentence": "Ma voisine est une vraie ___, elle raconte tout à tout le monde."
+            },
+            {
+                "meaning": "거리를 두다",
+                "answers": ["prendre ses distances", "pris mes distances"],
+                "sentence": "Depuis, j'ai ___ avec lui."
+            },
+            {
+                "meaning": "앙심을 품다",
+                "answers": ["garder rancune"],
+                "sentence": "Il ne faut pas ___ pour une histoire d'il y a dix ans."
+            },
+            {
+                "meaning": "어울려 다니다",
+                "answers": ["traîner ensemble", "traînait ensemble"],
+                "sentence": "Au lycée, on ___ tous les week-ends."
+            },
+            {
+                "meaning": "뒤에서 (뒷담화)",
+                "answers": ["dans le dos"],
+                "sentence": "Elle dit du mal de moi ___."
+            },
+            {
+                "meaning": "인맥을 쌓다",
+                "answers": ["réseauter"],
+                "sentence": "Je vais à cette soirée pour ___."
+            }
+        ]
+    },
+    {
+        "title": "Le vocabulaire du crime (범죄 관련 단어) 🚨",
+        "date": "2026-10-26",
+        "questions": [
+            {
+                "meaning": "밀수",
+                "answers": ["contrebande"],
+                "sentence": "Il a été arrêté pour ___ de cigarettes."
+            },
+            {
+                "meaning": "공금을 횡령하다",
+                "answers": ["détourner des fonds", "détourné des fonds"],
+                "sentence": "Le trésorier a ___."
+            },
+            {
+                "meaning": "납치하다",
+                "answers": ["kidnapper", "kidnappé"],
+                "sentence": "Le fils de l'homme d'affaires a été ___."
+            },
+            {
+                "meaning": "협박하다 (약점을 잡고)",
+                "answers": ["faire chanter", "faisait chanter"],
+                "sentence": "Son ex la ___ avec des photos."
+            },
+            {
+                "meaning": "뒷돈, 검은돈",
+                "answers": ["dessous-de-table"],
+                "sentence": "Le maire aurait reçu un ___ pour ce contrat."
+            },
+            {
+                "meaning": "위조하다",
+                "answers": ["falsifier", "falsifié"],
+                "sentence": "Il a ___ la signature de son patron."
+            },
+            {
+                "meaning": "가게 좀도둑질",
+                "answers": ["vol à l'étalage"],
+                "sentence": "Un ado a été pris pour ___ au supermarché."
+            },
+            {
+                "meaning": "뺑소니 (도주죄)",
+                "answers": ["délit de fuite"],
+                "sentence": "Le chauffard a commis un ___ après l'accident."
+            },
+            {
+                "meaning": "수갑을 채우다",
+                "answers": ["menotter", "menotté"],
+                "sentence": "Le suspect a été ___ et emmené au commissariat."
+            },
+            {
+                "meaning": "(경찰서) 유치, 구금",
+                "answers": ["garde à vue"],
+                "sentence": "Il a passé la nuit en ___."
+            },
+            {
+                "meaning": "검거하다, 체포하다",
+                "answers": ["interpeller", "interpellé"],
+                "sentence": "La police a ___ le voleur ce matin."
+            },
+            {
+                "meaning": "기소된 (예심에 회부된)",
+                "answers": ["mis en examen"],
+                "sentence": "Le ministre est ___ pour corruption."
+            },
+            {
+                "meaning": "자백하다",
+                "answers": ["avouer"],
+                "sentence": "Après dix heures d'interrogatoire, il a fini par ___."
+            },
+            {
+                "meaning": "형을 선고받은",
+                "answers": ["condamné"],
+                "sentence": "Il a été ___ à cinq ans de prison."
+            },
+            {
+                "meaning": "사기",
+                "answers": ["arnaque"],
+                "sentence": "Ma grand-mère a failli tomber dans une ___ au téléphone."
+            }
+        ]
+    },
+    {
+        "title": "Catastrophes naturelles (자연재해) 🌪️",
+        "date": "2026-11-02",
+        "questions": [
+            {
+                "meaning": "지진",
+                "answers": ["tremblement de terre"],
+                "sentence": "Un ___ a secoué la région cette nuit."
+            },
+            {
+                "meaning": "대피시키다",
+                "answers": ["évacuer", "évacués"],
+                "sentence": "Les habitants ont été ___."
+            },
+            {
+                "meaning": "무너지다",
+                "answers": ["s'effondrer", "s'est effondré"],
+                "sentence": "Le vieil immeuble ___ pendant le séisme."
+            },
+            {
+                "meaning": "휩쓸어 가다",
+                "answers": ["emporter", "emporté"],
+                "sentence": "La crue a ___ plusieurs voitures."
+            },
+            {
+                "meaning": "구조하다",
+                "answers": ["secourir", "secouru"],
+                "sentence": "Les pompiers ont ___ trois personnes."
+            },
+            {
+                "meaning": "강타하다",
+                "answers": ["frapper", "frappé"],
+                "sentence": "La tempête a ___ la côte bretonne."
+            },
+            {
+                "meaning": "복구하다",
+                "answers": ["rétablir", "rétabli"],
+                "sentence": "L'électricité a été ___ dans la soirée."
+            },
+            {
+                "meaning": "피해, 손해",
+                "answers": ["dégâts"],
+                "sentence": "La grêle a causé beaucoup de ___."
+            },
+            {
+                "meaning": "비축하다",
+                "answers": ["faire des réserves"],
+                "sentence": "Avant la tempête, on a préféré ___ d'eau."
+            },
+            {
+                "meaning": "(화산이) 분화하다",
+                "answers": ["entrer en éruption", "est entré en éruption"],
+                "sentence": "Le volcan ___ hier soir."
+            },
+            {
+                "meaning": "황폐화하다, 휩쓸다",
+                "answers": ["ravager", "ravagé"],
+                "sentence": "L'incendie a ___ des milliers d'hectares."
+            },
+            {
+                "meaning": "대피소",
+                "answers": ["abri"],
+                "sentence": "On a passé la nuit dans un ___ municipal."
+            },
+            {
+                "meaning": "홍수, 침수",
+                "answers": ["inondation"],
+                "sentence": "Après l'___, la route était coupée."
+            },
+            {
+                "meaning": "가뭄",
+                "answers": ["sécheresse"],
+                "sentence": "À cause de la ___, l'arrosage est interdit."
+            },
+            {
+                "meaning": "이재민",
+                "answers": ["sinistrés"],
+                "sentence": "Les ___ attendent l'aide de l'État."
+            }
+        ]
+    },
+    {
         "title": "Smartphones et galères techniques (스마트폰 & 기기 문제) 📱",
         "date": "2026-12-28",
         "questions": [

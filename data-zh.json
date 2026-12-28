@@ -3456,6 +3456,582 @@
         ]
     },
     {
+        "title": "换季与天气 (날씨와 계절) 🌤️",
+        "date": "2026-09-28",
+        "questions": [
+            {
+                "meaning": "환절기",
+                "answers": ["换季"],
+                "reading": "huànjì",
+                "sentence": "___的时候特别容易感冒。"
+            },
+            {
+                "meaning": "일교차가 크다",
+                "answers": ["温差大"],
+                "reading": "wēnchā dà",
+                "sentence": "这几天早晚___，出门记得带件外套。"
+            },
+            {
+                "meaning": "쌀쌀하다, 서늘하다",
+                "answers": ["凉飕飕"],
+                "reading": "liángsōusōu",
+                "sentence": "一下雨，外面就___的。"
+            },
+            {
+                "meaning": "체감 온도",
+                "answers": ["体感温度"],
+                "reading": "tǐgǎn wēndù",
+                "sentence": "风太大了，___比实际低很多。"
+            },
+            {
+                "meaning": "영하",
+                "answers": ["零下"],
+                "reading": "língxià",
+                "sentence": "明天早上要降到___十度。"
+            },
+            {
+                "meaning": "얼어 죽겠다",
+                "answers": ["冻死了"],
+                "reading": "dòng sǐ le",
+                "sentence": "外面___，快进屋暖和一下。"
+            },
+            {
+                "meaning": "포근하다, 따뜻하다",
+                "answers": ["暖和"],
+                "reading": "nuǎnhuo",
+                "sentence": "今天挺___的，不用穿羽绒服。"
+            },
+            {
+                "meaning": "꽃가루 알레르기",
+                "answers": ["花粉过敏"],
+                "reading": "huāfěn guòmǐn",
+                "sentence": "我有___，一到春天就打喷嚏。"
+            },
+            {
+                "meaning": "미세먼지 낀 스모그",
+                "answers": ["雾霾"],
+                "reading": "wùmái",
+                "sentence": "今天___很严重，出门要戴口罩。"
+            },
+            {
+                "meaning": "소나기",
+                "answers": ["阵雨"],
+                "reading": "zhènyǔ",
+                "sentence": "天气预报说下午有___，带把伞吧。"
+            },
+            {
+                "meaning": "후텁지근하다",
+                "answers": ["闷热"],
+                "reading": "mēnrè",
+                "sentence": "今天又___又潮湿，衣服都黏在身上了。"
+            },
+            {
+                "meaning": "찜통더위",
+                "answers": ["桑拿天"],
+                "reading": "sāngnátiān",
+                "sentence": "这几天是___，一出门就满身大汗。"
+            },
+            {
+                "meaning": "늦더위",
+                "answers": ["秋老虎"],
+                "reading": "qiūlǎohǔ",
+                "sentence": "都九月了还这么热，真是___。"
+            },
+            {
+                "meaning": "옷을 더 껴입다",
+                "answers": ["多穿点"],
+                "reading": "duō chuān diǎn",
+                "sentence": "降温了，出门___，别着凉。"
+            },
+            {
+                "meaning": "날씨가 갑자기 바뀌다",
+                "answers": ["变天"],
+                "reading": "biàntiān",
+                "sentence": "要___了，下午可能会下雨。"
+            }
+        ]
+    },
+    {
+        "title": "喝酒聚会 (술자리 표현) 🍻",
+        "date": "2026-10-05",
+        "questions": [
+            {
+                "meaning": "똑같이 나눠 내다",
+                "answers": ["平摊"],
+                "reading": "píngtān",
+                "sentence": "这顿饭我们___吧。"
+            },
+            {
+                "meaning": "(술이) 뒤끝이 세다",
+                "answers": ["后劲大"],
+                "reading": "hòujìn dà",
+                "sentence": "这酒___，喝两杯就晕了。"
+            },
+            {
+                "meaning": "술에 뻗다",
+                "answers": ["喝趴下"],
+                "reading": "hē pā xià",
+                "sentence": "他没喝几杯就___了。"
+            },
+            {
+                "meaning": "술고래, 주량이 센 사람",
+                "answers": ["海量"],
+                "reading": "hǎiliàng",
+                "sentence": "我们老板是___，一斤白酒都喝不倒。"
+            },
+            {
+                "meaning": "주량이 약하다",
+                "answers": ["酒量差"],
+                "reading": "jiǔliàng chà",
+                "sentence": "我___，喝一点就醉。"
+            },
+            {
+                "meaning": "건배하다",
+                "answers": ["干杯"],
+                "reading": "gānbēi",
+                "sentence": "来，为我们的合作___！"
+            },
+            {
+                "meaning": "맨정신인, 취하지 않은",
+                "answers": ["清醒"],
+                "reading": "qīngxǐng",
+                "sentence": "他现在还挺___的，没喝醉。"
+            },
+            {
+                "meaning": "반쯤 취한",
+                "answers": ["半醉"],
+                "reading": "bànzuì",
+                "sentence": "他已经___了，说话有点大舌头。"
+            },
+            {
+                "meaning": "만취하다",
+                "answers": ["喝高了"],
+                "reading": "hē gāo le",
+                "sentence": "他___，开始在饭桌上唱歌。"
+            },
+            {
+                "meaning": "2차 (자리)",
+                "answers": ["第二场"],
+                "reading": "dì èr chǎng",
+                "sentence": "吃完饭还有___，去唱歌。"
+            },
+            {
+                "meaning": "계산하다",
+                "answers": ["买单"],
+                "reading": "mǎidān",
+                "sentence": "这顿我来___！"
+            },
+            {
+                "meaning": "한 모금 홀짝이다",
+                "answers": ["抿一口"],
+                "reading": "mǐn yì kǒu",
+                "sentence": "他不太能喝，只___就放下了。"
+            },
+            {
+                "meaning": "분위기를 띄우다",
+                "answers": ["活跃气氛"],
+                "reading": "huóyuè qìfēn",
+                "sentence": "他讲了个笑话，一下子就___了。"
+            },
+            {
+                "meaning": "해장국",
+                "answers": ["解酒汤"],
+                "reading": "jiějiǔ tāng",
+                "sentence": "喝完酒第二天来碗___最舒服。"
+            },
+            {
+                "meaning": "술자리 문화",
+                "answers": ["酒桌文化"],
+                "reading": "jiǔzhuō wénhuà",
+                "sentence": "中国的___很讲究敬酒的顺序。"
+            }
+        ]
+    },
+    {
+        "title": "情绪与心情 (감정과 기분) 🎭",
+        "date": "2026-10-12",
+        "questions": [
+            {
+                "meaning": "귀찮다, 번거롭다",
+                "answers": ["麻烦"],
+                "reading": "máfan",
+                "sentence": "又要重新填表，真___。"
+            },
+            {
+                "meaning": "허탈하다, 서운하다",
+                "answers": ["失落"],
+                "reading": "shīluò",
+                "sentence": "没被选上，他有点___。"
+            },
+            {
+                "meaning": "어색하다, 민망하다",
+                "answers": ["尴尬"],
+                "reading": "gāngà",
+                "sentence": "在电梯里碰到前任，太___了。"
+            },
+            {
+                "meaning": "어쩔 수 없어 답답하다",
+                "answers": ["无奈"],
+                "reading": "wúnài",
+                "sentence": "明知道不合理也只能照做，真___。"
+            },
+            {
+                "meaning": "(공기가) 답답하다",
+                "answers": ["闷"],
+                "reading": "mèn",
+                "sentence": "这个会议室没窗户，太___了。"
+            },
+            {
+                "meaning": "마음을 놓다, 안심하다",
+                "answers": ["放心"],
+                "reading": "fàngxīn",
+                "sentence": "知道你平安到家，我就___了。"
+            },
+            {
+                "meaning": "눈치를 보다",
+                "answers": ["看脸色"],
+                "reading": "kàn liǎnsè",
+                "sentence": "在公司每天都要___，好累。"
+            },
+            {
+                "meaning": "너무하다, 어이없다",
+                "answers": ["太过分了"],
+                "reading": "tài guòfèn le",
+                "sentence": "他迟到两小时还不道歉，___！"
+            },
+            {
+                "meaning": "삐지다, 토라지다",
+                "answers": ["闹别扭"],
+                "reading": "nào bièniu",
+                "sentence": "我忘了她的生日，她跟我___了。"
+            },
+            {
+                "meaning": "감동하다, 벅차다",
+                "answers": ["感动"],
+                "reading": "gǎndòng",
+                "sentence": "看到大家的留言，我特别___。"
+            },
+            {
+                "meaning": "소름이 돋다",
+                "answers": ["起鸡皮疙瘩"],
+                "reading": "qǐ jīpí gēda",
+                "sentence": "这首歌一响起，我就___。"
+            },
+            {
+                "meaning": "눈꼴시다, 거슬리다",
+                "answers": ["看不惯"],
+                "reading": "kàn bu guàn",
+                "sentence": "我___他那种说话方式。"
+            },
+            {
+                "meaning": "겁먹다, 주눅 들다",
+                "answers": ["胆怯"],
+                "reading": "dǎnqiè",
+                "sentence": "第一次上台演讲，我有点___。"
+            },
+            {
+                "meaning": "소외당하다",
+                "answers": ["被冷落"],
+                "reading": "bèi lěngluò",
+                "sentence": "聚会上没人跟我说话，我觉得___了。"
+            },
+            {
+                "meaning": "마음이 심란하다, 짜증 나다",
+                "answers": ["心烦"],
+                "reading": "xīnfán",
+                "sentence": "这几天事情太多，我很___。"
+            }
+        ]
+    },
+    {
+        "title": "人际关系与沟通 (관계와 소통) 🗣️",
+        "date": "2026-10-20",
+        "questions": [
+            {
+                "meaning": "(연락처를) 차단하다",
+                "answers": ["拉黑"],
+                "reading": "lāhēi",
+                "sentence": "我已经把他___了。"
+            },
+            {
+                "meaning": "연락이 끊기다",
+                "answers": ["失联"],
+                "reading": "shīlián",
+                "sentence": "他出国以后就___了。"
+            },
+            {
+                "meaning": "연락이 끊어지다 (오래)",
+                "answers": ["断了联系"],
+                "reading": "duànle liánxì",
+                "sentence": "毕业以后，我们慢慢就___。"
+            },
+            {
+                "meaning": "약속을 어기다 (바람맞히다)",
+                "answers": ["爽约"],
+                "reading": "shuǎngyuē",
+                "sentence": "说好七点见面，他又___了。"
+            },
+            {
+                "meaning": "화해하다",
+                "answers": ["和好"],
+                "reading": "héhǎo",
+                "sentence": "吵完架第二天他们就___了。"
+            },
+            {
+                "meaning": "마음이 잘 통하다",
+                "answers": ["投缘"],
+                "reading": "tóuyuán",
+                "sentence": "我们第一次见面就很___。"
+            },
+            {
+                "meaning": "선을 넘다",
+                "answers": ["越界"],
+                "reading": "yuèjiè",
+                "sentence": "你这样打听别人的工资就___了。"
+            },
+            {
+                "meaning": "아는 사람, 지인",
+                "answers": ["熟人"],
+                "reading": "shúrén",
+                "sentence": "他不是朋友，只是个___。"
+            },
+            {
+                "meaning": "(연애의) 밀당",
+                "answers": ["欲擒故纵"],
+                "reading": "yù qín gù zòng",
+                "sentence": "她在跟你玩___呢。"
+            },
+            {
+                "meaning": "오지랖이 넓다",
+                "answers": ["管得太宽"],
+                "reading": "guǎn de tài kuān",
+                "sentence": "别人家的事你也___了吧？"
+            },
+            {
+                "meaning": "거리를 두다",
+                "answers": ["保持距离"],
+                "reading": "bǎochí jùlí",
+                "sentence": "我决定跟他___。"
+            },
+            {
+                "meaning": "원한을 품다",
+                "answers": ["怀恨在心"],
+                "reading": "huáihèn zài xīn",
+                "sentence": "他一直对那件事___。"
+            },
+            {
+                "meaning": "늘 붙어 다니다",
+                "answers": ["混在一起"],
+                "reading": "hùn zài yìqǐ",
+                "sentence": "他们俩整天___。"
+            },
+            {
+                "meaning": "뒤에서 수군거리다",
+                "answers": ["背后议论"],
+                "reading": "bèihòu yìlùn",
+                "sentence": "别在___别人，这样不好。"
+            },
+            {
+                "meaning": "인맥을 넓히다",
+                "answers": ["拓展人脉"],
+                "reading": "tuòzhǎn rénmài",
+                "sentence": "参加这种活动可以___。"
+            }
+        ]
+    },
+    {
+        "title": "犯罪相关词汇 (범죄 관련 단어) 🚨",
+        "date": "2026-10-26",
+        "questions": [
+            {
+                "meaning": "밀수하다",
+                "answers": ["走私"],
+                "reading": "zǒusī",
+                "sentence": "他因为___名牌包被抓了。"
+            },
+            {
+                "meaning": "공금을 횡령하다",
+                "answers": ["挪用公款"],
+                "reading": "nuóyòng gōngkuǎn",
+                "sentence": "会计因为___被判刑。"
+            },
+            {
+                "meaning": "납치하다",
+                "answers": ["绑架"],
+                "reading": "bǎngjià",
+                "sentence": "富商的儿子被___了。"
+            },
+            {
+                "meaning": "협박해서 갈취하다",
+                "answers": ["敲诈"],
+                "reading": "qiāozhà",
+                "sentence": "他被前女友___了十万块。"
+            },
+            {
+                "meaning": "뇌물을 주다",
+                "answers": ["行贿"],
+                "reading": "xínghuì",
+                "sentence": "那个商人向官员___。"
+            },
+            {
+                "meaning": "위조하다",
+                "answers": ["伪造"],
+                "reading": "wěizào",
+                "sentence": "他___了学历证书。"
+            },
+            {
+                "meaning": "슬쩍 훔치다 (좀도둑질)",
+                "answers": ["顺手牵羊"],
+                "reading": "shùn shǒu qiān yáng",
+                "sentence": "他在超市___，被保安抓住了。"
+            },
+            {
+                "meaning": "뺑소니 (사고 후 도주)",
+                "answers": ["肇事逃逸"],
+                "reading": "zhàoshì táoyì",
+                "sentence": "___的司机已经被找到了。"
+            },
+            {
+                "meaning": "수갑을 차다",
+                "answers": ["戴手铐"],
+                "reading": "dài shǒukào",
+                "sentence": "嫌疑人被___带走了。"
+            },
+            {
+                "meaning": "심문하다",
+                "answers": ["审讯"],
+                "reading": "shěnxùn",
+                "sentence": "警察正在___嫌疑人。"
+            },
+            {
+                "meaning": "체포하다",
+                "answers": ["逮捕"],
+                "reading": "dàibǔ",
+                "sentence": "警方今早___了凶手。"
+            },
+            {
+                "meaning": "기소하다",
+                "answers": ["起诉"],
+                "reading": "qǐsù",
+                "sentence": "检方以诈骗罪___了他。"
+            },
+            {
+                "meaning": "자백하다",
+                "answers": ["招供"],
+                "reading": "zhāogòng",
+                "sentence": "在证据面前，他终于___了。"
+            },
+            {
+                "meaning": "형을 선고받다",
+                "answers": ["判刑"],
+                "reading": "pànxíng",
+                "sentence": "他被___五年。"
+            },
+            {
+                "meaning": "보이스피싱 (전화 사기)",
+                "answers": ["电信诈骗"],
+                "reading": "diànxìn zhàpiàn",
+                "sentence": "我妈差点遇到___。"
+            }
+        ]
+    },
+    {
+        "title": "自然灾害 (자연재해) 🌪️",
+        "date": "2026-11-02",
+        "questions": [
+            {
+                "meaning": "지진",
+                "answers": ["地震"],
+                "reading": "dìzhèn",
+                "sentence": "昨晚发生了四级___。"
+            },
+            {
+                "meaning": "대피시키다",
+                "answers": ["疏散"],
+                "reading": "shūsàn",
+                "sentence": "居民被紧急___。"
+            },
+            {
+                "meaning": "무너지다",
+                "answers": ["倒塌"],
+                "reading": "dǎotā",
+                "sentence": "老楼在地震中___了。"
+            },
+            {
+                "meaning": "휩쓸어 가다",
+                "answers": ["冲走"],
+                "reading": "chōngzǒu",
+                "sentence": "洪水把车都___了。"
+            },
+            {
+                "meaning": "구조되다",
+                "answers": ["获救"],
+                "reading": "huòjiù",
+                "sentence": "三个人从废墟中___。"
+            },
+            {
+                "meaning": "덮치다, 강타하다",
+                "answers": ["袭击"],
+                "reading": "xíjī",
+                "sentence": "台风___了沿海地区。"
+            },
+            {
+                "meaning": "전기가 복구되다",
+                "answers": ["恢复供电"],
+                "reading": "huīfù gōngdiàn",
+                "sentence": "预计明天就能___。"
+            },
+            {
+                "meaning": "재해 후 재건",
+                "answers": ["灾后重建"],
+                "reading": "zāihòu chóngjiàn",
+                "sentence": "___工作正在进行。"
+            },
+            {
+                "meaning": "물자를 비축하다",
+                "answers": ["储备物资"],
+                "reading": "chǔbèi wùzī",
+                "sentence": "台风来之前，政府提前___。"
+            },
+            {
+                "meaning": "(화산이) 분출하다",
+                "answers": ["喷发"],
+                "reading": "pēnfā",
+                "sentence": "火山___了，航班都取消了。"
+            },
+            {
+                "meaning": "집어삼키다",
+                "answers": ["吞没"],
+                "reading": "tūnmò",
+                "sentence": "大火___了整个村庄。"
+            },
+            {
+                "meaning": "대피소",
+                "answers": ["避难所"],
+                "reading": "bìnànsuǒ",
+                "sentence": "体育馆成了临时___。"
+            },
+            {
+                "meaning": "쓰나미",
+                "answers": ["海啸"],
+                "reading": "hǎixiào",
+                "sentence": "地震后可能会发生___。"
+            },
+            {
+                "meaning": "가뭄",
+                "answers": ["干旱"],
+                "reading": "gānhàn",
+                "sentence": "今年___严重，庄稼都枯了。"
+            },
+            {
+                "meaning": "재해를 입다",
+                "answers": ["受灾"],
+                "reading": "shòuzāi",
+                "sentence": "这次暴雨让很多村子___。"
+            }
+        ]
+    },
+    {
         "title": "手机出毛病了 (스마트폰 문제) 📱",
         "date": "2026-12-28",
         "questions": [
