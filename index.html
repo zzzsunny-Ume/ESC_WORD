@@ -1004,6 +1004,15 @@
         box._q = q;
     }
 
+    // 스페인어·프랑스어 정답 발음: 통째로 없으면 단어별 발음을 이어 붙인다.
+    function answerPron(text) {
+        const whole = glossFor(text.toLowerCase());
+        if (whole) return whole.pron;
+        const parts = wordNodes(text).filter(n => typeof n !== 'string').map(n => glossFor(n.dataset.key).pron);
+        const words = text.match(/[^\W\d_]+(?:['’][^\W\d_]+)*/gu) || [];
+        return parts.length && parts.length >= words.length ? parts.join(' ') : '';
+    }
+
     let glossTarget = null;
     function hideGloss() {
         $('gloss-pop').classList.add('hidden');
@@ -1018,8 +1027,7 @@
         if (span.dataset.answer) {
             // 빈칸 단어는 그 문제의 뜻을 보여 준다.
             word = q.answers[0];
-            const g = glossFor(span.textContent);
-            const pron = lang === 'en' ? '' : lang === 'ja' ? toRomaji(q.reading || '') : lang === 'zh' ? (q.reading || '') : (g ? g.pron : '');
+            const pron = lang === 'en' ? '' : lang === 'ja' ? toRomaji(q.reading || '') : lang === 'zh' ? (q.reading || '') : answerPron(span.textContent);
             info = { meaning: q.meaning, pron };
         } else info = glossFor(span.dataset.key);
         if (!info) return;
