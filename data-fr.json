@@ -1,0 +1,83 @@
+[
+    {
+        "title": "Les fêtes de fin d'année (연말연시) 🥂",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "연말 밤 파티 / 만찬",
+                "answers": ["réveillon"],
+                "sentence": "On fait le ___ chez mes parents cette année."
+            },
+            {
+                "meaning": "12월 31일 (섣달그믐)",
+                "answers": ["Saint-Sylvestre"],
+                "sentence": "Qu'est-ce que tu fais pour la ___ ?"
+            },
+            {
+                "meaning": "건배하다 (잔을 부딪치다)",
+                "answers": ["trinquer", "trinqué"],
+                "sentence": "À minuit, on a ___ avec du champagne."
+            },
+            {
+                "meaning": "새해 복 많이 받으세요",
+                "answers": ["Bonne année"],
+                "sentence": "Le 1er janvier, on se dit « ___ ! »"
+            },
+            {
+                "meaning": "새해 인사 / 축원",
+                "answers": ["meilleurs vœux"],
+                "sentence": "J'ai envoyé mes ___ à tous mes collègues."
+            },
+            {
+                "meaning": "새해 결심",
+                "answers": ["bonne résolution"],
+                "sentence": "Ma ___ pour cette année : arrêter de fumer."
+            },
+            {
+                "meaning": "카운트다운",
+                "answers": ["compte à rebours"],
+                "sentence": "Tout le monde a crié le ___ : dix, neuf, huit..."
+            },
+            {
+                "meaning": "불꽃놀이",
+                "answers": ["feu d'artifice"],
+                "sentence": "On a regardé le ___ depuis le pont."
+            },
+            {
+                "meaning": "(한 해를) 정리해 보다",
+                "answers": ["faire le bilan"],
+                "sentence": "J'aime ___ de l'année qui se termine."
+            },
+            {
+                "meaning": "갈레트 데 루아 (1월에 먹는 왕의 케이크)",
+                "answers": ["galette des rois"],
+                "sentence": "En janvier, on mange la ___ au bureau."
+            },
+            {
+                "meaning": "(갈레트 속에 숨긴) 작은 인형",
+                "answers": ["fève"],
+                "sentence": "C'est moi qui ai trouvé la ___ dans la galette !"
+            },
+            {
+                "meaning": "새해 용돈",
+                "answers": ["étrennes"],
+                "sentence": "Mes grands-parents me donnaient des ___ chaque année."
+            },
+            {
+                "meaning": "신나게 놀다 / 파티하다",
+                "answers": ["faire la fête", "fait la fête"],
+                "sentence": "On a ___ jusqu'à cinq heures du matin."
+            },
+            {
+                "meaning": "숙취",
+                "answers": ["gueule de bois"],
+                "sentence": "Le 1er janvier, j'avais la ___."
+            },
+            {
+                "meaning": "회사 송년 모임",
+                "answers": ["pot de fin d'année"],
+                "sentence": "Le ___ du bureau a lieu vendredi."
+            }
+        ]
+    }
+]

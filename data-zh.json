@@ -1,0 +1,98 @@
+[
+    {
+        "title": "跨年和春节 (연말연시와 설) 🧧",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "새해를 맞이하며 해를 넘기다",
+                "answers": ["跨年"],
+                "reading": "kuànián",
+                "sentence": "我们打算去外滩___。"
+            },
+            {
+                "meaning": "카운트다운",
+                "answers": ["倒计时"],
+                "reading": "dàojìshí",
+                "sentence": "大家一起___，迎接新年。"
+            },
+            {
+                "meaning": "연말 보너스",
+                "answers": ["年终奖"],
+                "reading": "niánzhōngjiǎng",
+                "sentence": "今年公司发了不少___。"
+            },
+            {
+                "meaning": "회사 송년 행사",
+                "answers": ["年会"],
+                "reading": "niánhuì",
+                "sentence": "公司的___在下周五晚上。"
+            },
+            {
+                "meaning": "세뱃돈 봉투 / 용돈 봉투",
+                "answers": ["红包"],
+                "reading": "hóngbāo",
+                "sentence": "过年的时候，爷爷给了我一个大___。"
+            },
+            {
+                "meaning": "새해 인사를 하다 / 세배하다",
+                "answers": ["拜年"],
+                "reading": "bàinián",
+                "sentence": "大年初一我们去亲戚家___。"
+            },
+            {
+                "meaning": "설 귀성 대이동",
+                "answers": ["春运"],
+                "reading": "chūnyùn",
+                "sentence": "___期间，火车票特别难买。"
+            },
+            {
+                "meaning": "고향에 내려가다",
+                "answers": ["回老家"],
+                "reading": "huí lǎojiā",
+                "sentence": "春节我要___看父母。"
+            },
+            {
+                "meaning": "대청소",
+                "answers": ["大扫除"],
+                "reading": "dàsǎochú",
+                "sentence": "年底我们家要来一次___。"
+            },
+            {
+                "meaning": "새해 복 많이 받으세요",
+                "answers": ["新年快乐"],
+                "reading": "xīnnián kuàilè",
+                "sentence": "十二点一到，大家互相说“___！”"
+            },
+            {
+                "meaning": "섣달그믐 밤 가족 식사",
+                "answers": ["年夜饭"],
+                "reading": "niányèfàn",
+                "sentence": "除夕晚上，全家人一起吃___。"
+            },
+            {
+                "meaning": "폭죽을 터뜨리다",
+                "answers": ["放鞭炮"],
+                "reading": "fàng biānpào",
+                "sentence": "现在很多城市不让___了。"
+            },
+            {
+                "meaning": "소원을 빌다",
+                "answers": ["许愿"],
+                "reading": "xǔyuàn",
+                "sentence": "新年第一天，我对着日出___。"
+            },
+            {
+                "meaning": "(한 해를) 정리하다 / 돌아보다",
+                "answers": ["总结"],
+                "reading": "zǒngjié",
+                "sentence": "年底了，我想好好___一下这一年。"
+            },
+            {
+                "meaning": "새해 계획",
+                "answers": ["新年计划"],
+                "reading": "xīnnián jìhuà",
+                "sentence": "你的___是什么？"
+            }
+        ]
+    }
+]

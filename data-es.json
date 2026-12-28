@@ -1,0 +1,83 @@
+[
+    {
+        "title": "Fin de año y Año Nuevo (연말연시) 🍇",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "건배하다",
+                "answers": ["brindar", "brindamos"],
+                "sentence": "A medianoche todos ___ por el año nuevo."
+            },
+            {
+                "meaning": "포도 (스페인은 새해 자정에 12알을 먹는다)",
+                "answers": ["uva", "uvas"],
+                "sentence": "En España comemos doce ___ a medianoche para tener suerte."
+            },
+            {
+                "meaning": "섣달그믐 밤 (12월 31일 밤)",
+                "answers": ["Nochevieja"],
+                "sentence": "¿Dónde vas a pasar ___?"
+            },
+            {
+                "meaning": "새해 결심 / 다짐",
+                "answers": ["propósito"],
+                "sentence": "Mi ___ para este año es hacer ejercicio."
+            },
+            {
+                "meaning": "새해 복 많이 받으세요",
+                "answers": ["Feliz Año Nuevo"],
+                "sentence": "A las doce, todos gritamos: «¡___!»"
+            },
+            {
+                "meaning": "(자정을 알리는) 종소리",
+                "answers": ["campanada", "campanadas"],
+                "sentence": "Vemos las ___ en la televisión con toda la familia."
+            },
+            {
+                "meaning": "한 해를 보내다 / 송년하다",
+                "answers": ["despedir el año"],
+                "sentence": "Vamos a ___ con una cena en casa."
+            },
+            {
+                "meaning": "회사 송년회",
+                "answers": ["cena de empresa"],
+                "sentence": "La ___ es el viernes en un restaurante."
+            },
+            {
+                "meaning": "연말 보너스 (추가 월급)",
+                "answers": ["paga extra"],
+                "sentence": "En diciembre cobramos la ___."
+            },
+            {
+                "meaning": "불꽃놀이",
+                "answers": ["fuegos artificiales"],
+                "sentence": "Desde la terraza vimos los ___."
+            },
+            {
+                "meaning": "밤새 놀다 / 늦게까지 안 자다",
+                "answers": ["trasnochar"],
+                "sentence": "El 31 solemos ___ hasta las cuatro de la mañana."
+            },
+            {
+                "meaning": "숙취",
+                "answers": ["resaca"],
+                "sentence": "El uno de enero me desperté con ___."
+            },
+            {
+                "meaning": "(한 해를) 정리해 보다 / 결산하다",
+                "answers": ["hacer balance"],
+                "sentence": "Al final del año me gusta ___ de todo lo que he vivido."
+            },
+            {
+                "meaning": "(소원이) 이루어지다",
+                "answers": ["cumplirse", "se cumplan"],
+                "sentence": "Ojalá ___ todos tus deseos en el nuevo año."
+            },
+            {
+                "meaning": "동방박사 (1월 6일 아이들에게 선물을 주는 날)",
+                "answers": ["Reyes Magos"],
+                "sentence": "Los niños esperan los regalos de los ___ el 6 de enero."
+            }
+        ]
+    }
+]

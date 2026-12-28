@@ -74,6 +74,17 @@
         .dark-card :focus-visible { outline-color: var(--glow); }
 
         /* ---------- 홈 ---------- */
+        .home-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+        .home-head .brand { margin: 0; }
+        /* 배울 언어 선택 (오른쪽 위) */
+        .lang-pick { position: relative; display: flex; align-items: center; flex: none; height: 38px; border-radius: 999px; background: var(--tone-2); color: var(--tone-8); }
+        .lang-pick:focus-within { box-shadow: 0 0 0 2px var(--tone-6); }
+        .lang-pick select { height: 100%; padding: 0 34px 0 14px; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; font-weight: 600; color: inherit; cursor: pointer; -webkit-appearance: none; appearance: none; }
+        .lang-pick .icon { position: absolute; right: 12px; width: 15px; height: 15px; transform: rotate(90deg); color: var(--tone-5); pointer-events: none; }
+        /* 한자·가나는 Lexend에 없으니 그 언어 글꼴을 먼저 쓴다 */
+        :lang(ja) { font-family: "Lexend", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+        :lang(zh) { font-family: "Lexend", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+        .s-reading { margin-top: 6px; color: var(--on-dark); font-size: 17px; font-weight: 500; letter-spacing: 0; }
         .brand { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 21px; font-weight: 650; letter-spacing: -0.02em; }
         .brand svg { width: 28px; height: 28px; margin-left: -3px; fill: var(--tone-6); }
         .search-box { display: flex; align-items: center; gap: 10px; height: 46px; margin-bottom: 14px; padding: 0 6px 0 16px; border-radius: 14px; background: var(--tone-2); color: var(--tone-5); }
@@ -225,7 +236,13 @@
 
 <div id="app">
     <main id="main-screen" class="screen">
-        <h1 class="brand"><svg aria-hidden="true"><use href="#clover"/></svg>Daily Mission</h1>
+        <div class="home-head">
+            <h1 class="brand"><svg aria-hidden="true"><use href="#clover"/></svg>Daily Mission</h1>
+            <label class="lang-pick">
+                <select id="lang-select" aria-label="배울 언어"></select>
+                <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg>
+            </label>
+        </div>
         <div class="search-box">
             <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
             <input type="text" id="search-input" placeholder="퀴즈 제목 검색" aria-label="퀴즈 제목 검색" autocomplete="off" enterkeyhint="search">
@@ -258,6 +275,7 @@
             <div id="study-card" class="dark-card study-card">
                 <svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>
                 <div id="s-word" class="s-word" lang="en"></div>
+                <div id="s-reading" class="s-reading hidden"></div>
                 <div id="s-meaning" class="s-meaning"></div>
                 <div id="s-sentence" class="s-sentence" lang="en"></div>
                 <div class="speak-row">
@@ -326,6 +344,24 @@
     let feedbackTimer;      // 정답/오답 표시 후 다음 문제로 넘어가는 타이머
     let searchQuery = '';
     let homeScroll = 0;     // 홈으로 돌아올 때 보던 위치로 복원
+
+    // --- 배울 언어 ---
+    // 언어마다 데이터 파일이 따로 있다. 영어(data.json)는 그대로 두고 나머지는 data-xx.json.
+    // 일본어·중국어 문제는 reading(히라가나/병음)을 학습 카드에 보여 주고, 테스트에서도 정답으로 받는다.
+    const LANGS = {
+        en: { label: '🇺🇸 English', name: '영어', file: 'data.json', tts: 'en-US' },
+        ja: { label: '🇯🇵 日本語', name: '일본어', file: 'data-ja.json', tts: 'ja-JP' },
+        zh: { label: '🇨🇳 中文', name: '중국어', file: 'data-zh.json', tts: 'zh-CN' },
+        es: { label: '🇪🇸 Español', name: '스페인어', file: 'data-es.json', tts: 'es-ES' },
+        fr: { label: '🇫🇷 Français', name: '프랑스어', file: 'data-fr.json', tts: 'fr-FR' },
+    };
+    const LANG_KEY = 'escLang';
+    let lang = (() => {
+        const want = new URLSearchParams(location.search).get('lang');
+        let saved = null;
+        try { saved = localStorage.getItem(LANG_KEY); } catch (e) {}
+        return LANGS[want] ? want : LANGS[saved] ? saved : 'en';
+    })();
 
     function el(tag, className, text) {
         const node = document.createElement(tag);
@@ -396,7 +432,7 @@
             list.replaceChildren(el('div', 'list-label', `퀴즈 ${found.length}개`), ...found.map(createQuizItem));
         } else {
             const [latest, ...rest] = found;
-            list.replaceChildren(createFeatured(latest), el('div', 'list-label', `지난 퀴즈 ${rest.length}개`), ...rest.map(createQuizItem));
+            list.replaceChildren(createFeatured(latest), ...(rest.length ? [el('div', 'list-label', `지난 퀴즈 ${rest.length}개`)] : []), ...rest.map(createQuizItem));
         }
     }
 
@@ -476,7 +512,10 @@
         const word = card.querySelector('.s-word');
         card.querySelector('.s-meaning').textContent = q.meaning;
         word.textContent = q.answers[0];
-        word.classList.toggle('long', q.answers[0].length > 14);
+        word.classList.toggle('long', q.answers[0].length > (lang === 'ja' || lang === 'zh' ? 7 : 14));
+        const reading = card.querySelector('.s-reading');
+        reading.textContent = q.reading || '';
+        reading.classList.toggle('hidden', !q.reading);
 
         // 예문에는 문법에 맞는 마지막 정답을 채웁니다.
         const [before, after = ''] = q.sentence.split('___');
@@ -634,15 +673,19 @@
         window.speechSynthesis.cancel();
 
         const utt = new SpeechSynthesisUtterance(text);
-        utt.lang = 'en-US';
+        const tts = LANGS[lang].tts;
+        utt.lang = tts;
         utt.rate = 0.9;
 
-        // 캐시된 음성 사용 (없으면 lang='en-US'만으로 재생 시도)
+        // 캐시된 음성 사용 (없으면 utt.lang만으로 재생 시도). 안드로이드는 언어 코드에 _를 쓰기도 한다.
         const voices = cachedVoices.length ? cachedVoices : window.speechSynthesis.getVoices();
-        const engVoice = voices.find(v => v.lang === 'en-US' && v.localService)
-                      || voices.find(v => v.lang.startsWith('en-') && v.localService)
-                      || voices.find(v => v.lang.startsWith('en'));
-        if (engVoice) utt.voice = engVoice;
+        const code = v => v.lang.replace('_', '-');
+        const base = tts.split('-')[0];
+        const voice = voices.find(v => code(v) === tts && v.localService)
+                   || voices.find(v => code(v).startsWith(base + '-') && v.localService)
+                   || voices.find(v => code(v) === tts)
+                   || voices.find(v => code(v).startsWith(base));
+        if (voice) utt.voice = voice;
 
         utt.onstart = () => btn.classList.add('speaking');
         utt.onend   = () => btn.classList.remove('speaking');
@@ -732,15 +775,30 @@
 
     // 정답 비교용: 소문자, 하이픈→공백, 둥근 따옴표→일반 따옴표, 연속 공백 정리
     function normalizeAnswer(s) {
-        return s.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+        let t = s.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+        if (lang === 'en') return t;
+        t = t.normalize('NFKC').replace(/[¡!¿?.,:;«»"“”。、！？「」]/g, '').trim();
+        if (lang === 'es' || lang === 'fr') {
+            // 악센트는 없어도 정답 (한국 키보드로 é, ñ 치기 어렵다)
+            return t.replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim();
+        }
+        // 일본어·중국어: 띄어쓰기 무시. 가타카나는 히라가나로, 병음은 성조 없이도 정답
+        t = t.replace(/\s+/g, '').replace(/[\u30A1-\u30F6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+        return lang === 'zh' ? t.normalize('NFD').replace(/\p{M}/gu, '').replace(/ü/g, 'v') : t;
+    }
+
+    function acceptedAnswers(q) {
+        return [...q.answers, ...(q.reading ? [q.reading] : [])].map(normalizeAnswer);
     }
 
     // 정답을 입력하는 즉시 맞은 것으로 처리합니다.
-    $('answer-input').addEventListener('input', e => {
-        if (isProcessing) return;
-        const answers = currentQuiz.questions[currentQIndex].answers.map(normalizeAnswer);
-        if (answers.includes(normalizeAnswer(e.target.value))) handleAnswerFeedback(true);
-    });
+    // 일본어·중국어 입력기(IME)는 글자를 고르는 중에도 input이 오므로, 고르기가 끝난 뒤에 확인한다.
+    function checkAnswer(e) {
+        if (isProcessing || e.isComposing) return;
+        if (acceptedAnswers(currentQuiz.questions[currentQIndex]).includes(normalizeAnswer($('answer-input').value))) handleAnswerFeedback(true);
+    }
+    $('answer-input').addEventListener('input', checkAnswer);
+    $('answer-input').addEventListener('compositionend', checkAnswer);
 
     $('btn-pass').addEventListener('click', () => handleAnswerFeedback(false));
     $('btn-quiz-exit').addEventListener('click', () => {
@@ -764,8 +822,14 @@
 
     // 초기 실행: data.json 비동기 로드
     async function init() {
+        const info = LANGS[lang];
+        document.documentElement.dataset.learn = lang;
+        $('lang-select').value = lang;
+        ['s-word', 's-sentence', 'q-sentence', 'answer-input'].forEach(id => $(id).lang = info.tts.split('-')[0]);
+        $('answer-input').setAttribute('aria-label', `빈칸에 들어갈 ${info.name}`);
+        $('quiz-list').replaceChildren(el('div', 'empty', '로딩 중...'));
         try {
-            const res = await fetch('data.json');
+            const res = await fetch(info.file, { cache: 'no-cache' });
             if (!res.ok) throw new Error('fetch 실패');
             quizzes = await res.json();
         } catch (e) {
@@ -774,6 +838,20 @@
         }
         renderQuizList();
     }
+
+    $('lang-select').replaceChildren(...Object.entries(LANGS).map(([code, info]) => {
+        const option = el('option', '', info.label);
+        option.value = code;
+        return option;
+    }));
+    $('lang-select').addEventListener('change', e => {
+        lang = e.target.value;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
+        $('search-input').value = '';
+        searchQuery = '';
+        $('btn-search-clear').classList.add('hidden');
+        init();
+    });
     init();
 </script>
 </body>
