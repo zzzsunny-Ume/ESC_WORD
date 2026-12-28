@@ -131,6 +131,15 @@
         .s-word.long { font-size: clamp(28px, 8vw, 40px); }
         .s-sentence { padding-top: 18px; border-top: 1px solid var(--line-dark); font-size: 19px; font-weight: 450; line-height: 1.5; }
         .s-sentence b { color: var(--glow); font-weight: 600; }
+        .w { cursor: pointer; border-radius: 4px; -webkit-tap-highlight-color: transparent; }
+        .w.on { background: oklch(0.8 0.1 var(--hue) / 0.35); }
+        .gloss-pop { position: absolute; z-index: 60; max-width: min(280px, calc(100vw - 24px)); padding: 10px 14px; border-radius: 14px; background: oklch(0.25 0.03 var(--hue)); color: #fff; box-shadow: 0 8px 24px rgb(0 0 0 / 0.25); font-size: 15px; line-height: 1.4; pointer-events: none; }
+        .gloss-pop .g-word { font-weight: 700; margin-right: 6px; }
+        .gloss-pop .g-pron { display: block; margin-top: 2px; opacity: 0.75; font-size: 13px; font-style: italic; }
+        .gloss-pop::after { content: ''; position: absolute; left: var(--arrow, 50%); width: 12px; height: 12px; margin-left: -6px; background: inherit; transform: rotate(45deg); }
+        .gloss-pop.below::after { top: -5px; }
+        .gloss-pop.light { background: #fff; color: oklch(0.25 0.03 var(--hue)); }
+        .gloss-pop:not(.below)::after { bottom: -5px; }
         .speak-row { display: flex; gap: 8px; margin-top: 20px; }
         .btn-speak { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 16px 0 13px; border: 0; border-radius: 999px; background: oklch(0.42 0.06 var(--hue) / 0.7); font-size: 15px; font-weight: 550; transition: background-color 0.15s, transform 0.1s; }
         .btn-speak:active { transform: scale(0.95); }
@@ -304,6 +313,7 @@
     </section>
 </div>
 
+<div id="gloss-pop" class="gloss-pop hidden" role="status" aria-live="polite"></div>
 <div id="sheet" class="sheet-back hidden">
     <div class="sheet" role="alertdialog" aria-modal="true" aria-labelledby="sheet-title" aria-describedby="sheet-text">
         <h2 id="sheet-title"></h2>
@@ -479,8 +489,7 @@
         word.classList.toggle('long', q.answers[0].length > 14);
 
         // 예문에는 문법에 맞는 마지막 정답을 채웁니다.
-        const [before, after = ''] = q.sentence.split('___');
-        card.querySelector('.s-sentence').replaceChildren(before, el('b', '', q.answers[q.answers.length - 1]), after);
+        renderSentence(card.querySelector('.s-sentence'), q, true);
     }
 
     // --- 카드 넘기기 ---
@@ -677,7 +686,7 @@
         $('quiz-name').textContent = splitTitle(currentQuiz.title).name;
         $('quiz-count').textContent = `${currentQIndex + 1} / ${currentQuiz.questions.length}`;
         $('q-meaning').textContent = q.meaning;
-        $('q-sentence').textContent = q.sentence;
+        renderSentence($('q-sentence'), q, false);
 
         const input = $('answer-input');
         input.value = '';
@@ -764,6 +773,89 @@
         showScreen('result-screen');
     }
 
+    // --- 예문 단어 뜻 말풍선 ---
+    // words-en.json: { "단어": "뜻" }
+    let glossary = {};
+    async function loadGlossary() {
+        try {
+            const res = await fetch('words-en.json', { cache: 'no-cache' });
+            if (!res.ok) return;
+            glossary = await res.json();
+            if (currentQuiz && !$('study-screen').classList.contains('hidden')) loadStudyCard();
+        } catch (e) {}
+    }
+    function glossFor(key) {
+        const v = glossary[key] ?? glossary[key.toLowerCase()];
+        return v === undefined ? null : { meaning: v };
+    }
+
+    // 문장 조각을 단어 단위 span으로 나눈다. 단어장에 없는 단어는 그냥 글자로 둔다.
+    function wordNodes(text) {
+        const nodes = [];
+        let last = 0;
+        for (const m of text.matchAll(/[^\W\d_]+(?:['’][^\W\d_]+)*/gu)) {
+            if (m.index > last) nodes.push(text.slice(last, m.index));
+            const t = m[0], k = t.toLowerCase().replace(/’/g, "'");
+            if (glossFor(k)) { const sp = el('span', 'w', t); sp.dataset.key = k; nodes.push(sp); }
+            else nodes.push(t);
+            last = m.index + t.length;
+        }
+        if (last < text.length) nodes.push(text.slice(last));
+        return nodes;
+    }
+
+    // filled: 학습 카드처럼 빈칸에 정답을 채워 보여 줄지
+    function renderSentence(box, q, filled) {
+        const [before, after = ''] = q.sentence.split('___');
+        let blank = '___';
+        if (filled) {
+            blank = el('b', 'w', q.answers[q.answers.length - 1]);
+            blank.dataset.answer = '1';
+        }
+        if (box.id) hideGloss();
+        box.replaceChildren(...wordNodes(before), blank, ...wordNodes(after));
+        box._q = q;
+    }
+
+    let glossTarget = null;
+    function hideGloss() {
+        $('gloss-pop').classList.add('hidden');
+        if (glossTarget) glossTarget.classList.remove('on');
+        glossTarget = null;
+    }
+    function showGloss(span) {
+        if (glossTarget === span) { hideGloss(); return; }
+        hideGloss();
+        const q = span.closest('.s-sentence, .sentence')._q;
+        let word = span.textContent, info;
+        if (span.dataset.answer) { word = q.answers[0]; info = { meaning: q.meaning }; }  // 빈칸 단어는 그 문제의 뜻
+        else info = glossFor(span.dataset.key);
+        if (!info) return;
+        const pop = $('gloss-pop');
+        pop.replaceChildren(el('span', 'g-word', word), document.createTextNode(info.meaning));
+        pop.classList.remove('hidden', 'below');
+        pop.classList.toggle('light', !!span.closest('.s-sentence'));
+        span.classList.add('on');
+        glossTarget = span;
+
+        const r = span.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+        const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), document.documentElement.clientWidth - w - 8);
+        let top = r.top - h - 10;
+        if (top < 8) { top = r.bottom + 10; pop.classList.add('below'); }
+        pop.style.left = `${left + window.scrollX}px`;
+        pop.style.top = `${top + window.scrollY}px`;
+        pop.style.setProperty('--arrow', `${Math.min(Math.max(14, r.left + r.width / 2 - left), w - 14)}px`);
+    }
+    // 테스트 중에는 단어를 눌러도 입력칸 포커스(키보드)를 빼앗지 않는다.
+    $('q-sentence').addEventListener('pointerdown', e => { if (e.target.closest('.w')) e.preventDefault(); });
+    document.addEventListener('click', e => {
+        const span = e.target.closest('.s-sentence .w, .sentence .w');
+        if (span) showGloss(span);
+        else hideGloss();
+    }, true);
+    window.addEventListener('scroll', hideGloss, { passive: true });
+    window.addEventListener('resize', hideGloss);
+
     // 초기 실행: data.json 비동기 로드
     async function init() {
         try {
@@ -775,6 +867,7 @@
             quizzes = [];
         }
         renderQuizList();
+        loadGlossary();
     }
     init();
 </script>
