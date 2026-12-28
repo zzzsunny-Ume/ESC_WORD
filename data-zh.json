@@ -1,5 +1,3461 @@
 [
     {
+        "title": "形容性格 (성격 표현 심화) 🎭",
+        "date": "2026-03-03",
+        "questions": [
+            {
+                "meaning": "세심한 / 꼼꼼한",
+                "answers": ["细心"],
+                "reading": "xìxīn",
+                "sentence": "她特别___，连报告里一个标点错误都能找出来。"
+            },
+            {
+                "meaning": "처음 보는 사람과도 금방 친해지는 (붙임성 좋은 사람)",
+                "answers": ["自来熟"],
+                "reading": "zìláishú",
+                "sentence": "他是个___，第一次见面就跟大家聊得像老朋友一样。"
+            },
+            {
+                "meaning": "친해지는 데 시간이 걸리는",
+                "answers": ["慢热"],
+                "reading": "mànrè",
+                "sentence": "我比较___，刚进公司的时候不太跟同事说话，熟了就好了。"
+            },
+            {
+                "meaning": "기가 센 / 자기주장이 강한",
+                "answers": ["强势"],
+                "reading": "qiángshì",
+                "sentence": "我们部长很___，开会时别人的意见基本听不进去。"
+            },
+            {
+                "meaning": "감정 기복이 심한 / 감정적인",
+                "answers": ["情绪化"],
+                "reading": "qíngxùhuà",
+                "sentence": "他太___了，刚才还在笑，转眼就发起脾气来。"
+            },
+            {
+                "meaning": "눈치가 빠르고 센스 있는 (EQ가 높은)",
+                "answers": ["情商高"],
+                "reading": "qíngshāng gāo",
+                "sentence": "他___，一看气氛不对，马上就换了个话题。"
+            },
+            {
+                "meaning": "차갑고 도도한 / 다가가기 어려운",
+                "answers": ["高冷"],
+                "reading": "gāolěng",
+                "sentence": "她总是一脸冷冰冰的样子，大家都说她很___。"
+            },
+            {
+                "meaning": "별난 사람 / 괴짜",
+                "answers": ["奇葩"],
+                "reading": "qípā",
+                "sentence": "我们组长真是个___，夏天开会也要穿羽绒服。"
+            },
+            {
+                "meaning": "믿을 만한 / 듬직한",
+                "answers": ["靠谱"],
+                "reading": "kàopǔ",
+                "sentence": "他答应的事从来不算数，一点都不___。"
+            },
+            {
+                "meaning": "유리멘탈 (쉽게 상처받는)",
+                "answers": ["玻璃心"],
+                "reading": "bōlixīn",
+                "sentence": "他太___了，被说了一句就躲到厕所里哭。"
+            },
+            {
+                "meaning": "내로남불 / 이중잣대인",
+                "answers": ["双标"],
+                "reading": "shuāngbiāo",
+                "sentence": "他自己天天迟到，却骂别人迟到，真___。"
+            },
+            {
+                "meaning": "(결정을 못 하고) 고민하다 / 우유부단하다",
+                "answers": ["纠结"],
+                "reading": "jiūjié",
+                "sentence": "午饭吃什么我都要___半天，真是选择困难症。"
+            },
+            {
+                "meaning": "자기도취적인 / 나르시시스트인",
+                "answers": ["自恋"],
+                "reading": "zìliàn",
+                "sentence": "他每天对着镜子说“我怎么这么帅”，太___了吧。"
+            },
+            {
+                "meaning": "속 좁은 / 뒤끝 있는",
+                "answers": ["小心眼"],
+                "reading": "xiǎoxīnyǎn",
+                "sentence": "他特别___，你上次没请他吃饭，他到现在还记着。"
+            },
+            {
+                "meaning": "무던한 / 대범한 (잘 신경 쓰지 않는)",
+                "answers": ["心大"],
+                "reading": "xīn dà",
+                "sentence": "他这人___，被部长骂了一顿，转身就去吃饭了。"
+            }
+        ]
+    },
+    {
+        "title": "形容味道 (맛의 표현) 😋",
+        "date": "2026-03-16",
+        "questions": [
+            {
+                "meaning": "담백하다 (기름지거나 자극적이지 않다)",
+                "answers": ["清淡"],
+                "reading": "qīngdàn",
+                "sentence": "我最近胃不好，医生让我吃得___一点。"
+            },
+            {
+                "meaning": "느끼하다, 기름지다",
+                "answers": ["油腻"],
+                "reading": "yóunì",
+                "sentence": "这家的炸鸡太___了，得配点儿腌萝卜解解腻。"
+            },
+            {
+                "meaning": "감칠맛 나다 (해산물·국물 등이 신선하고 맛있다)",
+                "answers": ["鲜"],
+                "reading": "xiān",
+                "sentence": "蛤蜊汤不用放味精，本身就很___。"
+            },
+            {
+                "meaning": "아삭하다, 바삭하다",
+                "answers": ["脆"],
+                "reading": "cuì",
+                "sentence": "这根黄瓜很___，咬起来咔嚓咔嚓响。"
+            },
+            {
+                "meaning": "쫄깃하다, 씹는 맛이 있다",
+                "answers": ["有嚼劲"],
+                "reading": "yǒu jiáojìn",
+                "sentence": "韩国的年糕很___，越嚼越香。"
+            },
+            {
+                "meaning": "(고기·계란 등이) 연하고 부드럽다",
+                "answers": ["嫩"],
+                "reading": "nèn",
+                "sentence": "这家店的鸡蛋羹又滑又___。"
+            },
+            {
+                "meaning": "비리다, 비린내",
+                "answers": ["腥"],
+                "reading": "xīng",
+                "sentence": "这条鱼没处理干净，有股___味儿。"
+            },
+            {
+                "meaning": "새콤달콤하다",
+                "answers": ["酸甜"],
+                "reading": "suāntián",
+                "sentence": "糖醋肉___可口，孩子们都爱吃。"
+            },
+            {
+                "meaning": "즙이 많다, 육즙이 풍부하다",
+                "answers": ["多汁"],
+                "reading": "duōzhī",
+                "sentence": "这个桃子又大又___，一口咬下去全是水。"
+            },
+            {
+                "meaning": "(과자 등이) 눅눅해지다, 습기 먹다",
+                "answers": ["受潮"],
+                "reading": "shòucháo",
+                "sentence": "饼干袋子没封好，全___了。"
+            },
+            {
+                "meaning": "떫다",
+                "answers": ["涩"],
+                "reading": "sè",
+                "sentence": "这个柿子还没熟透，吃起来很___。"
+            },
+            {
+                "meaning": "(음식이) 타다, 눌다",
+                "answers": ["糊"],
+                "reading": "hú",
+                "sentence": "我只顾着看手机，锅里的菜都烧___了。"
+            },
+            {
+                "meaning": "밥이랑 먹기 딱 좋다 (밥도둑)",
+                "answers": ["下饭"],
+                "reading": "xiàfàn",
+                "sentence": "辣炒猪肉是最好的___菜，配一碗米饭刚刚好。"
+            },
+            {
+                "meaning": "고소하다, 향긋하다, 맛있는 냄새가 나다",
+                "answers": ["香"],
+                "reading": "xiāng",
+                "sentence": "拌饭里加一点儿香油，闻起来特别___。"
+            },
+            {
+                "meaning": "(산초 등으로 혀가) 얼얼하다",
+                "answers": ["麻"],
+                "reading": "má",
+                "sentence": "花椒放多了，舌头都___了。"
+            }
+        ]
+    },
+    {
+        "title": "日常口语 (일상 회화 표현) 💬",
+        "date": "2026-03-18",
+        "questions": [
+            {
+                "meaning": "가는 길이다 / 가는 방향이 같다",
+                "answers": ["顺路"],
+                "reading": "shùnlù",
+                "sentence": "你家跟我家方向一样，挺___的，我开车送你吧。"
+            },
+            {
+                "meaning": "상황을 봐서 정하다 / 그때그때 정하다",
+                "answers": ["看情况"],
+                "reading": "kàn qíngkuàng",
+                "sentence": "明天去不去爬山，还得___。"
+            },
+            {
+                "meaning": "차라리 / 아예",
+                "answers": ["干脆"],
+                "reading": "gāncuì",
+                "sentence": "雨下得这么大，我们___点外卖吧。"
+            },
+            {
+                "meaning": "쓸모가 있다 / 요긴하게 쓰이다",
+                "answers": ["派上用场"],
+                "reading": "pài shang yòngchǎng",
+                "sentence": "上次多买的充电线，今天终于___了。"
+            },
+            {
+                "meaning": "결국 / 따지고 보면",
+                "answers": ["说到底"],
+                "reading": "shuō dàodǐ",
+                "sentence": "___，健康比钱更重要。"
+            },
+            {
+                "meaning": "늘 가던 곳 / 단골 장소",
+                "answers": ["老地方"],
+                "reading": "lǎo dìfang",
+                "sentence": "下班后咱们还在___见吧！"
+            },
+            {
+                "meaning": "말이 잘 통하다 / 대화가 잘 맞다",
+                "answers": ["聊得来"],
+                "reading": "liáo de lái",
+                "sentence": "我和新来的同事特别___，一下子就成了朋友。"
+            },
+            {
+                "meaning": "순간 충동으로 / 욱해서",
+                "answers": ["一时冲动"],
+                "reading": "yìshí chōngdòng",
+                "sentence": "我___买了一个很贵的包，现在有点后悔。"
+            },
+            {
+                "meaning": "(비교해서) 훨씬 ~하다 (형용사 뒤에 붙음)",
+                "answers": ["多了"],
+                "reading": "duō le",
+                "sentence": "吃了药以后，我感觉好___。"
+            },
+            {
+                "meaning": "조마조마하다 / 마음을 졸이다",
+                "answers": ["提心吊胆"],
+                "reading": "tí xīn diào dǎn",
+                "sentence": "等体检结果的那几天，我一直___的。"
+            },
+            {
+                "meaning": "우연히 마주치다",
+                "answers": ["碰见"],
+                "reading": "pèngjiàn",
+                "sentence": "我在地铁站___了以前的同事。"
+            },
+            {
+                "meaning": "(약속·일정을) 거절하다 / 빼다",
+                "answers": ["推掉"],
+                "reading": "tuīdiào",
+                "sentence": "为了陪家人，我把周末的饭局___了。"
+            },
+            {
+                "meaning": "못 참겠다 / 견딜 수 없다",
+                "answers": ["受不了"],
+                "reading": "shòu bu liǎo",
+                "sentence": "楼上天天装修，吵得我真___。"
+            },
+            {
+                "meaning": "(서로) 생각이 똑같다 / 통했다",
+                "answers": ["想到一块儿去了"],
+                "reading": "xiǎng dào yíkuàir qù le",
+                "sentence": "我也正想去吃火锅呢，咱俩真是___！"
+            },
+            {
+                "meaning": "(좋아) 가자! / 하자! (제안에 신나게 응할 때)",
+                "answers": ["走起"],
+                "reading": "zǒuqǐ",
+                "sentence": "今晚去喝一杯？——好啊，___！"
+            }
+        ]
+    },
+    {
+        "title": "厨房用语 (주방 표현) 🍳",
+        "date": "2026-03-23",
+        "questions": [
+            {
+                "meaning": "해동하다",
+                "answers": ["解冻"],
+                "reading": "jiědòng",
+                "sentence": "冻肉要提前一晚从冷冻室拿出来___。"
+            },
+            {
+                "meaning": "(국물 등이) 끓어 넘치다",
+                "answers": ["溢出来"],
+                "reading": "yì chūlái",
+                "sentence": "火开太大了，锅里的汤都___了！"
+            },
+            {
+                "meaning": "깍둑썰기하다",
+                "answers": ["切丁"],
+                "reading": "qiē dīng",
+                "sentence": "这道菜的黄瓜要___，每块像骰子那么大。"
+            },
+            {
+                "meaning": "(고기·채소를 칼로) 잘게 다지다",
+                "answers": ["剁碎"],
+                "reading": "duò suì",
+                "sentence": "包饺子前，先把猪肉和白菜___。"
+            },
+            {
+                "meaning": "(달걀을) 풀다 / 휘저어 섞다",
+                "answers": ["打散"],
+                "reading": "dǎ sàn",
+                "sentence": "先把鸡蛋在碗里___，再倒进锅里炒。"
+            },
+            {
+                "meaning": "(재료를) 끓는 물에 데치다",
+                "answers": ["焯水"],
+                "reading": "chāo shuǐ",
+                "sentence": "排骨要先___，把血水去掉。"
+            },
+            {
+                "meaning": "(약한 불로) 푹 끓이다 / 고다",
+                "answers": ["炖"],
+                "reading": "dùn",
+                "sentence": "周末我在家用小火慢慢___了一锅鸡汤。"
+            },
+            {
+                "meaning": "(양념에) 재우다",
+                "answers": ["腌"],
+                "reading": "yān",
+                "sentence": "鸡翅先用酱油和蒜___一个小时，再放进烤箱，会更入味。"
+            },
+            {
+                "meaning": "한 꼬집 (아주 약간)",
+                "answers": ["一小撮"],
+                "reading": "yì xiǎo cuō",
+                "sentence": "最后撒___盐就可以出锅了。"
+            },
+            {
+                "meaning": "먹고 남은 음식",
+                "answers": ["剩菜"],
+                "reading": "shèngcài",
+                "sentence": "昨晚的___我装进饭盒，带到公司当午饭了。"
+            },
+            {
+                "meaning": "(음식이) 쉬다 / 상해서 시큼한 냄새가 나다",
+                "answers": ["馊"],
+                "reading": "sōu",
+                "sentence": "夏天饭菜放在外面一晚上就___了。"
+            },
+            {
+                "meaning": "(식은 음식을) 데우다",
+                "answers": ["热一下"],
+                "reading": "rè yíxià",
+                "sentence": "饭有点凉了，放微波炉里___吧。"
+            },
+            {
+                "meaning": "(음식이) 냄비·팬에 눌어붙다",
+                "answers": ["粘锅"],
+                "reading": "zhān guō",
+                "sentence": "煎鱼前锅一定要烧热，不然很容易___。"
+            },
+            {
+                "meaning": "설거지하다",
+                "answers": ["刷碗"],
+                "reading": "shuā wǎn",
+                "sentence": "今天我做饭，你吃完饭负责___。"
+            },
+            {
+                "meaning": "(재료 등이) 다 떨어지다",
+                "answers": ["用完", "用完了"],
+                "reading": "yòngwán",
+                "sentence": "家里的酱油___，下班顺便买一瓶吧。"
+            }
+        ]
+    },
+    {
+        "title": "逛超市 (마트 장보기) 🛒",
+        "date": "2026-03-25",
+        "questions": [
+            {
+                "meaning": "(물건을) 넉넉히 사서 쟁여 두다 / 비축하다",
+                "answers": ["囤货"],
+                "reading": "túnhuò",
+                "sentence": "听说台风要来，大家都在超市疯狂___。"
+            },
+            {
+                "meaning": "(계산대에서) 계산하다",
+                "answers": ["结账"],
+                "reading": "jiézhàng",
+                "sentence": "超市人太多了，排了二十分钟才___。"
+            },
+            {
+                "meaning": "할인하다 (打八折 = 20% 할인)",
+                "answers": ["打折", "打八折"],
+                "reading": "dǎzhé",
+                "sentence": "这周鸡蛋___，比平时便宜百分之二十。"
+            },
+            {
+                "meaning": "품절되다 / 재고가 없다",
+                "answers": ["缺货"],
+                "reading": "quēhuò",
+                "sentence": "不好意思，这款酸奶暂时___，明天才到货。"
+            },
+            {
+                "meaning": "신선식품 (과일·채소·고기·생선 등)",
+                "answers": ["生鲜"],
+                "reading": "shēngxiān",
+                "sentence": "水果、蔬菜和肉都在一楼的___区。"
+            },
+            {
+                "meaning": "유통기한 / 소비기한",
+                "answers": ["保质期"],
+                "reading": "bǎozhìqī",
+                "sentence": "这个面包的___只有三天，要早点吃完。"
+            },
+            {
+                "meaning": "쇼핑 카트",
+                "answers": ["购物车"],
+                "reading": "gòuwùchē",
+                "sentence": "要买的东西太多了，去门口推一辆___吧。"
+            },
+            {
+                "meaning": "(마트·가게의) 영수증",
+                "answers": ["小票"],
+                "reading": "xiǎopiào",
+                "sentence": "请收好___，退货的时候要用。"
+            },
+            {
+                "meaning": "비닐봉투",
+                "answers": ["塑料袋"],
+                "reading": "sùliàodài",
+                "sentence": "您好，需要___吗？一个两毛钱。"
+            },
+            {
+                "meaning": "원 플러스 원 (하나 사면 하나 더 줌)",
+                "answers": ["买一送一"],
+                "reading": "mǎi yī sòng yī",
+                "sentence": "这款洗发水现在___，相当于半价。"
+            },
+            {
+                "meaning": "시식하다",
+                "answers": ["试吃"],
+                "reading": "shìchī",
+                "sentence": "超市里有新出的饺子可以___，我尝了一个，挺好吃的。"
+            },
+            {
+                "meaning": "(채소·과일 등의) 무게를 달다",
+                "answers": ["称", "称一下"],
+                "reading": "chēng",
+                "sentence": "散装的水果要先去那边___，再去收银台。"
+            },
+            {
+                "meaning": "양념 / 조미료",
+                "answers": ["调料"],
+                "reading": "tiáoliào",
+                "sentence": "酱油、醋这些___在第三排货架。"
+            },
+            {
+                "meaning": "(가는 김에) 사다 주다 / 챙겨 오다",
+                "answers": ["捎"],
+                "reading": "shāo",
+                "sentence": "你下班路上帮我___一瓶酱油回来吧。"
+            },
+            {
+                "meaning": "(할인·혜택 금액을 맞추려고) 물건을 더 담다",
+                "answers": ["凑单"],
+                "reading": "còudān",
+                "sentence": "满两百减三十，我还差二十块，再拿包零食___吧。"
+            }
+        ]
+    },
+    {
+        "title": "表达情绪 (감정 표현) 🥹",
+        "date": "2026-03-30",
+        "questions": [
+            {
+                "meaning": "멘붕이 오다 / 무너지다 (일·감정이 감당 안 될 때)",
+                "answers": ["崩溃"],
+                "reading": "bēngkuì",
+                "sentence": "这周加班、搬家、考试全赶在一起，我快___了。"
+            },
+            {
+                "meaning": "마음이 찢어지다 / 망연자실하다 (큰 슬픔)",
+                "answers": ["心碎", "心都碎了"],
+                "reading": "xīnsuì",
+                "sentence": "看到养了十年的狗狗离开，我___。"
+            },
+            {
+                "meaning": "쥐구멍에라도 숨고 싶다 (사람들 앞에서 크게 망신당함, '사회적 사망')",
+                "answers": ["社死"],
+                "reading": "shèsǐ",
+                "sentence": "开会时我忘了关麦，在全公司面前唱歌，真是大型___现场。"
+            },
+            {
+                "meaning": "(무서워서) 다리가 후들거리다",
+                "answers": ["腿软", "腿都软了"],
+                "reading": "tuǐruǎn",
+                "sentence": "第一次坐过山车，下来的时候我吓得___。"
+            },
+            {
+                "meaning": "몹시 설레다 / 감격하다 / 신나다",
+                "answers": ["激动"],
+                "reading": "jīdòng",
+                "sentence": "收到心仪公司的录用通知，我___得一晚上没睡着。"
+            },
+            {
+                "meaning": "(과분한 칭찬·대접에) 황송하다 / 몸 둘 바를 모르다",
+                "answers": ["受宠若惊"],
+                "reading": "shòu chǒng ruò jīng",
+                "sentence": "社长不但记得我的名字，还夸我做事认真，我真是___。"
+            },
+            {
+                "meaning": "경악하다 / 큰 충격을 받다",
+                "answers": ["震惊"],
+                "reading": "zhènjīng",
+                "sentence": "那家网红餐厅的后厨脏成那样，太让人___了。"
+            },
+            {
+                "meaning": "무슨 말인지 하나도 모르겠다 / 어리둥절하다",
+                "answers": ["一头雾水"],
+                "reading": "yì tóu wù shuǐ",
+                "sentence": "部长讲了半天新制度，我还是听得___。"
+            },
+            {
+                "meaning": "너무 기뻐서 어쩔 줄 모르다",
+                "answers": ["乐坏了"],
+                "reading": "lè huài le",
+                "sentence": "听说年终奖翻倍，办公室里的人都___。"
+            },
+            {
+                "meaning": "꿀꿀하다 / 답답하고 우울하다",
+                "answers": ["郁闷"],
+                "reading": "yùmèn",
+                "sentence": "周末一直下雨，哪儿也去不了，真___。"
+            },
+            {
+                "meaning": "한시름 놓다 / 안도하다",
+                "answers": ["松了一口气"],
+                "reading": "sōng le yì kǒu qì",
+                "sentence": "听说体检结果没问题，我终于___。"
+            },
+            {
+                "meaning": "겁나다 / 주눅 들다 (상대나 일이 부담스러울 때)",
+                "answers": ["发怵"],
+                "reading": "fāchù",
+                "sentence": "一看到那位严厉的部长，我心里就___。"
+            },
+            {
+                "meaning": "상관없다 / 아무래도 괜찮다 (별 관심 없음)",
+                "answers": ["无所谓"],
+                "reading": "wúsuǒwèi",
+                "sentence": "午饭吃什么我都___，你定吧。"
+            },
+            {
+                "meaning": "화가 머리끝까지 나다 / 열받아 폭발하다",
+                "answers": ["气炸了"],
+                "reading": "qì zhà le",
+                "sentence": "同事把我的功劳说成是他的，我真的___。"
+            },
+            {
+                "meaning": "(지난 시절·사람을) 그리워하다",
+                "answers": ["怀念"],
+                "reading": "huáiniàn",
+                "sentence": "现在每天加班，我特别___大学时无忧无虑的日子。"
+            }
+        ]
+    },
+    {
+        "title": "聊聊近况 (근황 토크) 🗣️",
+        "date": "2026-04-01",
+        "questions": [
+            {
+                "meaning": "회포를 풀다 / 옛이야기를 나누다",
+                "answers": ["叙旧", "叙叙旧"],
+                "reading": "xùjiù",
+                "sentence": "好久没见了，这周末一起吃个饭，___吧。"
+            },
+            {
+                "meaning": "괜히 이것저것 바쁘다 (안부에 겸손하게 답할 때)",
+                "answers": ["瞎忙"],
+                "reading": "xiāmáng",
+                "sentence": "最近整天___，忙了半天也没忙出什么结果。"
+            },
+            {
+                "meaning": "늘 그대로다 / 변함없다",
+                "answers": ["老样子"],
+                "reading": "lǎo yàngzi",
+                "sentence": "好久不见，你一点都没变，还是___！"
+            },
+            {
+                "meaning": "정신없이 바쁘다 (눈코 뜰 새 없이)",
+                "answers": ["忙得团团转", "团团转"],
+                "reading": "máng de tuántuánzhuàn",
+                "sentence": "月底事情太多，整个部门都忙得___。"
+            },
+            {
+                "meaning": "(바빠서) 꼼짝 못 하다 / 빠져나올 수 없다",
+                "answers": ["脱不开身"],
+                "reading": "tuō bu kāi shēn",
+                "sentence": "今晚公司有急事，我实在___，聚会去不了了。"
+            },
+            {
+                "meaning": "연락하고 지내다",
+                "answers": ["保持联系"],
+                "reading": "bǎochí liánxì",
+                "sentence": "虽然你要去上海工作了，但我们一定要___啊！"
+            },
+            {
+                "meaning": "(진행 상황을) 공유하다 / 알려주다 (직장 구어)",
+                "answers": ["同步"],
+                "reading": "tóngbù",
+                "sentence": "项目有什么新进展，记得随时跟我___一下。"
+            },
+            {
+                "meaning": "집콕하다 / 집에 틀어박혀 지내다",
+                "answers": ["宅"],
+                "reading": "zhái",
+                "sentence": "这个周末我哪儿也不想去，就想___在家里休息。"
+            },
+            {
+                "meaning": "그럭저럭 하루하루 보내다 (의욕 없이 시간만 때우다)",
+                "answers": ["混日子"],
+                "reading": "hùn rìzi",
+                "sentence": "这份工作没什么挑战，感觉每天都在___。"
+            },
+            {
+                "meaning": "손에 익다 / 요령을 터득하다",
+                "answers": ["上手"],
+                "reading": "shàngshǒu",
+                "sentence": "这款软件特别好___，新员工半天就会用了。"
+            },
+            {
+                "meaning": "적응하다",
+                "answers": ["适应"],
+                "reading": "shìyìng",
+                "sentence": "刚来韩国的时候，我花了好几个月才___这里的生活。"
+            },
+            {
+                "meaning": "무리하지 마 / 살살 해",
+                "answers": ["悠着点"],
+                "reading": "yōuzhe diǎn",
+                "sentence": "你最近天天加班，___，别把身体累坏了。"
+            },
+            {
+                "meaning": "아직 정해지지 않았다 / 미정이다",
+                "answers": ["还没定"],
+                "reading": "hái méi dìng",
+                "sentence": "去哪儿旅游现在___，等下周再说吧。"
+            },
+            {
+                "meaning": "주머니 사정이 빠듯하다",
+                "answers": ["手头紧"],
+                "reading": "shǒutóu jǐn",
+                "sentence": "刚交完房租，___，这个月得省着点花。"
+            },
+            {
+                "meaning": "일단 미뤄두다 / 보류하다",
+                "answers": ["先放一放"],
+                "reading": "xiān fàng yi fàng",
+                "sentence": "这个项目不着急，可以___，先把急的做完。"
+            }
+        ]
+    },
+    {
+        "title": "情绪表达进阶 (감정 표현 심화) 🎭",
+        "date": "2026-04-06",
+        "questions": [
+            {
+                "meaning": "녹초가 되다 / 진이 다 빠지다",
+                "answers": ["累瘫了"],
+                "reading": "lèitān le",
+                "sentence": "连续加了一周班，我回到家直接___，一动都不想动。"
+            },
+            {
+                "meaning": "짜증이 나다 / 신경이 곤두서다 (배고프거나 더울 때 등)",
+                "answers": ["烦躁"],
+                "reading": "fánzào",
+                "sentence": "肚子一饿我就特别___，看什么都不顺眼。"
+            },
+            {
+                "meaning": "너무 기대돼서 못 기다리겠다 / 안달이 나다",
+                "answers": ["迫不及待"],
+                "reading": "pòbùjídài",
+                "sentence": "下周就要去济州岛玩了，我已经___想出发了。"
+            },
+            {
+                "meaning": "마음이 지치다 / 정신적으로 지치다",
+                "answers": ["心累"],
+                "reading": "xīnlèi",
+                "sentence": "身体倒不累，就是天天应付办公室里的人际关系，太___了。"
+            },
+            {
+                "meaning": "자신이 없다 / 확신이 안 서다 (불안하다)",
+                "answers": ["心里没底"],
+                "reading": "xīnli méi dǐ",
+                "sentence": "明天第一次用中文开会，我___，有点担心。"
+            },
+            {
+                "meaning": "걸핏하면 화를 내다 (건드리기만 하면 폭발)",
+                "answers": ["一点就着"],
+                "reading": "yì diǎn jiù zháo",
+                "sentence": "他最近压力很大，脾气___，大家都不敢惹他。"
+            },
+            {
+                "meaning": "(잘못이 있어) 켕기다 / 찔리다",
+                "answers": ["心虚"],
+                "reading": "xīnxū",
+                "sentence": "组长一问报告写完了没，我就___地低下了头，因为根本还没开始写。"
+            },
+            {
+                "meaning": "찜찜하다 / 꺼림칙하다 (기분이 거북함)",
+                "answers": ["膈应"],
+                "reading": "gèying",
+                "sentence": "看到盘子上有根头发，我觉得很___，饭都不想吃了。"
+            },
+            {
+                "meaning": "억울하고 답답하다 (말도 못 하고 속으로 삭임)",
+                "answers": ["憋屈"],
+                "reading": "biēqu",
+                "sentence": "背了锅还不能吭声，这种___的感觉太难受了。"
+            },
+            {
+                "meaning": "(갑자기) 깜짝 놀라다",
+                "answers": ["吓一跳", "吓了一跳"],
+                "reading": "xià yí tiào",
+                "sentence": "同事突然从背后拍我肩膀，把我___。"
+            },
+            {
+                "meaning": "질척거리다 / 매달리다 / 껌딱지 같다",
+                "answers": ["黏人"],
+                "reading": "niánrén",
+                "sentence": "我家小狗特别___，我一出门它就叫个不停。"
+            },
+            {
+                "meaning": "안쓰러워하다 / 마음 아파하다 (안타깝게 여김)",
+                "answers": ["心疼"],
+                "reading": "xīnténg",
+                "sentence": "看到新来的同事每天加班到半夜，我真有点___他。"
+            },
+            {
+                "meaning": "어이없다 / 황당해서 할 말을 잃다",
+                "answers": ["无语"],
+                "reading": "wúyǔ",
+                "sentence": "他开会迟到一个小时，还问我们为什么不等他，我真的___了。"
+            },
+            {
+                "meaning": "의욕이 안 나다 / 무기력하다",
+                "answers": ["提不起劲"],
+                "reading": "tí bu qǐ jìn",
+                "sentence": "一到周一早上，我就浑身___，什么都不想干。"
+            },
+            {
+                "meaning": "딴생각하다 / 정신이 딴 데 가다 (멍해지다)",
+                "answers": ["走神"],
+                "reading": "zǒushén",
+                "sentence": "昨晚没睡好，今天开会的时候老是___。"
+            }
+        ]
+    },
+    {
+        "title": "客服用语 (고객 서비스 표현) 🎧",
+        "date": "2026-04-08",
+        "questions": [
+            {
+                "meaning": "상담원 연결 (기계 응답이 아닌 사람 상담원)",
+                "answers": ["人工客服"],
+                "reading": "réngōng kèfú",
+                "sentence": "自动语音听不懂我的问题，我只好按0转___。"
+            },
+            {
+                "meaning": "(정식으로) 항의하다 / 컴플레인을 넣다",
+                "answers": ["投诉"],
+                "reading": "tóusù",
+                "sentence": "你们服务态度这么差，我要___你们！"
+            },
+            {
+                "meaning": "환불 / 환불하다",
+                "answers": ["退款"],
+                "reading": "tuìkuǎn",
+                "sentence": "衣服寄回去以后，三天内___就到账了。"
+            },
+            {
+                "meaning": "(산 물건을) 교환하다",
+                "answers": ["换货"],
+                "reading": "huànhuò",
+                "sentence": "鞋子买小了，我不想退，只想___。"
+            },
+            {
+                "meaning": "잠시 기다리다 (잠깐만요)",
+                "answers": ["稍等"],
+                "reading": "shāoděng",
+                "sentence": "请您___，我帮您查一下订单。"
+            },
+            {
+                "meaning": "(사실 여부를) 확인하다 / 확인 절차를 거치다",
+                "answers": ["核实"],
+                "reading": "héshí",
+                "sentence": "为了保护账户安全，需要先___一下您的身份。"
+            },
+            {
+                "meaning": "(알아보고) 다시 전화 주다 / 회신 전화",
+                "answers": ["回电"],
+                "reading": "huídiàn",
+                "sentence": "客服说会尽快___，可我等了一整天也没接到电话。"
+            },
+            {
+                "meaning": "배상하다 / 보상하다",
+                "answers": ["赔偿"],
+                "reading": "péicháng",
+                "sentence": "快递把我的东西摔坏了，公司答应___我的损失。"
+            },
+            {
+                "meaning": "품질 문제 / 제품 불량",
+                "answers": ["质量问题"],
+                "reading": "zhìliàng wèntí",
+                "sentence": "这不是我弄坏的，是产品本身的___。"
+            },
+            {
+                "meaning": "A/S, 애프터서비스",
+                "answers": ["售后"],
+                "reading": "shòuhòu",
+                "sentence": "这家店东西便宜，但___特别差，坏了都没人管。"
+            },
+            {
+                "meaning": "무료 배송",
+                "answers": ["包邮"],
+                "reading": "bāoyóu",
+                "sentence": "满99元就___，我再买一件吧。"
+            },
+            {
+                "meaning": "(전화를 다른 부서로) 연결해 주다 / 돌려주다",
+                "answers": ["转接"],
+                "reading": "zhuǎnjiē",
+                "sentence": "这个问题我这边处理不了，帮您___到技术部门。"
+            },
+            {
+                "meaning": "급행으로 처리하다 / 빨리 처리하다",
+                "answers": ["加急"],
+                "reading": "jiājí",
+                "sentence": "多付二十块就可以___，明天就能送到。"
+            },
+            {
+                "meaning": "(책임을) 서로 떠넘기다 / 핑퐁하다",
+                "answers": ["踢皮球"],
+                "reading": "tī píqiú",
+                "sentence": "我打了好几个电话，各个部门互相___，问题还是没解决。"
+            },
+            {
+                "meaning": "오래 기다리다 (기다리게 해서 죄송합니다)",
+                "answers": ["久等"],
+                "reading": "jiǔděng",
+                "sentence": "不好意思让您___了，系统刚才有点慢。"
+            }
+        ]
+    },
+    {
+        "title": "办公室八卦 (뒷담화 & 험담 표현) 🤫",
+        "date": "2026-04-13",
+        "questions": [
+            {
+                "meaning": "(남의 사생활·소문을) 수다 떨다 / 가십을 늘어놓다",
+                "answers": ["八卦", "八卦"],
+                "reading": "bāguà",
+                "sentence": "午休时，几个同事凑在一起___新来的部长。"
+            },
+            {
+                "meaning": "(남의 일·스캔들을) 구경하다 / 강 건너 불구경하다",
+                "answers": ["吃瓜", "吃瓜"],
+                "reading": "chī guā",
+                "sentence": "这事跟我没关系，我只是___群众。"
+            },
+            {
+                "meaning": "험담하다 / 안 좋게 말하다",
+                "answers": ["说坏话", "坏话"],
+                "reading": "shuō huàihuà",
+                "sentence": "小李总在背后说别人___，大家都不太信任他。"
+            },
+            {
+                "meaning": "뒤통수를 치다 / 배신하다",
+                "answers": ["背后捅刀", "捅了我一刀"],
+                "reading": "bèihòu tǒng dāo",
+                "sentence": "我一直把他当兄弟，他却在背后狠狠___。"
+            },
+            {
+                "meaning": "앞뒤가 다른 / 표리부동한",
+                "answers": ["两面三刀", "两面三刀"],
+                "reading": "liǎng miàn sān dāo",
+                "sentence": "她当面对你笑，背后说你坏话，真是___。"
+            },
+            {
+                "meaning": "책임을 남에게 떠넘기다 (덮어씌우다)",
+                "answers": ["甩锅", "甩锅"],
+                "reading": "shuǎi guō",
+                "sentence": "一出问题就___给下属，这种领导最让人受不了。"
+            },
+            {
+                "meaning": "뒤끝이 있다 / 원한을 품다",
+                "answers": ["记仇", "记仇"],
+                "reading": "jì chóu",
+                "sentence": "都过去半年了，他还在___，见了我都不打招呼。"
+            },
+            {
+                "meaning": "오지랖 넓게 남의 일에 참견하다",
+                "answers": ["多管闲事", "多管闲事"],
+                "reading": "duō guǎn xiánshì",
+                "sentence": "我结不结婚是我的事，你别___。"
+            },
+            {
+                "meaning": "이간질하다 / 사이를 갈라놓다",
+                "answers": ["挑拨离间", "挑拨离间"],
+                "reading": "tiǎobō líjiàn",
+                "sentence": "她总在我们俩之间___，想让我们闹翻。"
+            },
+            {
+                "meaning": "아부하다 / 비위를 맞추다",
+                "answers": ["拍马屁", "拍马屁"],
+                "reading": "pāi mǎpì",
+                "sentence": "他一见到老板就___，说老板什么都对。"
+            },
+            {
+                "meaning": "남의 공을 가로채다",
+                "answers": ["抢功劳", "抢功劳"],
+                "reading": "qiǎng gōngláo",
+                "sentence": "方案明明是我做的，他却在会上___，太过分了。"
+            },
+            {
+                "meaning": "이래라저래라 하다 (남의 일에 지시하다)",
+                "answers": ["指手画脚", "指手画脚"],
+                "reading": "zhǐ shǒu huà jiǎo",
+                "sentence": "他又不是我的上司，凭什么对我的工作___？"
+            },
+            {
+                "meaning": "(말투가) 비꼬는 / 빈정거리는",
+                "answers": ["阴阳怪气", "阴阳怪气"],
+                "reading": "yīnyáng guàiqì",
+                "sentence": "有话就直说，别说话___的。"
+            },
+            {
+                "meaning": "약속을 펑크 내다 / 바람맞히다",
+                "answers": ["放鸽子", "放我鸽子"],
+                "reading": "fàng gēzi",
+                "sentence": "说好七点一起吃饭，他又___了。"
+            },
+            {
+                "meaning": "(앙심을 품고) 몰래 불이익을 주다 / 괴롭히다",
+                "answers": ["穿小鞋", "穿小鞋"],
+                "reading": "chuān xiǎoxié",
+                "sentence": "我得罪了组长，以后他肯定会给我___。"
+            }
+        ]
+    },
+    {
+        "title": "户外烧烤 (바베큐 & 야외 고기 파티) 🍖",
+        "date": "2026-04-15",
+        "questions": [
+            {
+                "meaning": "꼬치구이를 먹다 (친구들과 꼬치집에 가는 것, 구어)",
+                "answers": ["撸串", "撸串"],
+                "reading": "lū chuàn",
+                "sentence": "下班后去楼下___，再喝两瓶啤酒吧！"
+            },
+            {
+                "meaning": "(술자리·모임을) 주선하다, 판을 벌이다",
+                "answers": ["组局", "组的局"],
+                "reading": "zǔ jú",
+                "sentence": "这次烧烤是小王___，部门同事都来了。"
+            },
+            {
+                "meaning": "불을 피우다 / 지피다",
+                "answers": ["生火", "生火"],
+                "reading": "shēng huǒ",
+                "sentence": "你先用报纸和打火机___，我去拿肉。"
+            },
+            {
+                "meaning": "숯",
+                "answers": ["木炭", "木炭"],
+                "reading": "mùtàn",
+                "sentence": "烧烤用的___快烧完了，再加一袋吧。"
+            },
+            {
+                "meaning": "(고기 굽는) 집게",
+                "answers": ["夹子", "夹子"],
+                "reading": "jiāzi",
+                "sentence": "别用筷子翻肉，用这个___。"
+            },
+            {
+                "meaning": "(고기 등을) 뒤집다",
+                "answers": ["翻面", "翻面"],
+                "reading": "fān miàn",
+                "sentence": "快___，不然这一面就烤糊了。"
+            },
+            {
+                "meaning": "(고기에) 소스를 바르다",
+                "answers": ["刷酱", "刷酱"],
+                "reading": "shuā jiàng",
+                "sentence": "鸡翅快烤好的时候再___，这样酱不容易焦。"
+            },
+            {
+                "meaning": "쯔란 (꼬치구이에 뿌리는 향신료, 쿠민)",
+                "answers": ["孜然", "孜然"],
+                "reading": "zīrán",
+                "sentence": "羊肉串上多撒点___和辣椒面。"
+            },
+            {
+                "meaning": "겉은 바삭하고 속은 촉촉하다",
+                "answers": ["外焦里嫩", "外焦里嫩"],
+                "reading": "wài jiāo lǐ nèn",
+                "sentence": "这块五花肉烤得___，太好吃了！"
+            },
+            {
+                "meaning": "불 조절 / 불의 세기 (요리할 때)",
+                "answers": ["火候", "火候"],
+                "reading": "huǒhou",
+                "sentence": "烤肉最重要的是掌握好___。"
+            },
+            {
+                "meaning": "(속까지) 완전히 익히다",
+                "answers": ["烤熟", "烤熟"],
+                "reading": "kǎo shú",
+                "sentence": "鸡肉一定要___再吃，不然会拉肚子。"
+            },
+            {
+                "meaning": "생맥주",
+                "answers": ["扎啤", "扎啤"],
+                "reading": "zhāpí",
+                "sentence": "天这么热，来一大杯冰___吧！"
+            },
+            {
+                "meaning": "더치페이 (각자 나눠 내기)",
+                "answers": ["AA制", "AA制"],
+                "reading": "AA zhì",
+                "sentence": "今天的烧烤咱们___吧，一人五万韩元。"
+            },
+            {
+                "meaning": "배 터지게 먹다 (너무 많이 먹어서 배부르다)",
+                "answers": ["吃撑", "吃撑了"],
+                "reading": "chī chēng",
+                "sentence": "肉太好吃了，我___，都走不动了。"
+            },
+            {
+                "meaning": "느끼함을 잡아 주다 / 입가심하다",
+                "answers": ["解腻", "解腻"],
+                "reading": "jiě nì",
+                "sentence": "吃烤肉的时候配点泡菜，可以___。"
+            }
+        ]
+    },
+    {
+        "title": "婚礼与婚姻 (결혼 & 결혼식 표현) 💍",
+        "date": "2026-04-20",
+        "questions": [
+            {
+                "meaning": "프러포즈하다 / 청혼하다",
+                "answers": ["求婚"],
+                "reading": "qiúhūn",
+                "sentence": "他拿着戒指向女朋友___了，她当场就答应了。"
+            },
+            {
+                "meaning": "혼인신고하다 (혼인 증명서를 받다)",
+                "answers": ["领证"],
+                "reading": "lǐngzhèng",
+                "sentence": "我们上周已经去民政局___了，婚礼打算明年再办。"
+            },
+            {
+                "meaning": "축의금",
+                "answers": ["份子钱"],
+                "reading": "fènziqián",
+                "sentence": "同事下个月结婚，___给多少比较合适？"
+            },
+            {
+                "meaning": "신부 들러리",
+                "answers": ["伴娘"],
+                "reading": "bànniáng",
+                "sentence": "我最好的朋友让我在她的婚礼上当___。"
+            },
+            {
+                "meaning": "청첩장",
+                "answers": ["请帖"],
+                "reading": "qǐngtiě",
+                "sentence": "部长今天给全组发了___，原来他下个月要结婚。"
+            },
+            {
+                "meaning": "번개 결혼 (만난 지 얼마 안 돼 결혼함)",
+                "answers": ["闪婚"],
+                "reading": "shǎnhūn",
+                "sentence": "他们认识才一个月就结婚了，真是典型的___。"
+            },
+            {
+                "meaning": "결혼 전 불안감 / 메리지 블루",
+                "answers": ["婚前恐惧症"],
+                "reading": "hūnqián kǒngjùzhèng",
+                "sentence": "婚礼前一周她突然不想结了，可能是得了___。"
+            },
+            {
+                "meaning": "결혼하라고 재촉하다 (부모·친척이)",
+                "answers": ["催婚"],
+                "reading": "cuīhūn",
+                "sentence": "我都三十五了，爸妈天天___，烦死了。"
+            },
+            {
+                "meaning": "맞선 / 소개팅 (결혼 목적)",
+                "answers": ["相亲"],
+                "reading": "xiāngqīn",
+                "sentence": "妈妈又给我安排了一次___，对方是个公务员。"
+            },
+            {
+                "meaning": "신혼여행을 가다",
+                "answers": ["度蜜月"],
+                "reading": "dù mìyuè",
+                "sentence": "婚礼结束后，他们打算去巴厘岛___。"
+            },
+            {
+                "meaning": "천생연분 / 찰떡궁합 커플",
+                "answers": ["天生一对"],
+                "reading": "tiānshēng yí duì",
+                "sentence": "你们俩性格这么合，真是___！"
+            },
+            {
+                "meaning": "(하객에게) 술을 따르며 인사하다 / 술을 올리다",
+                "answers": ["敬酒"],
+                "reading": "jìngjiǔ",
+                "sentence": "婚宴上，新郎新娘要一桌一桌地给客人___。"
+            },
+            {
+                "meaning": "웨딩 촬영 사진",
+                "answers": ["婚纱照"],
+                "reading": "hūnshāzhào",
+                "sentence": "我们周末去摄影棚拍___，累了一整天。"
+            },
+            {
+                "meaning": "가정을 꾸리다 / 결혼해서 정착하다",
+                "answers": ["成家"],
+                "reading": "chéngjiā",
+                "sentence": "他拼命攒钱，就是想早点买房___，过安稳日子。"
+            },
+            {
+                "meaning": "백년해로하다 (결혼 축하 덕담)",
+                "answers": ["白头偕老"],
+                "reading": "bái tóu xié lǎo",
+                "sentence": "祝你们新婚快乐，___！"
+            }
+        ]
+    },
+    {
+        "title": "做家务 (집안일 & 청소 표현) 🧹",
+        "date": "2026-04-22",
+        "questions": [
+            {
+                "meaning": "(어질러진 것을) 정리하다, 치우다",
+                "answers": ["收拾", "收拾"],
+                "reading": "shōushi",
+                "sentence": "客人快到了，赶紧把桌上的东西___一下。"
+            },
+            {
+                "meaning": "안 쓰는 물건을 과감히 버리고 정리하다 (미니멀 정리)",
+                "answers": ["断舍离", "断舍离"],
+                "reading": "duànshělí",
+                "sentence": "最近很流行___，不用的东西该扔就扔。"
+            },
+            {
+                "meaning": "(걸레·밀대로) 바닥을 닦다, 걸레질하다",
+                "answers": ["拖地", "拖"],
+                "reading": "tuō dì",
+                "sentence": "地刚___过，还是湿的，小心滑倒。"
+            },
+            {
+                "meaning": "빨래를 널다 (널어서 말리다)",
+                "answers": ["晾衣服", "晾"],
+                "reading": "liàng yīfu",
+                "sentence": "洗完的衣服快拿出来___起来，不然会有味儿。"
+            },
+            {
+                "meaning": "옷을 개다",
+                "answers": ["叠衣服", "叠好"],
+                "reading": "dié yīfu",
+                "sentence": "衣服收进来以后，记得___再放进衣柜。"
+            },
+            {
+                "meaning": "(걸레·수건의 물기를) 꽉 짜다",
+                "answers": ["拧干", "拧干"],
+                "reading": "nǐnggān",
+                "sentence": "抹布要___了再擦桌子，不然桌上全是水。"
+            },
+            {
+                "meaning": "(찌든 때를 불리려고) 물에 담가 두다",
+                "answers": ["泡", "泡"],
+                "reading": "pào",
+                "sentence": "锅底的油渍太难洗了，先用热水___一会儿。"
+            },
+            {
+                "meaning": "환기하다, 바람을 통하게 하다",
+                "answers": ["通风", "通风"],
+                "reading": "tōngfēng",
+                "sentence": "家里刚刷完油漆，要开窗___几天。"
+            },
+            {
+                "meaning": "대청소 (구석구석 하는 청소)",
+                "answers": ["大扫除", "大扫除"],
+                "reading": "dàsǎochú",
+                "sentence": "快过年了，家家户户都在搞___，窗户都擦得亮亮的。"
+            },
+            {
+                "meaning": "티끌 하나 없이 아주 깨끗하다",
+                "answers": ["一尘不染", "一尘不染"],
+                "reading": "yì chén bù rǎn",
+                "sentence": "她家每天都收拾得___，地板亮得能照出人影。"
+            },
+            {
+                "meaning": "엉망진창이다, 어질러져 있다",
+                "answers": ["乱七八糟", "乱七八糟"],
+                "reading": "luàn qī bā zāo",
+                "sentence": "孩子们玩完玩具，客厅被弄得___。"
+            },
+            {
+                "meaning": "섬유유연제",
+                "answers": ["柔顺剂", "柔顺剂"],
+                "reading": "róushùnjì",
+                "sentence": "洗毛巾时加点___，晒干后摸起来很软。"
+            },
+            {
+                "meaning": "(옷에) 보풀이 일다",
+                "answers": ["起球", "起球"],
+                "reading": "qǐ qiú",
+                "sentence": "这件毛衣才洗了两次就___了，看着像旧衣服。"
+            },
+            {
+                "meaning": "(변기·하수구가) 막히다",
+                "answers": ["堵", "堵"],
+                "reading": "dǔ",
+                "sentence": "马桶又___了，快拿个皮搋子来！"
+            },
+            {
+                "meaning": "쓰레기를 버리다 (내다 버리다)",
+                "answers": ["倒垃圾", "倒垃圾"],
+                "reading": "dào lājī",
+                "sentence": "你下楼的时候顺便___吧，袋子已经满了。"
+            }
+        ]
+    },
+    {
+        "title": "自助洗衣店 (코인 빨래방 표현) 🧺",
+        "date": "2026-04-27",
+        "questions": [
+            {
+                "meaning": "코인 빨래방 (셀프 빨래방)",
+                "answers": ["自助洗衣店"],
+                "reading": "zìzhù xǐyīdiàn",
+                "sentence": "我家洗衣机坏了，周末只好去小区门口的___洗被子。"
+            },
+            {
+                "meaning": "드럼 세탁기",
+                "answers": ["滚筒洗衣机"],
+                "reading": "gǔntǒng xǐyījī",
+                "sentence": "___是从前面开门放衣服的，而且比较省水。"
+            },
+            {
+                "meaning": "(기계·자리를) 차지하고 있다 / 독차지하다",
+                "answers": ["占着"],
+                "reading": "zhànzhe",
+                "sentence": "有人一个人___三台洗衣机，我只能在旁边干等。"
+            },
+            {
+                "meaning": "(옷에서) 물이 빠지다",
+                "answers": ["掉色"],
+                "reading": "diàosè",
+                "sentence": "新牛仔裤容易___，会把别的衣服染成蓝色。"
+            },
+            {
+                "meaning": "(다른 옷의 색이) 이염되다",
+                "answers": ["串色"],
+                "reading": "chuànsè",
+                "sentence": "白衬衫被红袜子___了，全变成粉色了。"
+            },
+            {
+                "meaning": "(옷이) 줄어들다",
+                "answers": ["缩水"],
+                "reading": "suōshuǐ",
+                "sentence": "这件毛衣用热水洗完就___了，现在穿不下了。"
+            },
+            {
+                "meaning": "탈수하다 (세탁기로 물기를 빼다)",
+                "answers": ["甩干"],
+                "reading": "shuǎigān",
+                "sentence": "洗衣机正在___，所以整台机器晃得特别厉害。"
+            },
+            {
+                "meaning": "(건조기로) 말리다 / 건조하다",
+                "answers": ["烘干"],
+                "reading": "hōnggān",
+                "sentence": "今天下雨，衣服晾不干，只好用机器___了。"
+            },
+            {
+                "meaning": "액체 세제",
+                "answers": ["洗衣液"],
+                "reading": "xǐyīyè",
+                "sentence": "___用完了，我在洗衣店的自动售卖机买了一小瓶。"
+            },
+            {
+                "meaning": "세탁망",
+                "answers": ["洗衣袋"],
+                "reading": "xǐyīdài",
+                "sentence": "内衣最好装进___里再洗，这样不容易变形。"
+            },
+            {
+                "meaning": "(빨래가) 엉키다",
+                "answers": ["缠在一起", "缠在一起了"],
+                "reading": "chán zài yìqǐ",
+                "sentence": "床单和衣服___，拿出来的时候特别费劲。"
+            },
+            {
+                "meaning": "(색깔·재질별로) 따로 빨다",
+                "answers": ["分开洗"],
+                "reading": "fēnkāi xǐ",
+                "sentence": "深色和浅色的衣服要___，不然容易串色。"
+            },
+            {
+                "meaning": "고장 나다",
+                "answers": ["出故障", "出故障了"],
+                "reading": "chū gùzhàng",
+                "sentence": "这台洗衣机___，门上贴着“暂停使用”的纸条。"
+            },
+            {
+                "meaning": "QR코드를 스캔하다 (스캔해서 결제하다)",
+                "answers": ["扫码"],
+                "reading": "sǎomǎ",
+                "sentence": "现在的自助洗衣店不用投币，直接___付款就行。"
+            },
+            {
+                "meaning": "손빨래하다",
+                "answers": ["手洗"],
+                "reading": "shǒuxǐ",
+                "sentence": "这件真丝衬衫不能放进洗衣机，只能___。"
+            }
+        ]
+    },
+    {
+        "title": "喝酒用语 (술자리 & 음주 표현) 🍻",
+        "date": "2026-04-29",
+        "questions": [
+            {
+                "meaning": "주량",
+                "answers": ["酒量"],
+                "reading": "jiǔliàng",
+                "sentence": "他看着很瘦，没想到___这么好，喝了两瓶烧酒都没事。"
+            },
+            {
+                "meaning": "필름이 끊기다 (술 마시고 기억을 잃다)",
+                "answers": ["断片"],
+                "reading": "duànpiàn",
+                "sentence": "昨天喝得太多，直接___了，怎么回家的都不记得。"
+            },
+            {
+                "meaning": "알딸딸하다 / 기분 좋게 살짝 취하다",
+                "answers": ["微醺"],
+                "reading": "wēixūn",
+                "sentence": "喝到___的状态最舒服，再多就难受了。"
+            },
+            {
+                "meaning": "한 잔만 마셔도 취하는 사람 (알쓰)",
+                "answers": ["一杯倒"],
+                "reading": "yì bēi dǎo",
+                "sentence": "我是___，一杯啤酒下去脸就红了，就不陪你们喝了。"
+            },
+            {
+                "meaning": "대리운전 (기사)",
+                "answers": ["代驾"],
+                "reading": "dàijià",
+                "sentence": "我喝了酒不能开车，在手机上叫了个___把车开回家。"
+            },
+            {
+                "meaning": "2차 가다 (자리를 옮겨 계속 마시다)",
+                "answers": ["续摊"],
+                "reading": "xùtān",
+                "sentence": "这家快打烊了，咱们___吧，换个地方接着喝。"
+            },
+            {
+                "meaning": "술을 (억지로) 권하다",
+                "answers": ["劝酒"],
+                "reading": "quànjiǔ",
+                "sentence": "他老是给别人倒酒、___，不喝还不行。"
+            },
+            {
+                "meaning": "숙취",
+                "answers": ["宿醉"],
+                "reading": "sùzuì",
+                "sentence": "昨晚喝太多了，今天___头疼，一上午都没精神。"
+            },
+            {
+                "meaning": "술을 깨다 / 해장하다",
+                "answers": ["醒酒"],
+                "reading": "xǐngjiǔ",
+                "sentence": "喝点蜂蜜水可以帮你___。"
+            },
+            {
+                "meaning": "원샷하다 (한 번에 들이켜다)",
+                "answers": ["一口闷"],
+                "reading": "yìkǒu mēn",
+                "sentence": "为了表示诚意，他把那杯烧酒___了。"
+            },
+            {
+                "meaning": "편하게 마셔 (원샷 안 해도 돼)",
+                "answers": ["随意"],
+                "reading": "suíyì",
+                "sentence": "你酒量不行，我干了，你___就好。"
+            },
+            {
+                "meaning": "술주정하다 / 술 먹고 진상 부리다",
+                "answers": ["耍酒疯"],
+                "reading": "shuǎ jiǔfēng",
+                "sentence": "他一喝多就___，又哭又闹。"
+            },
+            {
+                "meaning": "안주 (술안주)",
+                "answers": ["下酒菜"],
+                "reading": "xiàjiǔcài",
+                "sentence": "对我来说，炸鸡是最好的___。"
+            },
+            {
+                "meaning": "얼음을 넣다 (온 더 락으로)",
+                "answers": ["加冰"],
+                "reading": "jiā bīng",
+                "sentence": "威士忌我喜欢___喝，不喜欢喝纯的。"
+            },
+            {
+                "meaning": "술 대결하다 / 누가 더 마시나 겨루다",
+                "answers": ["拼酒"],
+                "reading": "pīnjiǔ",
+                "sentence": "他俩谁也不服谁，在饭桌上___，最后都喝趴下了。"
+            }
+        ]
+    },
+    {
+        "title": "打羽毛球 (배드민턴 표현) 🏸",
+        "date": "2026-05-04",
+        "questions": [
+            {
+                "meaning": "(배드민턴장) 코트를 예약하다",
+                "answers": ["订场", "订场"],
+                "reading": "dìng chǎng",
+                "sentence": "周末球馆的场地很抢手，最好提前在APP上___。"
+            },
+            {
+                "meaning": "같이 운동하는 친구 / 운동 메이트",
+                "answers": ["球友", "球友"],
+                "reading": "qiúyǒu",
+                "sentence": "他是我在公司羽毛球社认识的___，我们每周一起打两次。"
+            },
+            {
+                "meaning": "복식 (2대2 경기)",
+                "answers": ["双打", "双打"],
+                "reading": "shuāngdǎ",
+                "sentence": "今天来了四个人，正好可以打___。"
+            },
+            {
+                "meaning": "서브하다 / 서브",
+                "answers": ["发球", "发球"],
+                "reading": "fā qiú",
+                "sentence": "比分是双数的时候，要站在右边___。"
+            },
+            {
+                "meaning": "스매시 (강하게 내리꽂는 샷)",
+                "answers": ["杀球", "杀球"],
+                "reading": "shā qiú",
+                "sentence": "他跳起来一个___，球速快得我根本没看清。"
+            },
+            {
+                "meaning": "드롭샷 (네트 앞에 뚝 떨어뜨리는 샷)",
+                "answers": ["吊球", "吊球"],
+                "reading": "diào qiú",
+                "sentence": "对手都退到后场了，你轻轻一个___，球就落在网前。"
+            },
+            {
+                "meaning": "클리어 (상대 코트 끝까지 높고 길게 보내는 샷)",
+                "answers": ["高远球", "高远球"],
+                "reading": "gāoyuǎnqiú",
+                "sentence": "被压在后场的时候，先打个___，把球送到对方底线，争取时间回位。"
+            },
+            {
+                "meaning": "(네트 앞에서) 셔틀콕을 높이 띄워 올리다",
+                "answers": ["挑球", "挑"],
+                "reading": "tiǎo qiú",
+                "sentence": "对方吊了个网前球，我来不及扑，只好把球___到后场。"
+            },
+            {
+                "meaning": "(셔틀콕이) 라인 밖으로 나가다 / 아웃되다",
+                "answers": ["出界", "出界"],
+                "reading": "chū jiè",
+                "sentence": "我以为他打___了，没想到球正好压在线上。"
+            },
+            {
+                "meaning": "(셔틀콕이) 네트를 스치다",
+                "answers": ["擦网", "擦网"],
+                "reading": "cā wǎng",
+                "sentence": "那个球___以后直接掉在我这边，根本没法接。"
+            },
+            {
+                "meaning": "라켓 테두리에 빗맞히다 / 삑사리 나다",
+                "answers": ["打框", "打框"],
+                "reading": "dǎ kuàng",
+                "sentence": "球没打在拍面上，又___了。"
+            },
+            {
+                "meaning": "스윗 스팟 (라켓에서 공이 가장 잘 맞는 부분)",
+                "answers": ["甜区", "甜区"],
+                "reading": "tián qū",
+                "sentence": "球打在拍子的___上，声音特别清脆，还很省力。"
+            },
+            {
+                "meaning": "발놀림 / 스텝",
+                "answers": ["步法", "步法"],
+                "reading": "bùfǎ",
+                "sentence": "打羽毛球不光靠手，___跟不上的话，很多球都接不到。"
+            },
+            {
+                "meaning": "(라켓) 줄을 매다",
+                "answers": ["穿线", "穿线"],
+                "reading": "chuān xiàn",
+                "sentence": "球拍的线打断了，得拿去店里重新___。"
+            },
+            {
+                "meaning": "(라켓 손잡이에 감는) 그립 테이프",
+                "answers": ["手胶", "手胶"],
+                "reading": "shǒujiāo",
+                "sentence": "握把太滑了，回去得缠一条新的___。"
+            }
+        ]
+    },
+    {
+        "title": "旅游景点 (관광 명소 표현) 🗺️",
+        "date": "2026-05-08",
+        "questions": [
+            {
+                "meaning": "관광지 / 명소",
+                "answers": ["景点"],
+                "reading": "jǐngdiǎn",
+                "sentence": "首尔有很多有名的___，比如景福宫和南山塔。"
+            },
+            {
+                "meaning": "(명소에 가서) 인증샷을 찍다 / 도장 깨기 하다",
+                "answers": ["打卡"],
+                "reading": "dǎkǎ",
+                "sentence": "她每到一个地方都要拍照___，然后发到朋友圈。"
+            },
+            {
+                "meaning": "(관광객에게) 바가지를 씌우다",
+                "answers": ["宰客"],
+                "reading": "zǎikè",
+                "sentence": "这家海边的餐厅专门___，一碗面卖一百块。"
+            },
+            {
+                "meaning": "인산인해 (사람이 엄청 많음)",
+                "answers": ["人山人海"],
+                "reading": "rén shān rén hǎi",
+                "sentence": "国庆节的长城___，挤得连拍照的地方都没有。"
+            },
+            {
+                "meaning": "성수기",
+                "answers": ["旺季"],
+                "reading": "wàngjì",
+                "sentence": "七八月是济州岛的旅游___，机票特别贵。"
+            },
+            {
+                "meaning": "(여행) 정보 정리 / 여행 공략",
+                "answers": ["攻略"],
+                "reading": "gōnglüè",
+                "sentence": "去日本之前，我在网上做了很多___。"
+            },
+            {
+                "meaning": "여행 일정 / 스케줄",
+                "answers": ["行程"],
+                "reading": "xíngchéng",
+                "sentence": "这次出差的___很紧，三天要跑四个城市。"
+            },
+            {
+                "meaning": "기념품",
+                "answers": ["纪念品"],
+                "reading": "jìniànpǐn",
+                "sentence": "我在机场给同事们买了一些___，比如钥匙扣和明信片。"
+            },
+            {
+                "meaning": "잘 알려지지 않은 / 아는 사람만 아는 (숨은 명소)",
+                "answers": ["小众"],
+                "reading": "xiǎozhòng",
+                "sentence": "我不喜欢去热门的地方，更喜欢去一些___的地方。"
+            },
+            {
+                "meaning": "당일치기 여행",
+                "answers": ["一日游"],
+                "reading": "yīrìyóu",
+                "sentence": "周末我们去春川来个___吧，当天就回来。"
+            },
+            {
+                "meaning": "패키지 여행 / 단체 관광",
+                "answers": ["跟团游"],
+                "reading": "gēntuányóu",
+                "sentence": "我爸妈不会说外语，所以选择了___，全程有导游带着。"
+            },
+            {
+                "meaning": "입장권 / 입장료",
+                "answers": ["门票"],
+                "reading": "ménpiào",
+                "sentence": "这个博物馆的___是免费的，只要提前预约就行。"
+            },
+            {
+                "meaning": "민박 / 게스트하우스 (현지 감성 숙소)",
+                "answers": ["民宿"],
+                "reading": "mínsù",
+                "sentence": "我们这次没住酒店，而是住了一家很有特色的___。"
+            },
+            {
+                "meaning": "대충 훑어보다 / 수박 겉핥기로 구경하다",
+                "answers": ["走马观花"],
+                "reading": "zǒu mǎ guān huā",
+                "sentence": "时间太紧了，我们只能___地看一下。"
+            },
+            {
+                "meaning": "경치가 그림 같다",
+                "answers": ["风景如画"],
+                "reading": "fēngjǐng rú huà",
+                "sentence": "这个小镇___，随便一拍都像明信片。"
+            }
+        ]
+    },
+    {
+        "title": "下馆子 (외식 표현) 🍽️",
+        "date": "2026-05-11",
+        "questions": [
+            {
+                "meaning": "(먹다 남은 음식을) 포장하다, 싸 가다",
+                "answers": ["打包"],
+                "reading": "dǎbāo",
+                "sentence": "吃不完的话可以___带走。"
+            },
+            {
+                "meaning": "배달 음식",
+                "answers": ["外卖"],
+                "reading": "wàimài",
+                "sentence": "今天加班太晚了，不想出门，叫个___吧。"
+            },
+            {
+                "meaning": "한턱내다, 쏘다",
+                "answers": ["请客"],
+                "reading": "qǐngkè",
+                "sentence": "这顿饭我___，大家随便点！"
+            },
+            {
+                "meaning": "식욕, 입맛",
+                "answers": ["胃口"],
+                "reading": "wèikǒu",
+                "sentence": "最近天太热，一点___都没有。"
+            },
+            {
+                "meaning": "(음식의) 양",
+                "answers": ["分量"],
+                "reading": "fènliàng",
+                "sentence": "这家店的___很足，一份够两个人吃。"
+            },
+            {
+                "meaning": "(음식이) 엄청 당기다, 먹고 싶어 입맛 다시다",
+                "answers": ["馋"],
+                "reading": "chán",
+                "sentence": "一看到别人吃炸鸡，我就___得不行。"
+            },
+            {
+                "meaning": "대표 메뉴, 간판 메뉴",
+                "answers": ["招牌菜"],
+                "reading": "zhāopáicài",
+                "sentence": "这道菜是我们店的___，一定要尝尝。"
+            },
+            {
+                "meaning": "편식하다, 식성이 까다롭다",
+                "answers": ["挑食"],
+                "reading": "tiāoshí",
+                "sentence": "我儿子特别___，一点蔬菜都不吃。"
+            },
+            {
+                "meaning": "단골손님 (가게 주인이 알아보는 손님)",
+                "answers": ["熟客"],
+                "reading": "shúkè",
+                "sentence": "我是这家店的___，老板每次都给我多加一个蛋。"
+            },
+            {
+                "meaning": "(식당) 자리를 예약하다",
+                "answers": ["订位"],
+                "reading": "dìngwèi",
+                "sentence": "周五晚上人多，最好提前打电话___。"
+            },
+            {
+                "meaning": "(음료) 리필하다",
+                "answers": ["续杯"],
+                "reading": "xùbēi",
+                "sentence": "这杯喝完了还能免费___吗？"
+            },
+            {
+                "meaning": "(음식을) 주문하다",
+                "answers": ["点菜"],
+                "reading": "diǎncài",
+                "sentence": "服务员，菜单给我一下，我们要___。"
+            },
+            {
+                "meaning": "줄을 서다",
+                "answers": ["排队"],
+                "reading": "páiduì",
+                "sentence": "这家网红店太火了，每天门口都要___一个多小时。"
+            },
+            {
+                "meaning": "가리는 음식, 못 먹는 음식 (주문할 때)",
+                "answers": ["忌口"],
+                "reading": "jìkǒu",
+                "sentence": "您有什么___吗？比如不吃辣或者不吃香菜。"
+            },
+            {
+                "meaning": "(주문한) 음식이 나오다, 음식을 내오다",
+                "answers": ["上菜"],
+                "reading": "shàngcài",
+                "sentence": "我们都等了半个小时了，怎么还没___？"
+            }
+        ]
+    },
+    {
+        "title": "看病 (병원 & 건강 표현) 🏥",
+        "date": "2026-05-18",
+        "questions": [
+            {
+                "meaning": "(병원에서) 접수하다 / 진료 접수를 하다",
+                "answers": ["挂号"],
+                "reading": "guàhào",
+                "sentence": "去医院看病，得先在手机上___，不然要等很久。"
+            },
+            {
+                "meaning": "열이 나다",
+                "answers": ["发烧"],
+                "reading": "fāshāo",
+                "sentence": "他___到三十九度，今天没来上班。"
+            },
+            {
+                "meaning": "설사하다 (배탈이 나다)",
+                "answers": ["拉肚子"],
+                "reading": "lā dùzi",
+                "sentence": "我昨天喝了过期的牛奶，今天一直___，跑了好几趟厕所。"
+            },
+            {
+                "meaning": "머리가 어지럽다",
+                "answers": ["头晕"],
+                "reading": "tóuyūn",
+                "sentence": "早上没吃饭，站起来的时候突然___，差点摔倒。"
+            },
+            {
+                "meaning": "토하다",
+                "answers": ["吐"],
+                "reading": "tù",
+                "sentence": "坐了三个小时大巴，我晕车晕得想___。"
+            },
+            {
+                "meaning": "발목을 삐다",
+                "answers": ["崴脚", "崴了脚"],
+                "reading": "wǎi jiǎo",
+                "sentence": "她穿高跟鞋下楼梯，不小心___，现在走路一瘸一拐的。"
+            },
+            {
+                "meaning": "(몸이) 붓다",
+                "answers": ["肿"],
+                "reading": "zhǒng",
+                "sentence": "昨晚吃完泡面就睡了，今天早上眼睛都___了。"
+            },
+            {
+                "meaning": "알레르기가 있다 / 알레르기 반응이 나다",
+                "answers": ["过敏"],
+                "reading": "guòmǐn",
+                "sentence": "我对花粉___，一到春天就不停地打喷嚏。"
+            },
+            {
+                "meaning": "링거(수액)를 맞다",
+                "answers": ["打点滴"],
+                "reading": "dǎ diǎndī",
+                "sentence": "医生说要___，大概得两个小时才能输完。"
+            },
+            {
+                "meaning": "(의사가) 약을 처방하다",
+                "answers": ["开药", "开了药"],
+                "reading": "kāi yào",
+                "sentence": "医生给我___，让我一天吃三次，饭后吃。"
+            },
+            {
+                "meaning": "병가를 내다",
+                "answers": ["请病假", "请了病假"],
+                "reading": "qǐng bìngjià",
+                "sentence": "我身体不舒服，今天跟组长___，不去公司了。"
+            },
+            {
+                "meaning": "(병을) 옮기다 / 전염시키다",
+                "answers": ["传染"],
+                "reading": "chuánrǎn",
+                "sentence": "你感冒了就戴个口罩吧，别___给同事。"
+            },
+            {
+                "meaning": "(찬 기운에) 감기 기운이 들다 / 몸이 차가워져 탈이 나다",
+                "answers": ["着凉"],
+                "reading": "zháoliáng",
+                "sentence": "晚上开着空调睡觉又没盖被子，结果___了。"
+            },
+            {
+                "meaning": "건강검진",
+                "answers": ["体检"],
+                "reading": "tǐjiǎn",
+                "sentence": "公司每年都给员工安排一次免费___。"
+            },
+            {
+                "meaning": "기침하다",
+                "answers": ["咳嗽"],
+                "reading": "késou",
+                "sentence": "他___了一个星期，嗓子都哑了。"
+            }
+        ]
+    },
+    {
+        "title": "职业 (직업 & 직종 표현) 💼",
+        "date": "2026-06-01",
+        "questions": [
+            {
+                "meaning": "회계사 / 경리 (회사에서 돈 관리하는 사람)",
+                "answers": ["会计"],
+                "reading": "kuàijì",
+                "sentence": "她是公司的___，每天跟数字和发票打交道。"
+            },
+            {
+                "meaning": "변호사",
+                "answers": ["律师"],
+                "reading": "lǜshī",
+                "sentence": "这是法律问题，最好请个___帮你打官司。"
+            },
+            {
+                "meaning": "프로그래머 / 개발자",
+                "answers": ["程序员"],
+                "reading": "chéngxùyuán",
+                "sentence": "我哥是___，天天写代码，经常加班到半夜。"
+            },
+            {
+                "meaning": "택배 기사",
+                "answers": ["快递员"],
+                "reading": "kuàidìyuán",
+                "sentence": "___打电话说今天派件多，包裹晚上才能送到。"
+            },
+            {
+                "meaning": "경비원 (아파트·건물 경비)",
+                "answers": ["保安"],
+                "reading": "bǎo'ān",
+                "sentence": "进小区大门的时候，___拦住我问我找谁。"
+            },
+            {
+                "meaning": "청소 아주머니 (건물·사무실 미화원)",
+                "answers": ["保洁阿姨"],
+                "reading": "bǎojié āyí",
+                "sentence": "公司的卫生间每天都有___打扫，特别干净。"
+            },
+            {
+                "meaning": "부동산 중개인 / 공인중개사",
+                "answers": ["房产中介"],
+                "reading": "fángchǎn zhōngjiè",
+                "sentence": "想在公司附近租房，可以找___帮忙看房。"
+            },
+            {
+                "meaning": "(여자) 항공기 승무원",
+                "answers": ["空姐"],
+                "reading": "kōngjiě",
+                "sentence": "飞机上的___给我们送来了饮料和毛毯。"
+            },
+            {
+                "meaning": "수의사",
+                "answers": ["兽医"],
+                "reading": "shòuyī",
+                "sentence": "我家的猫两天不吃东西了，得带它去看___。"
+            },
+            {
+                "meaning": "전기 기사",
+                "answers": ["电工"],
+                "reading": "diàngōng",
+                "sentence": "我爸以前是___，家里的灯和插座坏了都是他自己修。"
+            },
+            {
+                "meaning": "기사님 (택시 기사·수리공 등을 부르는 호칭)",
+                "answers": ["师傅"],
+                "reading": "shīfu",
+                "sentence": "___，麻烦到前面路口停一下。"
+            },
+            {
+                "meaning": "통역사 / 번역가",
+                "answers": ["翻译"],
+                "reading": "fānyì",
+                "sentence": "老板不会说中文，开会时需要一个___。"
+            },
+            {
+                "meaning": "공무원",
+                "answers": ["公务员"],
+                "reading": "gōngwùyuán",
+                "sentence": "他考上了___，以后在政府部门上班。"
+            },
+            {
+                "meaning": "프리랜서",
+                "answers": ["自由职业者"],
+                "reading": "zìyóu zhíyèzhě",
+                "sentence": "她辞职后成了___，在家接项目，时间很自由。"
+            },
+            {
+                "meaning": "철밥통 (잘릴 걱정 없는 안정적인 직장)",
+                "answers": ["铁饭碗"],
+                "reading": "tiěfànwǎn",
+                "sentence": "很多父母觉得当公务员是___，一辈子不用担心失业。"
+            }
+        ]
+    },
+    {
+        "title": "办公用品 (사무용품) 📎",
+        "date": "2026-06-08",
+        "questions": [
+            {
+                "meaning": "형광펜",
+                "answers": ["荧光笔"],
+                "reading": "yíngguāngbǐ",
+                "sentence": "重点我都用黄色的___画出来了。"
+            },
+            {
+                "meaning": "서류 파쇄기",
+                "answers": ["碎纸机"],
+                "reading": "suìzhǐjī",
+                "sentence": "这些旧合同别直接扔，放进___里碎掉。"
+            },
+            {
+                "meaning": "포스트잇 (접착 메모지)",
+                "answers": ["便利贴"],
+                "reading": "biànlìtiē",
+                "sentence": "我在他电脑屏幕上贴了一张___，提醒他开会。"
+            },
+            {
+                "meaning": "압정",
+                "answers": ["图钉"],
+                "reading": "túdīng",
+                "sentence": "用___把通知钉在公告栏上吧。"
+            },
+            {
+                "meaning": "명함",
+                "answers": ["名片"],
+                "reading": "míngpiàn",
+                "sentence": "第一次见客户时，我们先互相交换了___。"
+            },
+            {
+                "meaning": "봉투",
+                "answers": ["信封"],
+                "reading": "xìnfēng",
+                "sentence": "请把信装进___，写好地址再寄出去。"
+            },
+            {
+                "meaning": "계산기",
+                "answers": ["计算器"],
+                "reading": "jìsuànqì",
+                "sentence": "这么多数字，心算太慢了，还是用___吧。"
+            },
+            {
+                "meaning": "집게 클립 (바인더 클립)",
+                "answers": ["长尾夹"],
+                "reading": "chángwěijiā",
+                "sentence": "这份资料太厚了，回形针夹不住，换个___吧。"
+            },
+            {
+                "meaning": "수정테이프",
+                "answers": ["修正带"],
+                "reading": "xiūzhèngdài",
+                "sentence": "我写错了一个字，你的___借我用一下？"
+            },
+            {
+                "meaning": "스테이플러 (호치키스)",
+                "answers": ["订书机"],
+                "reading": "dìngshūjī",
+                "sentence": "这几页纸用___订一下，别弄散了。"
+            },
+            {
+                "meaning": "종이 클립",
+                "answers": ["回形针"],
+                "reading": "huíxíngzhēn",
+                "sentence": "就两三张纸，用个___别一下就行，不用订。"
+            },
+            {
+                "meaning": "펀치 (구멍 뚫는 기구)",
+                "answers": ["打孔机"],
+                "reading": "dǎkǒngjī",
+                "sentence": "要放进活页夹的话，得先用___打两个孔。"
+            },
+            {
+                "meaning": "스카치테이프 (투명 테이프)",
+                "answers": ["透明胶"],
+                "reading": "tòumíngjiāo",
+                "sentence": "箱子没封好，拿___再粘一下。"
+            },
+            {
+                "meaning": "파일 (서류 보관용 바인더)",
+                "answers": ["文件夹"],
+                "reading": "wénjiànjiā",
+                "sentence": "资料都整理在这个___里了，一翻就能找到。"
+            },
+            {
+                "meaning": "복사하다",
+                "answers": ["复印"],
+                "reading": "fùyìn",
+                "sentence": "这份合同帮我___三份，谢谢。"
+            }
+        ]
+    },
+    {
+        "title": "开车与交通 (운전 & 교통 표현) 🚗",
+        "date": "2026-06-15",
+        "questions": [
+            {
+                "meaning": "운전대 (핸들)",
+                "answers": ["方向盘"],
+                "reading": "fāngxiàngpán",
+                "sentence": "开车的时候，两只手要握住___。"
+            },
+            {
+                "meaning": "안전벨트를 매다",
+                "answers": ["系安全带"],
+                "reading": "jì ānquándài",
+                "sentence": "就算坐后排，也一定要___。"
+            },
+            {
+                "meaning": "차가 막히다 (교통 체증)",
+                "answers": ["堵车"],
+                "reading": "dǔchē",
+                "sentence": "下班高峰期江南一带总是___，坐地铁更快。"
+            },
+            {
+                "meaning": "신호를 위반하다 (빨간불에 지나가다)",
+                "answers": ["闯红灯"],
+                "reading": "chuǎng hóngdēng",
+                "sentence": "红灯还没变绿，他就冲过去了，这就是___。"
+            },
+            {
+                "meaning": "과속하다",
+                "answers": ["超速"],
+                "reading": "chāosù",
+                "sentence": "高速公路限速一百，你开到一百三，已经___了。"
+            },
+            {
+                "meaning": "벌금 / 과태료",
+                "answers": ["罚款"],
+                "reading": "fákuǎn",
+                "sentence": "违章停车被拍到了，要交十万韩元的___。"
+            },
+            {
+                "meaning": "음주 운전",
+                "answers": ["酒驾"],
+                "reading": "jiǔjià",
+                "sentence": "喝了酒还开车就是___，一定要叫人来接。"
+            },
+            {
+                "meaning": "타이어가 펑크 나다 (터지다)",
+                "answers": ["爆胎"],
+                "reading": "bàotāi",
+                "sentence": "轮胎扎了一颗钉子，开着开着就___了。"
+            },
+            {
+                "meaning": "(줄 서 있는 차 사이로) 끼어들다",
+                "answers": ["加塞"],
+                "reading": "jiāsāi",
+                "sentence": "排了半天队，旁边那辆车突然想___，太没素质了。"
+            },
+            {
+                "meaning": "경적을 울리다 (빵빵거리다)",
+                "answers": ["按喇叭"],
+                "reading": "àn lǎba",
+                "sentence": "前面的车绿灯了还不走，后面的人一直___。"
+            },
+            {
+                "meaning": "차를 길가에 대다 / 정차하다",
+                "answers": ["靠边停车"],
+                "reading": "kàobiān tíngchē",
+                "sentence": "警察示意我___，要查驾照。"
+            },
+            {
+                "meaning": "보행자에게 양보하다",
+                "answers": ["礼让行人"],
+                "reading": "lǐràng xíngrén",
+                "sentence": "看到有人过斑马线，司机要停下来___。"
+            },
+            {
+                "meaning": "(차를) 견인해 가다",
+                "answers": ["拖走"],
+                "reading": "tuōzǒu",
+                "sentence": "回来一看车不见了，原来是被___了。"
+            },
+            {
+                "meaning": "(뒤에서) 추돌하다 / 들이받다",
+                "answers": ["追尾"],
+                "reading": "zhuīwěi",
+                "sentence": "前面的车突然急刹车，我没刹住，就___了。"
+            },
+            {
+                "meaning": "유턴하다 (차를 돌리다)",
+                "answers": ["掉头"],
+                "reading": "diàotóu",
+                "sentence": "导航说前方五百米可以___，然后往回开。"
+            }
+        ]
+    },
+    {
+        "title": "银行与理财 (은행 & 금융 표현) 💰",
+        "date": "2026-06-22",
+        "questions": [
+            {
+                "meaning": "돈을 모으다 (조금씩 아껴서)",
+                "answers": ["攒钱"],
+                "reading": "zǎn qián",
+                "sentence": "为了明年去欧洲旅行，我最近在拼命___，连咖啡都不喝了。"
+            },
+            {
+                "meaning": "돈을 찾다 / 돈을 뽑다 (ATM 등에서)",
+                "answers": ["取钱"],
+                "reading": "qǔ qián",
+                "sentence": "我身上一点儿现金都没有了，得去ATM___。"
+            },
+            {
+                "meaning": "이체하다 / 송금하다",
+                "answers": ["转账"],
+                "reading": "zhuǎnzhàng",
+                "sentence": "上次吃饭的钱，我一会儿用手机银行给你___。"
+            },
+            {
+                "meaning": "잔액 / 잔고",
+                "answers": ["余额"],
+                "reading": "yú'é",
+                "sentence": "月底了，我卡里的___只剩三万韩元了。"
+            },
+            {
+                "meaning": "이자",
+                "answers": ["利息"],
+                "reading": "lìxī",
+                "sentence": "我在银行存了一千万韩元，一年的___才二十万。"
+            },
+            {
+                "meaning": "대출(받다)",
+                "answers": ["贷款"],
+                "reading": "dàikuǎn",
+                "sentence": "首尔房价太高了，买房只能找银行___。"
+            },
+            {
+                "meaning": "수수료",
+                "answers": ["手续费"],
+                "reading": "shǒuxùfèi",
+                "sentence": "请问跨行转账要收___吗？"
+            },
+            {
+                "meaning": "환전하다",
+                "answers": ["换钱"],
+                "reading": "huàn qián",
+                "sentence": "下周去上海出差，我得先去银行___，把韩元换成人民币。"
+            },
+            {
+                "meaning": "할부 (나눠서 내기)",
+                "answers": ["分期"],
+                "reading": "fēnqī",
+                "sentence": "这台电脑我是___买的，分十二个月还。"
+            },
+            {
+                "meaning": "(빚을) 다 갚다 / 청산하다",
+                "answers": ["还清"],
+                "reading": "huánqīng",
+                "sentence": "终于把助学贷款___了，感觉一身轻松！"
+            },
+            {
+                "meaning": "일시불로 (한 번에 다 내기)",
+                "answers": ["一次性付清"],
+                "reading": "yīcìxìng fùqīng",
+                "sentence": "您好，您是分期还是___？"
+            },
+            {
+                "meaning": "(돈을) 빚지다 / 돈을 꾸고 안 갚은 상태",
+                "answers": ["欠钱", "欠"],
+                "reading": "qiàn qián",
+                "sentence": "他上个月找我借了十万韩元，现在还___着呢。"
+            },
+            {
+                "meaning": "(카드) 명세서 / 청구서",
+                "answers": ["账单"],
+                "reading": "zhàngdān",
+                "sentence": "看到这个月的信用卡___，我吓了一跳。"
+            },
+            {
+                "meaning": "예산",
+                "answers": ["预算"],
+                "reading": "yùsuàn",
+                "sentence": "这次团建的___只有一百万韩元，得省着点儿花。"
+            },
+            {
+                "meaning": "월급을 매달 다 써버리는 사람 (월급 루팡 아님, '텅장' 족)",
+                "answers": ["月光族"],
+                "reading": "yuèguāngzú",
+                "sentence": "我每个月工资一到手就花光，是典型的___。"
+            }
+        ]
+    },
+    {
+        "title": "政府部门办事 (관공서 & 공공기관) 🏛️",
+        "date": "2026-06-29",
+        "questions": [
+            {
+                "meaning": "경찰서 (동네 파출소, 신고·분실 신고 하는 곳)",
+                "answers": ["派出所"],
+                "reading": "pàichūsuǒ",
+                "sentence": "钱包被偷了，我马上去___报了案。"
+            },
+            {
+                "meaning": "대사관",
+                "answers": ["大使馆"],
+                "reading": "dàshǐguǎn",
+                "sentence": "在国外护照丢了，要马上联系韩国___。"
+            },
+            {
+                "meaning": "세관",
+                "answers": ["海关"],
+                "reading": "hǎiguān",
+                "sentence": "从国外买的东西太多，入境时被___扣了。"
+            },
+            {
+                "meaning": "우체국",
+                "answers": ["邮局"],
+                "reading": "yóujú",
+                "sentence": "我去___给中国朋友寄了一封信。"
+            },
+            {
+                "meaning": "법원",
+                "answers": ["法院"],
+                "reading": "fǎyuàn",
+                "sentence": "对方一直不还钱，我只好把他告到了___。"
+            },
+            {
+                "meaning": "차량관리소 (운전면허·차량 등록 업무)",
+                "answers": ["车管所"],
+                "reading": "chēguǎnsuǒ",
+                "sentence": "驾照快到期了，得去___换证。"
+            },
+            {
+                "meaning": "세무서 (세무 당국)",
+                "answers": ["税务局"],
+                "reading": "shuìwùjú",
+                "sentence": "公司被___查账了，大家都很紧张。"
+            },
+            {
+                "meaning": "소방대 (소방서)",
+                "answers": ["消防队"],
+                "reading": "xiāofángduì",
+                "sentence": "厨房着火了，快打119叫___！"
+            },
+            {
+                "meaning": "주민위원회 (동네 민원을 처리하는 주민센터 같은 곳)",
+                "answers": ["居委会"],
+                "reading": "jūwěihuì",
+                "sentence": "楼上半夜太吵，我去小区___反映了情况。"
+            },
+            {
+                "meaning": "수속을 밟다 / 수속",
+                "answers": ["办手续", "手续"],
+                "reading": "bàn shǒuxù",
+                "sentence": "结婚登记的___很简单，十分钟就办完了。"
+            },
+            {
+                "meaning": "도장을 찍다 (직인을 받다)",
+                "answers": ["盖章"],
+                "reading": "gàizhāng",
+                "sentence": "这份在职证明要公司___才有效。"
+            },
+            {
+                "meaning": "번호표를 뽑다",
+                "answers": ["取号"],
+                "reading": "qǔ hào",
+                "sentence": "进门先在机器上___，我拿到的是128号。"
+            },
+            {
+                "meaning": "창구",
+                "answers": ["窗口"],
+                "reading": "chuāngkǒu",
+                "sentence": "请拿着材料到3号___办理。"
+            },
+            {
+                "meaning": "서류(양식)를 작성하다",
+                "answers": ["填表"],
+                "reading": "tián biǎo",
+                "sentence": "资料我带齐了，就是___的时候写错了一个字。"
+            },
+            {
+                "meaning": "헛걸음하다",
+                "answers": ["白跑一趟", "白跑了一趟"],
+                "reading": "bái pǎo yí tàng",
+                "sentence": "忘了带身份证，今天___。"
+            }
+        ]
+    },
+    {
+        "title": "配眼镜 (안경점 & 시력 표현) 👓",
+        "date": "2026-07-06",
+        "questions": [
+            {
+                "meaning": "안경을 맞추다",
+                "answers": ["配眼镜"],
+                "reading": "pèi yǎnjìng",
+                "sentence": "眼镜摔碎了，我得赶紧去重新___。"
+            },
+            {
+                "meaning": "안경테",
+                "answers": ["镜框"],
+                "reading": "jìngkuàng",
+                "sentence": "这副___是金属的，戴着很轻。"
+            },
+            {
+                "meaning": "안경알 / (안경) 렌즈",
+                "answers": ["镜片"],
+                "reading": "jìngpiàn",
+                "sentence": "___上有划痕，看东西有点模糊。"
+            },
+            {
+                "meaning": "(안경점에서) 시력 검사를 하다 / 도수를 재다",
+                "answers": ["验光"],
+                "reading": "yànguāng",
+                "sentence": "配新眼镜之前要先___，看看度数有没有变。"
+            },
+            {
+                "meaning": "(안경, 렌즈의) 도수",
+                "answers": ["度数"],
+                "reading": "dùshu",
+                "sentence": "最近看屏幕太多，近视___又涨了。"
+            },
+            {
+                "meaning": "근시 (가까운 것만 잘 보이는)",
+                "answers": ["近视"],
+                "reading": "jìnshì",
+                "sentence": "我是___眼，看近的还行，远处的招牌就看不清了。"
+            },
+            {
+                "meaning": "난시",
+                "answers": ["散光"],
+                "reading": "sǎnguāng",
+                "sentence": "我除了近视，还有一点___，看灯光会有重影。"
+            },
+            {
+                "meaning": "콘택트렌즈",
+                "answers": ["隐形眼镜"],
+                "reading": "yǐnxíng yǎnjìng",
+                "sentence": "今天要去面试，我不想戴框架眼镜，就戴了___。"
+            },
+            {
+                "meaning": "(렌즈) 세척액 / 보존액",
+                "answers": ["护理液"],
+                "reading": "hùlǐyè",
+                "sentence": "隐形眼镜摘下来以后，要泡在___里。"
+            },
+            {
+                "meaning": "(안경을) 쓰다 / (렌즈를) 끼다",
+                "answers": ["戴"],
+                "reading": "dài",
+                "sentence": "我第一次___隐形眼镜，弄了十分钟才放进去。"
+            },
+            {
+                "meaning": "(안경을) 벗다 / (렌즈를) 빼다",
+                "answers": ["摘"],
+                "reading": "zhāi",
+                "sentence": "睡觉前一定要把隐形眼镜___下来。"
+            },
+            {
+                "meaning": "블루라이트 차단 (렌즈)",
+                "answers": ["防蓝光"],
+                "reading": "fáng lánguāng",
+                "sentence": "我天天对着电脑，所以选了___的镜片。"
+            },
+            {
+                "meaning": "(안경에) 김이 서리다",
+                "answers": ["起雾"],
+                "reading": "qǐ wù",
+                "sentence": "冬天从外面一进地铁，眼镜就___了。"
+            },
+            {
+                "meaning": "안경닦이 (천)",
+                "answers": ["眼镜布"],
+                "reading": "yǎnjìng bù",
+                "sentence": "镜片脏了别用衣服擦，用这块___擦吧。"
+            },
+            {
+                "meaning": "눈을 가늘게 뜨다 (잘 안 보여서 찡그리다)",
+                "answers": ["眯着眼"],
+                "reading": "mī zhe yǎn",
+                "sentence": "他看不清屏幕上的字，一直___看。"
+            }
+        ]
+    },
+    {
+        "title": "坐飞机 (공항 & 비행기 표현) ✈️",
+        "date": "2026-07-13",
+        "questions": [
+            {
+                "meaning": "탑승 수속 (체크인)",
+                "answers": ["值机"],
+                "reading": "zhíjī",
+                "sentence": "柜台提前四十五分钟停止___，咱们得快点。"
+            },
+            {
+                "meaning": "(짐을) 부치다 / 수하물로 맡기다",
+                "answers": ["托运"],
+                "reading": "tuōyùn",
+                "sentence": "这个箱子太大了，不能带上飞机，得___。"
+            },
+            {
+                "meaning": "보안 검색 (검색대)",
+                "answers": ["安检"],
+                "reading": "ānjiǎn",
+                "sentence": "过___的时候，笔记本电脑要拿出来。"
+            },
+            {
+                "meaning": "이륙하다",
+                "answers": ["起飞"],
+                "reading": "qǐfēi",
+                "sentence": "飞机___后，空姐开始发饮料。"
+            },
+            {
+                "meaning": "(비행기가) 착륙하다 / 도착하다 (구어)",
+                "answers": ["落地"],
+                "reading": "luòdì",
+                "sentence": "飞机在仁川一___，我就给你报平安。"
+            },
+            {
+                "meaning": "(비행기에) 탑승하다",
+                "answers": ["登机"],
+                "reading": "dēngjī",
+                "sentence": "广播说已经开始___了，咱们快过去吧。"
+            },
+            {
+                "meaning": "(비행기를) 갈아타다 / 경유하다",
+                "answers": ["转机"],
+                "reading": "zhuǎnjī",
+                "sentence": "这趟不是直飞，得在上海___。"
+            },
+            {
+                "meaning": "(항공편이) 지연되다",
+                "answers": ["延误"],
+                "reading": "yánwù",
+                "sentence": "因为大雾，航班___了两个小时。"
+            },
+            {
+                "meaning": "면세점",
+                "answers": ["免税店"],
+                "reading": "miǎnshuìdiàn",
+                "sentence": "离登机还有一个小时，我们去___逛逛吧。"
+            },
+            {
+                "meaning": "공항에 마중 나가다",
+                "answers": ["接机"],
+                "reading": "jiējī",
+                "sentence": "你几点到？我开车去机场___。"
+            },
+            {
+                "meaning": "(수하물 무게가) 초과되다",
+                "answers": ["超重"],
+                "reading": "chāozhòng",
+                "sentence": "你的行李___了三公斤，要另外交钱。"
+            },
+            {
+                "meaning": "기내 반입 수하물 (들고 타는 짐)",
+                "answers": ["随身行李"],
+                "reading": "suíshēn xíngli",
+                "sentence": "充电宝不能托运，只能放在___里。"
+            },
+            {
+                "meaning": "탑승구 (게이트)",
+                "answers": ["登机口"],
+                "reading": "dēngjīkǒu",
+                "sentence": "___换了，从12号变成了35号。"
+            },
+            {
+                "meaning": "(항공권 날짜·시간을) 변경하다",
+                "answers": ["改签"],
+                "reading": "gǎiqiān",
+                "sentence": "我临时有事，只好把机票___到明天。"
+            },
+            {
+                "meaning": "시차 적응을 하다",
+                "answers": ["倒时差"],
+                "reading": "dǎo shíchā",
+                "sentence": "刚从美国出差回来，还在___，白天老犯困。"
+            }
+        ]
+    },
+    {
+        "title": "地道口语 (원어민 구어 표현) 😎",
+        "date": "2026-07-20",
+        "questions": [
+            {
+                "meaning": "속아 넘어가다 (사기·거짓말에 걸려들다)",
+                "answers": ["上当"],
+                "reading": "shàngdàng",
+                "sentence": "那种电话诈骗，我妈差点就___了。"
+            },
+            {
+                "meaning": "(말로) 구슬려 속이다 / 뻥치다",
+                "answers": ["忽悠"],
+                "reading": "hūyou",
+                "sentence": "你少___我，我才不信呢。"
+            },
+            {
+                "meaning": "괜히 좋아했다 (기대했다가 실망한 상황)",
+                "answers": ["白高兴一场"],
+                "reading": "bái gāoxìng yì chǎng",
+                "sentence": "原来演唱会取消了，害我___。"
+            },
+            {
+                "meaning": "(갑자기) 연락을 끊다 / 잠수 타다",
+                "answers": ["玩消失"],
+                "reading": "wán xiāoshī",
+                "sentence": "他借了钱就开始___，电话也不接。"
+            },
+            {
+                "meaning": "하소연하다 / 힘든 얘기를 털어놓다",
+                "answers": ["吐苦水"],
+                "reading": "tǔ kǔshuǐ",
+                "sentence": "下班后她常跟我___，说工作太累。"
+            },
+            {
+                "meaning": "혼자 꿍해 있다 / 삐쳐서 속으로 화내다",
+                "answers": ["生闷气"],
+                "reading": "shēng mènqì",
+                "sentence": "他一句话也不说，一个人在房间里___。"
+            },
+            {
+                "meaning": "뭔가 이상한 / 수상한",
+                "answers": ["不对劲"],
+                "reading": "bú duìjìn",
+                "sentence": "部长今天一直不说话，感觉有点___。"
+            },
+            {
+                "meaning": "(될지 말지) 아슬아슬한 / 가능성이 희박한",
+                "answers": ["悬", "悬了"],
+                "reading": "xuán",
+                "sentence": "现在才出门，九点前赶到公司估计___。"
+            },
+            {
+                "meaning": "티 내지 않고 조용히 / 묵묵히",
+                "answers": ["默默"],
+                "reading": "mòmò",
+                "sentence": "她什么也没说，___地把大家的咖啡钱都付了。"
+            },
+            {
+                "meaning": "직감 / 본능적인 느낌",
+                "answers": ["直觉"],
+                "reading": "zhíjué",
+                "sentence": "我的___告诉我，这个人不简单。"
+            },
+            {
+                "meaning": "딱 필요할 때 와 준 도움 (단비 같은 존재)",
+                "answers": ["及时雨"],
+                "reading": "jíshíyǔ",
+                "sentence": "月底手头没钱，你借我的这笔钱真是___！"
+            },
+            {
+                "meaning": "(숨겨진) 수법 / 속셈 / 함정",
+                "answers": ["套路"],
+                "reading": "tàolù",
+                "sentence": "免费送？这里面肯定有___。"
+            },
+            {
+                "meaning": "대단한 / 든든하게 잘해 주는",
+                "answers": ["给力"],
+                "reading": "gěilì",
+                "sentence": "这次项目多亏你帮忙，真___！"
+            },
+            {
+                "meaning": "신이 나다 / 흥이 오르다",
+                "answers": ["来劲", "来劲了"],
+                "reading": "láijìn",
+                "sentence": "一说到周末去釜山玩，他就___。"
+            },
+            {
+                "meaning": "말도 안 되는 / 어이없는",
+                "answers": ["离谱"],
+                "reading": "lípǔ",
+                "sentence": "一杯咖啡卖八万韩元，也太___了吧！"
+            }
+        ]
+    },
+    {
+        "title": "口语高频词 (일상 구어 명사 표현) 🗣️",
+        "date": "2026-07-27",
+        "questions": [
+            {
+                "meaning": "치명적인 단점 (이것 때문에 포기하게 되는 결점)",
+                "answers": ["硬伤"],
+                "reading": "yìngshāng",
+                "sentence": "这房子什么都好，就是离公司太远，这是它最大的___。"
+            },
+            {
+                "meaning": "1순위 선택 / 가장 먼저 찾는 것",
+                "answers": ["首选"],
+                "reading": "shǒuxuǎn",
+                "sentence": "午饭来不及吃的时候，楼下便利店的饭团是我的___。"
+            },
+            {
+                "meaning": "신의 아이템 / 판도를 바꾸는 획기적인 물건",
+                "answers": ["神器"],
+                "reading": "shénqì",
+                "sentence": "这个降噪耳机简直是___，戴上以后地铁里一点都不吵了。"
+            },
+            {
+                "meaning": "바가지 상품 (돈만 낭비하는 쓸모없는 것, 직역: 지능세)",
+                "answers": ["智商税"],
+                "reading": "zhìshāngshuì",
+                "sentence": "这种减肥茶根本没用，买它纯属交___。"
+            },
+            {
+                "meaning": "착오 / 어이없는 실수 (해프닝)",
+                "answers": ["乌龙"],
+                "reading": "wūlóng",
+                "sentence": "快递员把包裹送到了隔壁公司，闹了个大___。"
+            },
+            {
+                "meaning": "흥이 깨지다 / 김빠지다 (실망스럽다)",
+                "answers": ["扫兴"],
+                "reading": "sǎoxìng",
+                "sentence": "好不容易请了年假，结果天天下雨，真___。"
+            },
+            {
+                "meaning": "필수의 / 꼭 챙겨야 하는 (필수템)",
+                "answers": ["必备"],
+                "reading": "bìbèi",
+                "sentence": "对我来说，充电宝是出门___的东西。"
+            },
+            {
+                "meaning": "일장일단이 있다 (장점과 단점이 모두 있다)",
+                "answers": ["有利有弊"],
+                "reading": "yǒu lì yǒu bì",
+                "sentence": "在家办公___，省了通勤时间，但是很容易分心。"
+            },
+            {
+                "meaning": "정교한 짝퉁 / 모조품",
+                "answers": ["高仿"],
+                "reading": "gāofǎng",
+                "sentence": "她背的包看着像名牌，其实是网上买的___。"
+            },
+            {
+                "meaning": "(가볍게) 모이다 / 한번 만나다",
+                "answers": ["聚一聚"],
+                "reading": "jù yi jù",
+                "sentence": "好久没见了，这个周末咱们几个老同学___吧。"
+            },
+            {
+                "meaning": "후속 조치하다 / 계속 챙기다 (일을 이어서 진행하다)",
+                "answers": ["跟进"],
+                "reading": "gēnjìn",
+                "sentence": "这个项目我会继续___，有消息马上通知你。"
+            },
+            {
+                "meaning": "어색함을 깨다 / 분위기를 풀다 (아이스브레이킹)",
+                "answers": ["破冰"],
+                "reading": "pòbīng",
+                "sentence": "新员工培训第一天，大家先做个___游戏互相认识一下。"
+            },
+            {
+                "meaning": "윈윈 / 서로 이익이 되는 것",
+                "answers": ["双赢"],
+                "reading": "shuāngyíng",
+                "sentence": "这次合作对两家公司都有好处，是真正的___。"
+            },
+            {
+                "meaning": "수다 떨다 / 이런저런 이야기를 나누다 (구어)",
+                "answers": ["唠嗑"],
+                "reading": "làokē",
+                "sentence": "奶奶每天下午最喜欢坐在门口跟邻居___。"
+            },
+            {
+                "meaning": "(잠깐) 만나서 상황을 맞춰 보다 / 짧게 회의하다",
+                "answers": ["碰头", "碰个头"],
+                "reading": "pèngtóu",
+                "sentence": "明早九点大家先___，简单过一下今天的安排。"
+            }
+        ]
+    },
+    {
+        "title": "通勤路上 (출퇴근길 & 운전 표현) 🚦",
+        "date": "2026-08-03",
+        "questions": [
+            {
+                "meaning": "아침 출근 러시아워",
+                "answers": ["早高峰"],
+                "reading": "zǎo gāofēng",
+                "sentence": "我每天早上七点就出门，就是为了躲开___。"
+            },
+            {
+                "meaning": "붐비는 지하철을 타다 (지옥철 타기)",
+                "answers": ["挤地铁"],
+                "reading": "jǐ dìtiě",
+                "sentence": "每天早上___上班，到公司衣服都皱了。"
+            },
+            {
+                "meaning": "환승하다 (다른 노선으로 갈아타다)",
+                "answers": ["换乘"],
+                "reading": "huànchéng",
+                "sentence": "从这儿去江南，要在市厅站___二号线。"
+            },
+            {
+                "meaning": "(내릴 역·정류장을) 지나치다",
+                "answers": ["坐过站"],
+                "reading": "zuò guò zhàn",
+                "sentence": "我在地铁上睡着了，结果___了。"
+            },
+            {
+                "meaning": "택시를 잡다 / 택시를 타다",
+                "answers": ["打车"],
+                "reading": "dǎchē",
+                "sentence": "首尔的出租车很多，在路边招手就能___。"
+            },
+            {
+                "meaning": "카풀하다 / 차를 같이 타다",
+                "answers": ["拼车"],
+                "reading": "pīnchē",
+                "sentence": "我和同事住得很近，每天___上下班，还能省油钱。"
+            },
+            {
+                "meaning": "기름이 다 떨어지다",
+                "answers": ["没油了"],
+                "reading": "méi yóu le",
+                "sentence": "车快___，我们去前面的加油站吧。"
+            },
+            {
+                "meaning": "평행 주차(하다)",
+                "answers": ["侧方停车"],
+                "reading": "cèfāng tíngchē",
+                "sentence": "考驾照的时候，我最怕___，总是压线。"
+            },
+            {
+                "meaning": "브레이크를 밟다",
+                "answers": ["踩刹车"],
+                "reading": "cǎi shāchē",
+                "sentence": "前面突然冲出来一只猫，我赶紧___。"
+            },
+            {
+                "meaning": "과속 방지턱",
+                "answers": ["减速带"],
+                "reading": "jiǎnsùdài",
+                "sentence": "学校门口有好几个___，开车要慢一点。"
+            },
+            {
+                "meaning": "길을 돌아가다 / 우회하다",
+                "answers": ["绕路"],
+                "reading": "ràolù",
+                "sentence": "前面在修路，我们只能___走了。"
+            },
+            {
+                "meaning": "막차",
+                "answers": ["末班车"],
+                "reading": "mòbānchē",
+                "sentence": "加班到十二点，差点没赶上___。"
+            },
+            {
+                "meaning": "(버스·지하철에서) 자리를 양보하다",
+                "answers": ["让座"],
+                "reading": "ràngzuò",
+                "sentence": "看到一位老奶奶上车，他马上站起来___。"
+            },
+            {
+                "meaning": "(차가) 살짝 긁히다 / 가벼운 접촉 사고가 나다",
+                "answers": ["剐蹭"],
+                "reading": "guācèng",
+                "sentence": "停车的时候，不小心跟旁边的车___了一下。"
+            },
+            {
+                "meaning": "주차 자리 / 주차 공간",
+                "answers": ["车位"],
+                "reading": "chēwèi",
+                "sentence": "公司楼下的___太少了，来晚了就没地方停。"
+            }
+        ]
+    },
+    {
+        "title": "恋爱流行语 (요즘 연애 신조어) 💘",
+        "date": "2026-08-10",
+        "questions": [
+            {
+                "meaning": "썸 / 애매한 관계 (사귀는 것도 아니고 아닌 것도 아닌)",
+                "answers": ["暧昧"],
+                "reading": "àimèi",
+                "sentence": "他们俩搞___搞了半年，到现在也没确定关系。"
+            },
+            {
+                "meaning": "어장 관리하다 (여러 명에게 여지를 주며 붙잡아 두다)",
+                "answers": ["养鱼"],
+                "reading": "yǎng yú",
+                "sentence": "他同时跟好几个女生聊得火热，却谁都不确定关系，明显是在___。"
+            },
+            {
+                "meaning": "보험용 상대, 어장 속 물고기 (본명이 안 될 때를 대비한 사람)",
+                "answers": ["备胎"],
+                "reading": "bèitāi",
+                "sentence": "她一直不拒绝也不答应，你可能只是她的___而已。"
+            },
+            {
+                "meaning": "쓰레기 같은 남자, 나쁜 남자",
+                "answers": ["渣男"],
+                "reading": "zhānán",
+                "sentence": "交往三年，他一声不吭就跟别人结婚了，真是个___！"
+            },
+            {
+                "meaning": "(커플이) 대놓고 애정 과시하다, 염장 지르다",
+                "answers": ["秀恩爱"],
+                "reading": "xiù ēn'ài",
+                "sentence": "他们俩天天在朋友圈___，看得我都腻了。"
+            },
+            {
+                "meaning": "(연애를) 공식 발표하다, 공개하다",
+                "answers": ["官宣"],
+                "reading": "guānxuān",
+                "sentence": "交往半年后，他终于在朋友圈___了恋情。"
+            },
+            {
+                "meaning": "솔로 탈출하다",
+                "answers": ["脱单"],
+                "reading": "tuōdān",
+                "sentence": "单身五年了，今年一定要___，不想再一个人过圣诞节了。"
+            },
+            {
+                "meaning": "갑자기 정떨어지다, 확 깨다",
+                "answers": ["下头"],
+                "reading": "xiàtóu",
+                "sentence": "他吃饭时对服务员大呼小叫，我当场就___了。"
+            },
+            {
+                "meaning": "(상대에게) 푹 빠지다, 콩깍지가 씌다",
+                "answers": ["上头"],
+                "reading": "shàngtóu",
+                "sentence": "才认识一个星期，她就彻底___了，天天跟我聊那个男生。"
+            },
+            {
+                "meaning": "(헤어진 연인과) 재결합하다, 다시 만나다",
+                "answers": ["复合"],
+                "reading": "fùhé",
+                "sentence": "分手半年后，前男友突然找她说想___。"
+            },
+            {
+                "meaning": "냉전으로 괴롭히기, 잠수·무시로 상처 주기",
+                "answers": ["冷暴力"],
+                "reading": "lěng bàolì",
+                "sentence": "吵架以后他就不回消息、不理人，这就是典型的___。"
+            },
+            {
+                "meaning": "(온라인으로만 알다가) 실제로 만나자마자 끝나다",
+                "answers": ["见光死"],
+                "reading": "jiànguāngsǐ",
+                "sentence": "我们网聊了三个月，结果一见面就___了。"
+            },
+            {
+                "meaning": "연애에 눈이 멀어 판단력을 잃은 사람, 연애 뇌",
+                "answers": ["恋爱脑"],
+                "reading": "liàn'àinǎo",
+                "sentence": "她是个___，为了男朋友连工作都辞了。"
+            },
+            {
+                "meaning": "(좋아한다고) 고백하다",
+                "answers": ["表白"],
+                "reading": "biǎobái",
+                "sentence": "他准备在她生日那天向她___。"
+            },
+            {
+                "meaning": "바람피우다, 양다리 걸치다",
+                "answers": ["劈腿"],
+                "reading": "pǐtuǐ",
+                "sentence": "她发现男朋友___了，一直跟公司同事偷偷约会。"
+            }
+        ]
+    },
+    {
+        "title": "租房买房 (부동산 & 집 구하기) 🏠",
+        "date": "2026-08-18",
+        "questions": [
+            {
+                "meaning": "집주인",
+                "answers": ["房东"],
+                "reading": "fángdōng",
+                "sentence": "热水器坏了，我给___打电话，他说明天找人来修。"
+            },
+            {
+                "meaning": "세입자",
+                "answers": ["租客"],
+                "reading": "zūkè",
+                "sentence": "我把老家的房子租出去了，现在的___是一对年轻夫妻。"
+            },
+            {
+                "meaning": "보증금",
+                "answers": ["押金"],
+                "reading": "yājīn",
+                "sentence": "搬走的时候房东扣了我一半___，说地板被划坏了。"
+            },
+            {
+                "meaning": "집세, 월세",
+                "answers": ["房租"],
+                "reading": "fángzū",
+                "sentence": "首尔的___太贵了，工资一大半都花在这上面了。"
+            },
+            {
+                "meaning": "보증금 1달치 + 월세 3달치 선불 (중국식 임대 방식)",
+                "answers": ["押一付三"],
+                "reading": "yā yī fù sān",
+                "sentence": "这边租房一般是___，一下子要交四个月的钱。"
+            },
+            {
+                "meaning": "(집을) 같이 빌려 살다, 셰어하다",
+                "answers": ["合租"],
+                "reading": "hézū",
+                "sentence": "为了省钱，我跟大学同学___了一套两居室。"
+            },
+            {
+                "meaning": "(풀옵션이라) 몸만 들어가 살면 되다",
+                "answers": ["拎包入住"],
+                "reading": "līnbāo rùzhù",
+                "sentence": "房子里家具家电都有，房东说可以___，连床单都准备好了。"
+            },
+            {
+                "meaning": "관리비",
+                "answers": ["物业费"],
+                "reading": "wùyèfèi",
+                "sentence": "我们小区的___每个月三百块，包括保安和打扫楼道。"
+            },
+            {
+                "meaning": "이사하다 (搬家公司 = 이삿짐센터)",
+                "answers": ["搬家"],
+                "reading": "bānjiā",
+                "sentence": "我们请了___公司，一个上午就把东西全运到新家了。"
+            },
+            {
+                "meaning": "(임대) 계약을 연장하다, 재계약하다",
+                "answers": ["续租"],
+                "reading": "xùzū",
+                "sentence": "合同快到期了，房东问我要不要___，还说房租不涨。"
+            },
+            {
+                "meaning": "(집 살 때 내는) 계약금, 첫 납입금",
+                "answers": ["首付"],
+                "reading": "shǒufù",
+                "sentence": "我们付了三成___，剩下的每个月慢慢还房贷。"
+            },
+            {
+                "meaning": "집을 보러 다니다",
+                "answers": ["看房"],
+                "reading": "kànfáng",
+                "sentence": "这周末中介带我去___，一天看了五套。"
+            },
+            {
+                "meaning": "집 구조, 평면 구조",
+                "answers": ["户型"],
+                "reading": "hùxíng",
+                "sentence": "这个___是两室一厅，厨房和卫生间都带窗户。"
+            },
+            {
+                "meaning": "채광, 햇빛 드는 정도",
+                "answers": ["采光"],
+                "reading": "cǎiguāng",
+                "sentence": "这房间朝北，___不好，白天也得开灯。"
+            },
+            {
+                "meaning": "방음",
+                "answers": ["隔音"],
+                "reading": "géyīn",
+                "sentence": "这房子___太差了，隔壁说话都听得一清二楚。"
+            }
+        ]
+    },
+    {
+        "title": "性格与行为习惯 (성격 & 행동 특성) 🧠",
+        "date": "2026-08-24",
+        "questions": [
+            {
+                "meaning": "덜렁대는, 손이 서투른 (일을 조심성 없이 함)",
+                "answers": ["毛手毛脚"],
+                "reading": "máo shǒu máo jiǎo",
+                "sentence": "新来的实习生___的，一上午打碎了两个杯子。"
+            },
+            {
+                "meaning": "욕심 없이 느긋한, 될 대로 되라는 태도의",
+                "answers": ["佛系"],
+                "reading": "fóxì",
+                "sentence": "他现在很___，升不升职都无所谓，准时下班就行。"
+            },
+            {
+                "meaning": "고집이 센, 황소고집인",
+                "answers": ["倔"],
+                "reading": "juè",
+                "sentence": "我爸特别___，认定的事谁劝都没用。"
+            },
+            {
+                "meaning": "인색한, 짠돌이인",
+                "answers": ["抠门"],
+                "reading": "kōumén",
+                "sentence": "部长太___了，聚餐从来不买单。"
+            },
+            {
+                "meaning": "성격이 급한 사람",
+                "answers": ["急性子"],
+                "reading": "jíxìngzi",
+                "sentence": "我是个___，电梯不来就直接走楼梯了。"
+            },
+            {
+                "meaning": "인간관계가 좋다, 두루 인기가 많다 (마당발)",
+                "answers": ["人缘好"],
+                "reading": "rényuán hǎo",
+                "sentence": "金代理___，在公司里哪个部门都有朋友。"
+            },
+            {
+                "meaning": "눈치 빠른, 영리한",
+                "answers": ["机灵"],
+                "reading": "jīling",
+                "sentence": "这孩子真___，一看大人脸色就知道该干什么。"
+            },
+            {
+                "meaning": "잘 깜빡하고 물건을 자주 빠뜨리는",
+                "answers": ["丢三落四"],
+                "reading": "diū sān là sì",
+                "sentence": "我这人___，出门不是忘带钥匙就是忘带钱包。"
+            },
+            {
+                "meaning": "솔직하고 생각을 바로 말하는, 직설적인",
+                "answers": ["心直口快"],
+                "reading": "xīn zhí kǒu kuài",
+                "sentence": "她___，有什么不满当场就说出来，其实没什么坏心。"
+            },
+            {
+                "meaning": "남을 이래라저래라 부려먹기 좋아하다",
+                "answers": ["爱使唤人"],
+                "reading": "ài shǐhuan rén",
+                "sentence": "组长特别___，连自己的私事也让我们去干。"
+            },
+            {
+                "meaning": "(생각이) 트인, 개방적인 (주로 부모·윗사람)",
+                "answers": ["开明"],
+                "reading": "kāimíng",
+                "sentence": "我爸妈思想很___，我说想辞职去留学，他们马上就支持了。"
+            },
+            {
+                "meaning": "겁이 많은, 소심한",
+                "answers": ["胆小"],
+                "reading": "dǎnxiǎo",
+                "sentence": "我从小就___，一个人连恐怖片都不敢看。"
+            },
+            {
+                "meaning": "책임감 있고 믿음직하다 (책임을 떠맡을 줄 아는)",
+                "answers": ["有担当"],
+                "reading": "yǒu dāndāng",
+                "sentence": "出了问题他第一个站出来负责，真___。"
+            },
+            {
+                "meaning": "체면을 중시하다, 남의 눈을 의식하다",
+                "answers": ["爱面子"],
+                "reading": "ài miànzi",
+                "sentence": "他太___了，宁可借钱也要请大家吃大餐。"
+            },
+            {
+                "meaning": "미루는 버릇, 일을 자꾸 미루는 성향",
+                "answers": ["拖延症"],
+                "reading": "tuōyánzhèng",
+                "sentence": "我有严重的___，报告不到截止前一天绝对不动笔。"
+            }
+        ]
+    },
+    {
+        "title": "医院与健康 (병원 & 건강 표현 2) 🩺",
+        "date": "2026-08-31",
+        "questions": [
+            {
+                "meaning": "깁스를 하다",
+                "answers": ["打石膏", "打上了石膏"],
+                "reading": "dǎ shígāo",
+                "sentence": "他胳膊骨折了，医生给他___，六个星期才能拆。"
+            },
+            {
+                "meaning": "허리 디스크",
+                "answers": ["腰间盘突出"],
+                "reading": "yāojiānpán tūchū",
+                "sentence": "长期坐着加班，他四十岁就得了___，腰疼得直不起来。"
+            },
+            {
+                "meaning": "소화불량 / 체하다 (속이 더부룩한 상태)",
+                "answers": ["消化不良"],
+                "reading": "xiāohuà bùliáng",
+                "sentence": "中午吃得太快，有点___，胃里一直胀胀的。"
+            },
+            {
+                "meaning": "진통제",
+                "answers": ["止痛药"],
+                "reading": "zhǐtòngyào",
+                "sentence": "牙疼得睡不着，我吃了一片___才好点。"
+            },
+            {
+                "meaning": "연고",
+                "answers": ["药膏"],
+                "reading": "yàogāo",
+                "sentence": "被蚊子咬了很痒，抹点___就好了。"
+            },
+            {
+                "meaning": "콧물이 흐르다",
+                "answers": ["流鼻涕"],
+                "reading": "liú bítì",
+                "sentence": "感冒了一直___，一天就用完了一包纸巾。"
+            },
+            {
+                "meaning": "목이 아프다 / 목이 따갑다",
+                "answers": ["嗓子疼"],
+                "reading": "sǎngzi téng",
+                "sentence": "昨天在KTV唱了三个小时，今天___，说话都难受。"
+            },
+            {
+                "meaning": "입원하다",
+                "answers": ["住院"],
+                "reading": "zhùyuàn",
+                "sentence": "爸爸做完手术，还要___观察一个星期。"
+            },
+            {
+                "meaning": "퇴원하다",
+                "answers": ["出院"],
+                "reading": "chūyuàn",
+                "sentence": "恢复得很好，医生说明天就可以___回家了。"
+            },
+            {
+                "meaning": "멍",
+                "answers": ["淤青"],
+                "reading": "yūqīng",
+                "sentence": "不小心撞到桌角，腿上撞出了一大块___，好几天都没消。"
+            },
+            {
+                "meaning": "부작용",
+                "answers": ["副作用"],
+                "reading": "fùzuòyòng",
+                "sentence": "这种感冒药有___，吃了容易犯困，开车前别吃。"
+            },
+            {
+                "meaning": "(근육에) 쥐가 나다",
+                "answers": ["抽筋"],
+                "reading": "chōujīn",
+                "sentence": "游泳的时候腿突然___了，吓死我了。"
+            },
+            {
+                "meaning": "주사를 맞다",
+                "answers": ["打针"],
+                "reading": "dǎzhēn",
+                "sentence": "我从小就怕___，一看到针头就紧张。"
+            },
+            {
+                "meaning": "(자고 일어나서) 목에 담이 걸리다",
+                "answers": ["落枕"],
+                "reading": "luòzhěn",
+                "sentence": "早上起来脖子转不动，可能是昨晚睡觉___了。"
+            },
+            {
+                "meaning": "재진료를 받다 / 다시 검사받다",
+                "answers": ["复查"],
+                "reading": "fùchá",
+                "sentence": "医生让我两周后再来医院___一下。"
+            }
+        ]
+    },
+    {
+        "title": "大学生活 (대학 생활 표현) 🎓",
+        "date": "2026-09-07",
+        "questions": [
+            {
+                "meaning": "벼락치기하다 (평소엔 안 하다가 급하게 매달리다)",
+                "answers": ["临时抱佛脚"],
+                "reading": "línshí bào fójiǎo",
+                "sentence": "平时不努力，考前一天才翻书，这就是___。"
+            },
+            {
+                "meaning": "밤을 새우다 (과제·시험 때문에)",
+                "answers": ["通宵"],
+                "reading": "tōngxiāo",
+                "sentence": "为了赶期末论文，我昨天又___了，现在困死了。"
+            },
+            {
+                "meaning": "(치열하게) 수강신청하다 / 수강신청 전쟁",
+                "answers": ["抢课"],
+                "reading": "qiǎng kè",
+                "sentence": "每学期___都像打仗一样，系统一下子就崩了。"
+            },
+            {
+                "meaning": "팀플 / 조별 과제",
+                "answers": ["小组作业"],
+                "reading": "xiǎozǔ zuòyè",
+                "sentence": "我最怕做___，总有组员什么都不干。"
+            },
+            {
+                "meaning": "컨닝하다 / 부정행위를 하다",
+                "answers": ["作弊"],
+                "reading": "zuòbì",
+                "sentence": "他考试时偷看手机___，被监考老师抓到了。"
+            },
+            {
+                "meaning": "휴학하다",
+                "answers": ["休学"],
+                "reading": "xiūxué",
+                "sentence": "他大二的时候___了一年，去服兵役了。"
+            },
+            {
+                "meaning": "동아리",
+                "answers": ["社团"],
+                "reading": "shètuán",
+                "sentence": "我大学时参加了摄影___，认识了很多朋友。"
+            },
+            {
+                "meaning": "재수강하다",
+                "answers": ["重修"],
+                "reading": "chóngxiū",
+                "sentence": "这门课没及格，下学期得跟学弟学妹一起___。"
+            },
+            {
+                "meaning": "(과목에서) F를 받다 / 낙제하다",
+                "answers": ["挂科"],
+                "reading": "guàkē",
+                "sentence": "这门课只考了59分，又___了。"
+            },
+            {
+                "meaning": "기출문제 / 족보",
+                "answers": ["真题"],
+                "reading": "zhēntí",
+                "sentence": "考研前我把近十年的___都做了一遍。"
+            },
+            {
+                "meaning": "복수전공 (학위)",
+                "answers": ["双学位"],
+                "reading": "shuāng xuéwèi",
+                "sentence": "她同时修了经济和法律，最后拿到了___。"
+            },
+            {
+                "meaning": "출석을 부르다",
+                "answers": ["点名"],
+                "reading": "diǎnmíng",
+                "sentence": "这个教授每节课都___，没人敢迟到。"
+            },
+            {
+                "meaning": "조교 (TA)",
+                "answers": ["助教"],
+                "reading": "zhùjiào",
+                "sentence": "作业有不懂的地方，可以发邮件问___。"
+            },
+            {
+                "meaning": "(과제·논문을) 표절하다",
+                "answers": ["抄袭"],
+                "reading": "chāoxí",
+                "sentence": "他的毕业论文大段___别人的文章，学位被取消了。"
+            },
+            {
+                "meaning": "수업을 땡땡이치다 / 자체 휴강하다",
+                "answers": ["逃课"],
+                "reading": "táokè",
+                "sentence": "天气这么好，我们下午___去逛街吧！"
+            }
+        ]
+    },
+    {
+        "title": "银行办业务 (은행 업무 & 개인 금융 2) 🏦",
+        "date": "2026-09-14",
+        "questions": [
+            {
+                "meaning": "(은행에서) 계좌를 개설하다",
+                "answers": ["开户"],
+                "reading": "kāihù",
+                "sentence": "刚来韩国的第一件事，就是去银行___办张卡。"
+            },
+            {
+                "meaning": "계좌를 해지하다",
+                "answers": ["销户"],
+                "reading": "xiāohù",
+                "sentence": "这张卡我好几年没用了，干脆去银行___吧。"
+            },
+            {
+                "meaning": "(카드·통장) 분실 신고를 하다",
+                "answers": ["挂失"],
+                "reading": "guàshī",
+                "sentence": "钱包丢了，我第一时间给银行打电话___。"
+            },
+            {
+                "meaning": "(계좌가) 동결되다, 정지되다",
+                "answers": ["冻结"],
+                "reading": "dòngjié",
+                "sentence": "账户因为异常交易被___了，钱暂时取不出来。"
+            },
+            {
+                "meaning": "(돈이 계좌에) 들어오다, 입금되다",
+                "answers": ["到账"],
+                "reading": "dàozhàng",
+                "sentence": "工资今天早上___了，终于可以吃顿好的。"
+            },
+            {
+                "meaning": "정기 예금",
+                "answers": ["定期"],
+                "reading": "dìngqī",
+                "sentence": "这笔钱暂时用不上，我存了个一年的___。"
+            },
+            {
+                "meaning": "자유 입출금 예금",
+                "answers": ["活期"],
+                "reading": "huóqī",
+                "sentence": "这笔钱我随时要用，所以存的是___，不是定期。"
+            },
+            {
+                "meaning": "체크카드",
+                "answers": ["借记卡"],
+                "reading": "jièjìkǎ",
+                "sentence": "怕自己乱花钱，我不办信用卡，只用___。"
+            },
+            {
+                "meaning": "환율",
+                "answers": ["汇率"],
+                "reading": "huìlǜ",
+                "sentence": "最近韩元对人民币的___一直在跌。"
+            },
+            {
+                "meaning": "금리, 이자율",
+                "answers": ["利率"],
+                "reading": "lìlǜ",
+                "sentence": "央行又降息了，房贷___也跟着降了。"
+            },
+            {
+                "meaning": "모바일 뱅킹 (은행 앱)",
+                "answers": ["手机银行"],
+                "reading": "shǒujī yínháng",
+                "sentence": "现在用___转账很方便，不用跑去银行排队了。"
+            },
+            {
+                "meaning": "인증번호 (문자로 받는 확인 번호)",
+                "answers": ["验证码"],
+                "reading": "yànzhèngmǎ",
+                "sentence": "转账的时候要输入短信___。"
+            },
+            {
+                "meaning": "(은행) 거래 내역, 입출금 내역서",
+                "answers": ["流水"],
+                "reading": "liúshuǐ",
+                "sentence": "办签证要提供最近六个月的银行___。"
+            },
+            {
+                "meaning": "(카드를) 한도까지 다 긁다",
+                "answers": ["刷爆"],
+                "reading": "shuābào",
+                "sentence": "购物节买了太多东西，信用卡都___了。"
+            },
+            {
+                "meaning": "(카드·대출) 한도",
+                "answers": ["额度"],
+                "reading": "édù",
+                "sentence": "银行给我提高了信用卡___，现在一个月能刷两万。"
+            }
+        ]
+    },
+    {
+        "title": "职场文化 (직장 생활 & 근무 문화) 🏢",
+        "date": "2026-09-21",
+        "questions": [
+            {
+                "meaning": "야근하다 / 초과 근무하다",
+                "answers": ["加班"],
+                "reading": "jiābān",
+                "sentence": "这周项目太多，我天天___到晚上十点。"
+            },
+            {
+                "meaning": "연차 (매년 쓰는 유급 휴가)",
+                "answers": ["年假"],
+                "reading": "niánjià",
+                "sentence": "公司规定，工作满一年就有十五天带薪___。"
+            },
+            {
+                "meaning": "대체 휴무하다 (주말 근무 대신 평일에 쉬다)",
+                "answers": ["调休"],
+                "reading": "tiáoxiū",
+                "sentence": "上周末加了班，所以我今天___，不用去公司。"
+            },
+            {
+                "meaning": "회식 (함께 모여 식사하다)",
+                "answers": ["聚餐"],
+                "reading": "jùcān",
+                "sentence": "今晚部门___，地点在公司附近的烤肉店。"
+            },
+            {
+                "meaning": "칼퇴하다 (정시에 퇴근하다)",
+                "answers": ["准点下班"],
+                "reading": "zhǔndiǎn xiàbān",
+                "sentence": "活儿都干完了，今天六点能___，太爽了！"
+            },
+            {
+                "meaning": "(업무를) 인수인계하다",
+                "answers": ["交接"],
+                "reading": "jiāojiē",
+                "sentence": "我下周就走了，这几天要把工作___给新同事。"
+            },
+            {
+                "meaning": "승진하다",
+                "answers": ["升职"],
+                "reading": "shēngzhí",
+                "sentence": "他在这家公司干了三年，终于___当上了组长。"
+            },
+            {
+                "meaning": "사직서",
+                "answers": ["辞职信"],
+                "reading": "cízhíxìn",
+                "sentence": "他终于受不了了，今天把___交给了老板。"
+            },
+            {
+                "meaning": "급여 명세서",
+                "answers": ["工资条"],
+                "reading": "gōngzītiáo",
+                "sentence": "这个月___上多了一笔加班费。"
+            },
+            {
+                "meaning": "(근무 시간에) 농땡이 피우다 / 땡땡이치다",
+                "answers": ["摸鱼"],
+                "reading": "mōyú",
+                "sentence": "老板不在，他一整个下午都在___刷手机。"
+            },
+            {
+                "meaning": "유연 근무제",
+                "answers": ["弹性工作制"],
+                "reading": "tánxìng gōngzuòzhì",
+                "sentence": "我们公司实行___，十点前到公司就行。"
+            },
+            {
+                "meaning": "수습 기간",
+                "answers": ["试用期"],
+                "reading": "shìyòngqī",
+                "sentence": "新员工有三个月的___，工资是正式工资的百分之八十。"
+            },
+            {
+                "meaning": "(수습 끝나고) 정직원이 되다",
+                "answers": ["转正"],
+                "reading": "zhuǎnzhèng",
+                "sentence": "三个月一过，我就顺利___了，成了正式员工。"
+            },
+            {
+                "meaning": "이직하다 (회사를 옮기다)",
+                "answers": ["跳槽"],
+                "reading": "tiàocáo",
+                "sentence": "这里工资太低，他打算___去大公司。"
+            },
+            {
+                "meaning": "연말 보너스 / 성과급",
+                "answers": ["年终奖"],
+                "reading": "niánzhōngjiǎng",
+                "sentence": "今年公司效益好，每个人都发了不少___。"
+            }
+        ]
+    },
+    {
         "title": "手机出毛病了 (스마트폰 문제) 📱",
         "date": "2026-12-28",
         "questions": [

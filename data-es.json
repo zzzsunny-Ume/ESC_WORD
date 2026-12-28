@@ -1,5 +1,2921 @@
 [
     {
+        "title": "¿Qué carácter tiene? (성격 심화) 🤓",
+        "date": "2026-03-03",
+        "questions": [
+            {
+                "meaning": "(사소한 것까지) 깐깐한, 까다로운",
+                "answers": ["tiquismiquis"],
+                "sentence": "Mi jefe es muy ___ con el formato de los informes; revisa hasta las comas."
+            },
+            {
+                "meaning": "착하고 호감 가는, (사람이) 괜찮은",
+                "answers": ["majo", "maja"],
+                "sentence": "La nueva compañera es muy ___: siempre saluda con una sonrisa y ayuda a todos."
+            },
+            {
+                "meaning": "퉁명스러운, 무뚝뚝하고 쌀쌀맞은",
+                "answers": ["borde"],
+                "sentence": "No le pidas nada ahora; esta mañana me contestó fatal y estuvo muy ___ con todos."
+            },
+            {
+                "meaning": "고집불통, 고집 센 사람",
+                "answers": ["cabezota"],
+                "sentence": "Mi padre es un ___: cuando dice que no, no hay quien le haga cambiar de opinión."
+            },
+            {
+                "meaning": "아첨꾼 (윗사람에게 아부하는 사람)",
+                "answers": ["pelota"],
+                "sentence": "Siempre le da la razón al director en todo; es un ___."
+            },
+            {
+                "meaning": "잘난 척하는, 거만한",
+                "answers": ["creído"],
+                "sentence": "Desde que lo ascendieron se cree el mejor; está muy ___."
+            },
+            {
+                "meaning": "인색한, 짠돌이",
+                "answers": ["tacaño"],
+                "sentence": "Es tan ___ que nunca paga una ronda de cervezas después del trabajo."
+            },
+            {
+                "meaning": "덜렁대는, 정신없는",
+                "answers": ["despistado"],
+                "sentence": "Soy tan ___ que hoy me he dejado el portátil en el metro."
+            },
+            {
+                "meaning": "뒤끝 있는, 앙심을 품는",
+                "answers": ["rencoroso", "rencorosa"],
+                "sentence": "Mi suegra todavía no ha olvidado algo que le dije hace cinco años; es muy ___."
+            },
+            {
+                "meaning": "적극적이고 겁 없이 도전하는",
+                "answers": ["echado para adelante", "echada para adelante"],
+                "sentence": "Mi hermana es muy ___: dejó su trabajo y montó sola un negocio en Madrid."
+            },
+            {
+                "meaning": "(곤란한 상황에서) 눈치·요령이 있다, 처세에 능하다",
+                "answers": ["tener mano izquierda", "mano izquierda"],
+                "sentence": "Hace falta mucha ___ para decirle al jefe que su idea no funciona."
+            },
+            {
+                "meaning": "사교성이 좋다, 사람을 잘 사귄다",
+                "answers": ["tener don de gentes", "tiene don de gentes"],
+                "sentence": "Mi compañero ___: en cualquier cena de empresa hace amigos en cinco minutos."
+            },
+            {
+                "meaning": "천사 같은 사람이다 (고마울 때)",
+                "answers": ["ser un cielo", "eres un cielo"],
+                "sentence": "Gracias por traerme comida cuando estaba enferma; ___."
+            },
+            {
+                "meaning": "남 얘기 좋아하는 사람, 소문 퍼뜨리는 사람",
+                "answers": ["cotilla"],
+                "sentence": "No le cuentes nada a Minsu; es muy ___ y mañana lo sabrá toda la oficina."
+            },
+            {
+                "meaning": "아는 척쟁이, 모든 걸 다 안다고 생각하는 사람",
+                "answers": ["sabelotodo"],
+                "sentence": "Siempre tiene una respuesta para todo, aunque no tenga ni idea; es un ___."
+            }
+        ]
+    },
+    {
+        "title": "Sabores y texturas (맛의 표현) 😋",
+        "date": "2026-03-16",
+        "questions": [
+            {
+                "meaning": "싱거운, 밍밍한",
+                "answers": ["soso", "sosa"],
+                "sentence": "Esta sopa está un poco ___, le falta sal."
+            },
+            {
+                "meaning": "바삭한 (튀김, 과자 등)",
+                "answers": ["crujiente"],
+                "sentence": "Me encanta el pollo frito coreano porque el rebozado es muy ___."
+            },
+            {
+                "meaning": "즙이 많은, 육즙이 풍부한",
+                "answers": ["jugoso", "jugosa"],
+                "sentence": "Esta pera está tan ___ que me he manchado la camisa."
+            },
+            {
+                "meaning": "(너무 달거나 느끼해서) 물리는",
+                "answers": ["empalagoso"],
+                "sentence": "Este pastel lleva tanto azúcar que es ___."
+            },
+            {
+                "meaning": "맵다, 얼얼하다",
+                "answers": ["picar", "pica"],
+                "sentence": "No le eches tanto gochujang, que luego ___ mucho."
+            },
+            {
+                "meaning": "(익힘·간이) 딱 알맞은",
+                "answers": ["en su punto"],
+                "sentence": "La carne está ___: ni cruda ni demasiado hecha."
+            },
+            {
+                "meaning": "기름진, 느끼한",
+                "answers": ["aceitoso", "aceitosas"],
+                "sentence": "Estas patatas fritas están muy ___, han dejado la servilleta llena de grasa."
+            },
+            {
+                "meaning": "(고기가) 연한, 부드러운",
+                "answers": ["tierno"],
+                "sentence": "El galbijjim está tan ___ que la carne se deshace en la boca."
+            },
+            {
+                "meaning": "신, 시큼한",
+                "answers": ["ácido"],
+                "sentence": "Este kimchi lleva un mes en la nevera y ya está muy ___."
+            },
+            {
+                "meaning": "쓴",
+                "answers": ["amargo", "amargas"],
+                "sentence": "Las hierbas de la medicina coreana son tan ___ que me cuesta tragarlas."
+            },
+            {
+                "meaning": "끝내주게 맛있는 (구어)",
+                "answers": ["de rechupete"],
+                "sentence": "Mi abuela hace un kimchi ___ que no tiene nada que ver con el del súper."
+            },
+            {
+                "meaning": "군침이 돌다",
+                "answers": ["hacerse la boca agua", "hace"],
+                "sentence": "Cada vez que paso por la pastelería se me ___ la boca agua."
+            },
+            {
+                "meaning": "탄 맛이 나다",
+                "answers": ["saber a quemado", "quemado"],
+                "sentence": "Este arroz sabe a ___ porque se me olvidó apagar el fuego."
+            },
+            {
+                "meaning": "걸쭉한, 되직한",
+                "answers": ["espeso", "espesa"],
+                "sentence": "La salsa está demasiado ___; añádele un poco de agua."
+            },
+            {
+                "meaning": "(면이) 불은, 너무 익은",
+                "answers": ["pasado", "pasados"],
+                "sentence": "Cómete el ramen ya, que si no los fideos se quedan ___."
+            }
+        ]
+    },
+    {
+        "title": "Expresiones del día a día (일상 회화 표현) 💬",
+        "date": "2026-03-18",
+        "questions": [
+            {
+                "meaning": "~에 잠깐 들르다",
+                "answers": ["pasarse por", "paso por"],
+                "sentence": "Mañana me ___ tu oficina para dejarte los papeles."
+            },
+            {
+                "meaning": "그때그때 정하다 / 상황을 봐가면서 하다",
+                "answers": ["sobre la marcha"],
+                "sentence": "No hemos planeado nada; lo iremos decidiendo ___."
+            },
+            {
+                "meaning": "더 나아가 / 차라리 (더 좋은 방법은)",
+                "answers": ["mejor aún"],
+                "sentence": "Te mando el informe por correo o, ___, te lo doy en mano."
+            },
+            {
+                "meaning": "(마침) 딱 도움이 되다",
+                "answers": ["venir de perlas", "vino de perlas"],
+                "sentence": "Tu consejo me ___ para la entrevista. ¡Gracias!"
+            },
+            {
+                "meaning": "결국 / 따지고 보면",
+                "answers": ["al fin y al cabo"],
+                "sentence": "___, lo importante es que estemos todos bien."
+            },
+            {
+                "meaning": "바로 친해지다 / 죽이 잘 맞다",
+                "answers": ["hacer buenas migas", "hicimos buenas migas"],
+                "sentence": "Mi nuevo compañero y yo ___ desde el primer día."
+            },
+            {
+                "meaning": "갑자기 / 아무 예고 없이",
+                "answers": ["de buenas a primeras"],
+                "sentence": "Estábamos tan tranquilos y, ___, nos cambiaron el horario."
+            },
+            {
+                "meaning": "엄청 / 아주 많이 (구어)",
+                "answers": ["un montón"],
+                "sentence": "Hoy he trabajado ___ y estoy agotado."
+            },
+            {
+                "meaning": "신경이 곤두선 / 엄청 긴장한",
+                "answers": ["estar con los nervios de punta", "con los nervios de punta"],
+                "sentence": "Estoy ___ por la presentación de mañana."
+            },
+            {
+                "meaning": "우연히 마주치다",
+                "answers": ["toparse con", "topé con"],
+                "sentence": "Ayer me ___ mi exjefe en el metro."
+            },
+            {
+                "meaning": "좋은 생각이야! / 잘했네! (좋은 판단)",
+                "answers": ["¡Bien pensado!", "Bien pensado"],
+                "sentence": "—He traído paraguas por si llueve. —¡___!"
+            },
+            {
+                "meaning": "~을 정말 못 참다 / 너무 싫다",
+                "answers": ["no soportar", "soporto"],
+                "sentence": "No ___ a la gente que habla a gritos en el metro."
+            },
+            {
+                "meaning": "(생각·이해가) 서로 통하는 / 같은 생각인",
+                "answers": ["estar en la misma onda", "en la misma onda"],
+                "sentence": "Mi socio y yo siempre estamos ___: pensamos igual en casi todo."
+            },
+            {
+                "meaning": "~할 마음이 있다 / ~하고 싶다 (끌리다)",
+                "answers": ["apetecer", "apetece"],
+                "sentence": "¿Te ___ tomar algo después del trabajo?"
+            },
+            {
+                "meaning": "단골의 / 늘 찾는 (믿고 가는)",
+                "answers": ["de cabecera"],
+                "sentence": "Este restaurante es mi sitio ___: voy cada semana."
+            }
+        ]
+    },
+    {
+        "title": "En la cocina (주방 표현) 🍳",
+        "date": "2026-03-23",
+        "questions": [
+            {
+                "meaning": "해동하다",
+                "answers": ["descongelar"],
+                "sentence": "Hay que ___ la carne en la nevera la noche anterior."
+            },
+            {
+                "meaning": "(끓어서) 넘치다 (우유 등이)",
+                "answers": ["salirse", "salió"],
+                "sentence": "Me despisté con el móvil y la leche se ___ del cazo."
+            },
+            {
+                "meaning": "(음식이 냄비 바닥에) 눌어붙다",
+                "answers": ["pegarse", "pega"],
+                "sentence": "No dejes de remover, que se ___ el arroz."
+            },
+            {
+                "meaning": "약한 불로 (뭉근히)",
+                "answers": ["a fuego lento"],
+                "sentence": "Deja hervir la salsa ___ unos veinte minutos."
+            },
+            {
+                "meaning": "아주 약간의 / 한 꼬집의",
+                "answers": ["una pizca de"],
+                "sentence": "Echa ___ sal a la sopa."
+            },
+            {
+                "meaning": "눈대중으로 (계량 없이 대충)",
+                "answers": ["a ojo"],
+                "sentence": "Mi madre nunca usa báscula; echa los ingredientes ___."
+            },
+            {
+                "meaning": "뚝딱, 순식간에",
+                "answers": ["en un periquete"],
+                "sentence": "Tengo prisa, así que me hago unos huevos fritos ___."
+            },
+            {
+                "meaning": "먹고 남은 음식",
+                "answers": ["sobras", "las sobras"],
+                "sentence": "Me llevo ___ de la cena a la oficina para comer."
+            },
+            {
+                "meaning": "(음식이) 상하다",
+                "answers": ["estropearse", "estropear"],
+                "sentence": "Si no metes el pescado en la nevera, se va a ___."
+            },
+            {
+                "meaning": "(빵이 오래되어) 딱딱한",
+                "answers": ["duro"],
+                "sentence": "Este pan es de ayer y ya está ___."
+            },
+            {
+                "meaning": "미지근한",
+                "answers": ["templado"],
+                "sentence": "La sopa está ___; ponla un minuto más en el microondas."
+            },
+            {
+                "meaning": "(삶은 면·채소의) 물기를 빼다",
+                "answers": ["escurrir", "escurrirla"],
+                "sentence": "Cuando la pasta esté lista, hay que ___ bien."
+            },
+            {
+                "meaning": "(강판에) 갈다",
+                "answers": ["rallar"],
+                "sentence": "Necesito el rallador para ___ el queso."
+            },
+            {
+                "meaning": "(달걀 등을) 휘저어 풀다 / 거품 내다",
+                "answers": ["batir", "bate"],
+                "sentence": "Primero ___ los huevos con un tenedor."
+            },
+            {
+                "meaning": "설거지하다 (그릇을 씻다)",
+                "answers": ["fregar", "friegas"],
+                "sentence": "Yo cocino y tú ___ los platos, ¿vale?"
+            }
+        ]
+    },
+    {
+        "title": "En el supermercado (마트에서 장보기) 🛒",
+        "date": "2026-03-25",
+        "questions": [
+            {
+                "meaning": "장을 보다 (식료품 등 생활용품을 사다)",
+                "answers": ["hacer la compra"],
+                "sentence": "Los sábados por la mañana suelo ___ para toda la semana."
+            },
+            {
+                "meaning": "(장을 잔뜩 봐서) 식료품을 넉넉히 사두다 / 쟁여두다",
+                "answers": ["llenar la despensa", "lleno la despensa"],
+                "sentence": "Antes de Chuseok siempre ___ por si acaso."
+            },
+            {
+                "meaning": "계산하다 (계산대를 거쳐 돈을 내다)",
+                "answers": ["pasar por caja"],
+                "sentence": "Ya lo tengo todo, solo me falta ___."
+            },
+            {
+                "meaning": "(기다리는) 줄",
+                "answers": ["la cola", "cola"],
+                "sentence": "¡Qué ___ tan larga hay en la caja! Mejor voy a la de autopago."
+            },
+            {
+                "meaning": "쇼핑 카트",
+                "answers": ["el carro", "carro"],
+                "sentence": "Coge un ___, que hoy vamos a comprar mucho."
+            },
+            {
+                "meaning": "(마트의) 통로 / 진열 줄",
+                "answers": ["el pasillo", "pasillo"],
+                "sentence": "La pasta está en el ___ cinco, al lado del arroz."
+            },
+            {
+                "meaning": "햄·소시지 등을 썰어 파는 코너 (델리 코너)",
+                "answers": ["la charcutería", "charcutería"],
+                "sentence": "Pide 200 gramos de jamón serrano en la ___."
+            },
+            {
+                "meaning": "마트 자체 브랜드 (PB 상품)",
+                "answers": ["la marca blanca", "marca blanca"],
+                "sentence": "Compro el aceite de ___ porque es igual de bueno y más barato."
+            },
+            {
+                "meaning": "품절된 / 다 팔린",
+                "answers": ["agotado"],
+                "sentence": "Se ha vendido todo: el champú que querías está ___."
+            },
+            {
+                "meaning": "유통기한이 지난",
+                "answers": ["caducado"],
+                "sentence": "No te comas ese yogur, que está ___ desde el lunes."
+            },
+            {
+                "meaning": "할인 중인 / 세일하는",
+                "answers": ["de oferta"],
+                "sentence": "Los yogures están ___ esta semana: el segundo a mitad de precio."
+            },
+            {
+                "meaning": "(가격이) 엄청 싼 / 거저나 다름없는",
+                "answers": ["tirado", "tiradas"],
+                "sentence": "En el mercado tradicional las verduras están ___ de precio."
+            },
+            {
+                "meaning": "엄청 비싸다 (눈이 튀어나올 만큼)",
+                "answers": ["costar un ojo de la cara", "cuesta un ojo de la cara"],
+                "sentence": "En Corea la fruta ___: un melón son casi 20.000 wones."
+            },
+            {
+                "meaning": "(포장 없이) 덜어서 / 무게 달아서 (벌크로)",
+                "answers": ["a granel"],
+                "sentence": "En esa tienda venden arroz y legumbres ___, sin envases de plástico."
+            },
+            {
+                "meaning": "(가볍게) ~을 사러 가다 / 사 오다",
+                "answers": ["ir a por"],
+                "sentence": "¿Puedes ___ pan al volver del trabajo?"
+            }
+        ]
+    },
+    {
+        "title": "¿Cómo te sientes? (감정 표현) 😌",
+        "date": "2026-03-30",
+        "questions": [
+            {
+                "meaning": "(일·할 일이 많아) 벅찬 / 정신없는 / 숨 막히는",
+                "answers": ["agobiado", "agobiado"],
+                "sentence": "Tengo cinco reuniones y dos informes hoy; estoy ___ y no sé por dónde empezar."
+            },
+            {
+                "meaning": "(큰 상처를 받아) 완전히 무너진 / 망연자실한",
+                "answers": ["destrozado", "destrozado"],
+                "sentence": "Su novia lo dejó después de siete años y Minsu está totalmente ___."
+            },
+            {
+                "meaning": "창피해 죽을 것 같다 / 쥐구멍에라도 들어가고 싶다",
+                "answers": ["morirse de vergüenza", "muero de vergüenza"],
+                "sentence": "¡Llamé \"mamá\" a mi jefa delante de todos! Casi me ___."
+            },
+            {
+                "meaning": "무서워 죽을 것 같은 / 겁에 질려 사색이 된",
+                "answers": ["estar muerto de miedo", "muerta de miedo"],
+                "sentence": "Había un ruido raro en casa y mi hermana estaba ___."
+            },
+            {
+                "meaning": "(너무 놀라) 얼어붙다 / 말문이 막히다",
+                "answers": ["quedarse de piedra", "quedé de piedra"],
+                "sentence": "Cuando vi lo que costaba la cena, me ___."
+            },
+            {
+                "meaning": "(믿기지 않아) 어이없어하다 / 완전 놀라다 (구어)",
+                "answers": ["flipar", "flipando"],
+                "sentence": "¿Has visto que el jefe ha venido en patinete? ¡Estoy ___!"
+            },
+            {
+                "meaning": "기분이 처진 / 다운된 (구어)",
+                "answers": ["estar de bajón", "de bajón"],
+                "sentence": "Hoy estoy un poco ___ porque llueve y encima es lunes."
+            },
+            {
+                "meaning": "마음의 짐을 덜다 / 한시름 놓다",
+                "answers": ["quitarse un peso de encima", "quitado un peso de encima"],
+                "sentence": "Por fin entregué el proyecto. ¡Me he ___!"
+            },
+            {
+                "meaning": "아무래도 상관없다 / 상관없어",
+                "answers": ["dar igual", "da igual"],
+                "sentence": "¿Pizza o hamburguesa? Me ___, elige tú."
+            },
+            {
+                "meaning": "(불꽃이 튈 만큼) 몹시 화가 나 있다",
+                "answers": ["echar chispas", "echa chispas"],
+                "sentence": "El jefe está que ___ porque el cliente canceló el contrato."
+            },
+            {
+                "meaning": "그리워하다 / 보고 싶어 하다",
+                "answers": ["echar de menos", "echo de menos"],
+                "sentence": "Desde que vivo en Seúl, ___ la comida de mi abuela."
+            },
+            {
+                "meaning": "믿다 / 신뢰하다 (주로 부정문: 못 믿겠다)",
+                "answers": ["fiarse", "fío"],
+                "sentence": "Ese anuncio promete dinero fácil, pero yo no me ___."
+            },
+            {
+                "meaning": "(부끄럽거나 쑥스러워서) 주저되다 / 쭈뼛하다",
+                "answers": ["dar corte", "da corte"],
+                "sentence": "Soy muy tímida y me ___ hablar con gente que no conozco."
+            },
+            {
+                "meaning": "(앞으로 있을 일에) 설레는 / 기대에 부푼",
+                "answers": ["ilusionado", "ilusionado"],
+                "sentence": "¡Qué ganas! Estoy muy ___ con el viaje a Barcelona del mes que viene."
+            },
+            {
+                "meaning": "(새 물건 등에) 신나서 어쩔 줄 모르는 / 새 신발 신은 아이 같은",
+                "answers": ["estar como un niño con zapatos nuevos", "un niño con zapatos nuevos"],
+                "sentence": "Mi padre tiene móvil nuevo y está como ___."
+            }
+        ]
+    },
+    {
+        "title": "Poniéndonos al día (근황 토크·안부 표현) ☕",
+        "date": "2026-04-01",
+        "questions": [
+            {
+                "meaning": "밀린 이야기를 나누다 / 서로 근황을 업데이트하다",
+                "answers": ["ponerse al día", "ponernos al día"],
+                "sentence": "Hace siglos que no nos vemos; ¡quedamos para ___!"
+            },
+            {
+                "meaning": "(일 때문에) 바쁜 / 정신없는 상태인",
+                "answers": ["estar liado", "liado"],
+                "sentence": "¿Te pillo ___? Si quieres, te llamo luego."
+            },
+            {
+                "meaning": "(일이) 산더미처럼 쌓인 / 눈코 뜰 새 없는",
+                "answers": ["estar hasta arriba", "hasta arriba"],
+                "sentence": "Estoy ___ de correos y reuniones, no tengo tiempo ni para comer."
+            },
+            {
+                "meaning": "쉴 새 없이 바쁘다 / 잠시도 쉬지 못하다",
+                "answers": ["no parar", "paro"],
+                "sentence": "Desde que empecé en la nueva empresa, no ___ ni un minuto."
+            },
+            {
+                "meaning": "요즘 어떻게 지내? (오랜만에 만나 안부를 물을 때)",
+                "answers": ["¿Qué es de tu vida?", "Qué es de tu vida"],
+                "sentence": "¡Jiwoo, cuánto tiempo! ¿___?"
+            },
+            {
+                "meaning": "연락하다 / 소식을 전하다 (살아 있다는 신호를 보내다)",
+                "answers": ["dar señales de vida", "dado señales de vida"],
+                "sentence": "Desde que se mudó a Busan, Minji no ha ___."
+            },
+            {
+                "meaning": "(진행 상황을) 계속 알려주다",
+                "answers": ["tener al tanto", "tenme al tanto"],
+                "sentence": "Si hay novedades sobre la reunión, ___, por favor."
+            },
+            {
+                "meaning": "정체된 / 제자리걸음인 (매너리즘에 빠진)",
+                "answers": ["estancado"],
+                "sentence": "Llevo cinco años haciendo lo mismo y me siento ___."
+            },
+            {
+                "meaning": "요령을 터득하다 / 감을 잡다",
+                "answers": ["cogerle el tranquillo", "cogido el tranquillo"],
+                "sentence": "Al principio el nuevo programa me costaba, pero ya le he ___."
+            },
+            {
+                "meaning": "(새집·새 환경에) 자리 잡다 / 정착하다",
+                "answers": ["instalarse", "instalado"],
+                "sentence": "¿Qué tal el piso nuevo? ¿Ya os habéis ___?"
+            },
+            {
+                "meaning": "무리하지 않다 / 여유를 갖다 (tomárselo con calma)",
+                "answers": ["con calma"],
+                "sentence": "Acabas de salir del hospital, así que tómatelo ___."
+            },
+            {
+                "meaning": "(일상·리듬을) 되찾다 / 다시 시작하다",
+                "answers": ["retomar"],
+                "sentence": "Después de las vacaciones, me cuesta ___ la rutina."
+            },
+            {
+                "meaning": "(계획·일정이) 아직 미정인 / 붕 떠 있는",
+                "answers": ["estar en el aire", "en el aire"],
+                "sentence": "La fecha del viaje de empresa todavía está ___."
+            },
+            {
+                "meaning": "한 달 생활비를 겨우 맞추다 / 입에 풀칠하다",
+                "answers": ["llegar a fin de mes"],
+                "sentence": "Con lo caro que está el alquiler en Seúl, mucha gente no consigue ___."
+            },
+            {
+                "meaning": "(일·계획을) 보류하다 / 뒤로 미뤄 두다",
+                "answers": ["aparcar", "aparcado"],
+                "sentence": "Hemos ___ el proyecto hasta el año que viene por falta de presupuesto."
+            }
+        ]
+    },
+    {
+        "title": "Más emociones (감정 표현 2탄) 🎭",
+        "date": "2026-04-06",
+        "questions": [
+            {
+                "meaning": "(~에) 질린 / 지긋지긋한",
+                "answers": ["harto", "harto"],
+                "sentence": "Llevo tres años haciendo horas extra y estoy ___ de este trabajo."
+            },
+            {
+                "meaning": "기분이 언짢은 / 성질이 난 (구어)",
+                "answers": ["de mala leche", "de mala leche"],
+                "sentence": "Cuando tengo hambre, me pongo ___ y le grito a todo el mundo."
+            },
+            {
+                "meaning": "(신나서) 업되다 / 들떠서 오버하다",
+                "answers": ["venirse arriba", "vino arriba"],
+                "sentence": "Con la segunda canción en el karaoke, mi compañero se ___ y no soltó el micro."
+            },
+            {
+                "meaning": "참담한 / 완전히 무너진",
+                "answers": ["hundido", "hundido"],
+                "sentence": "Después de suspender el examen de ascenso, Minho está ___ y no quiere hablar con nadie."
+            },
+            {
+                "meaning": "자신감이 없는 / 불안정한",
+                "answers": ["inseguro", "insegura"],
+                "sentence": "Desde pequeña me siento ___ con mi cuerpo y no me gusta hacerme fotos."
+            },
+            {
+                "meaning": "예민한 / 쉽게 기분 상하는",
+                "answers": ["susceptible", "susceptible"],
+                "sentence": "Está muy ___ últimamente: cualquier broma le sienta mal."
+            },
+            {
+                "meaning": "방어적으로 굴다 / 발끈하다",
+                "answers": ["ponerse a la defensiva", "a la defensiva"],
+                "sentence": "Cada vez que le doy una sugerencia, se pone ___ como si le estuviera atacando."
+            },
+            {
+                "meaning": "(어떤 생각에) 계속 신경 쓰다 / 찜찜해하다 (구어)",
+                "answers": ["rayarse", "rayes"],
+                "sentence": "No le des tantas vueltas, no te ___ por un mensaje sin responder."
+            },
+            {
+                "meaning": "패닉에 빠지다 / 기겁하다",
+                "answers": ["entrar el pánico", "entró"],
+                "sentence": "Cuando vi que el ordenador no había guardado la presentación, me ___ el pánico."
+            },
+            {
+                "meaning": "(사람이) 질척거리는 / 지나치게 매달리는",
+                "answers": ["pegajoso", "pegajoso"],
+                "sentence": "Mi novio es un poco ___: me escribe cada diez minutos."
+            },
+            {
+                "meaning": "이해심 있는 / 공감해 주는",
+                "answers": ["comprensivo", "comprensiva"],
+                "sentence": "Mi jefa fue muy ___ cuando le dije que mi madre estaba en el hospital."
+            },
+            {
+                "meaning": "어리둥절한 / 당황한",
+                "answers": ["descolocado", "descolocado"],
+                "sentence": "Su respuesta tan rara me dejó ___; no sabía qué decir."
+            },
+            {
+                "meaning": "(깜짝 놀라) 펄쩍 뛰다",
+                "answers": ["pegar un bote", "pegué un bote"],
+                "sentence": "Sonó el teléfono de repente y ___ del susto."
+            },
+            {
+                "meaning": "멍한 / 정신이 없는 (구어)",
+                "answers": ["empanado", "empanado"],
+                "sentence": "Hoy estoy ___: he dormido tres horas y no me entero de nada."
+            },
+            {
+                "meaning": "(긴장해서) 덜덜 떨리다 / 바짝 긴장하다",
+                "answers": ["estar como un flan", "como un flan"],
+                "sentence": "Antes de la entrevista de trabajo estaba ___; me temblaban las manos."
+            }
+        ]
+    },
+    {
+        "title": "Atención al cliente (고객 응대 표현) 🎧",
+        "date": "2026-04-08",
+        "questions": [
+            {
+                "meaning": "(손님을) 응대하다 / 맞이하다",
+                "answers": ["atender", "atienden"],
+                "sentence": "Buenos días, ¿ya le ___?"
+            },
+            {
+                "meaning": "(전화를 다른 사람에게) 연결해 주다 / 바꿔 주다",
+                "answers": ["pasar con", "paso"],
+                "sentence": "Un momento, le ___ con el departamento de facturación."
+            },
+            {
+                "meaning": "불만을 제기하다 / 정식으로 클레임을 걸다",
+                "answers": ["poner una reclamación"],
+                "sentence": "El repartidor fue muy maleducado, así que voy a ___ contra la empresa."
+            },
+            {
+                "meaning": "(스페인 가게에 의무적으로 비치된) 공식 고객 불만 접수 양식",
+                "answers": ["la hoja de reclamaciones", "hoja de reclamaciones"],
+                "sentence": "En España todos los bares deben tener la ___ a disposición del cliente."
+            },
+            {
+                "meaning": "(돈을) 돌려주다 / 환불하다, (물건을) 반품하다",
+                "answers": ["devolver", "devolvemos"],
+                "sentence": "Si no le queda bien, le ___ el dinero sin problema."
+            },
+            {
+                "meaning": "결함이 있는 / 불량인",
+                "answers": ["defectuoso", "defectuosa"],
+                "sentence": "La plancha que compré ayer salió ___ y no calienta."
+            },
+            {
+                "meaning": "품질 보증 (기간)",
+                "answers": ["la garantía", "garantía"],
+                "sentence": "El portátil todavía está en ___, así que la reparación es gratis."
+            },
+            {
+                "meaning": "(서류·신청 등을) 처리하다 / 진행하다",
+                "answers": ["tramitar"],
+                "sentence": "Para ___ la devolución, necesito el número de pedido."
+            },
+            {
+                "meaning": "(접수된) 문제 건 / 장애 접수",
+                "answers": ["la incidencia", "incidencia"],
+                "sentence": "He abierto una ___ por el fallo de internet y me han dado un número de seguimiento."
+            },
+            {
+                "meaning": "내 권한 밖이다 / 내가 어떻게 할 수 없다",
+                "answers": ["no estar en mi mano", "está en mi mano"],
+                "sentence": "Lo siento, pero eso ya no ___; tiene que hablar con mi jefe."
+            },
+            {
+                "meaning": "(비용·일을) 책임지다 / 부담하다",
+                "answers": ["hacerse cargo de", "hacemos cargo"],
+                "sentence": "No se preocupe, nosotros nos ___ de los gastos de envío."
+            },
+            {
+                "meaning": "불편을 드려 죄송합니다 (안내문·고객 응대 표현)",
+                "answers": ["disculpe las molestias"],
+                "sentence": "El ascensor está en obras. ___."
+            },
+            {
+                "meaning": "(서비스·회원을) 해지하다 / 탈퇴하다",
+                "answers": ["darse de baja", "darme de baja"],
+                "sentence": "Quiero ___ del gimnasio porque ya no voy nunca."
+            },
+            {
+                "meaning": "상품권 / 교환권 / 쿠폰",
+                "answers": ["el vale", "vale"],
+                "sentence": "Por las molestias, le regalamos un ___ de 20 euros para su próxima compra."
+            },
+            {
+                "meaning": "최대한 빨리 (공손한 업무 표현)",
+                "answers": ["a la mayor brevedad"],
+                "sentence": "Un técnico se pondrá en contacto con usted ___."
+            }
+        ]
+    },
+    {
+        "title": "Chismes y críticas (뒷담화·험담 표현) 🤫",
+        "date": "2026-04-13",
+        "questions": [
+            {
+                "meaning": "입을 잘못 놀리다 / 비밀을 누설하다",
+                "answers": ["irse de la lengua", "fue de la lengua"],
+                "sentence": "Le conté a Minji lo de mi nuevo trabajo y se ___ delante del jefe."
+            },
+            {
+                "meaning": "(뒤에서) 실컷 험담하다 / 욕하다",
+                "answers": ["poner verde", "pusieron verde"],
+                "sentence": "En cuanto el jefe se fue de la cena de empresa, todos lo ___."
+            },
+            {
+                "meaning": "~의 등 뒤에서 / 몰래 (뒷담화할 때)",
+                "answers": ["a espaldas de alguien", "a mis espaldas"],
+                "sentence": "Habla mal de mí ___, pero delante de mí es muy simpático."
+            },
+            {
+                "meaning": "뒤통수치기 / 비열한 배신",
+                "answers": ["puñalada trapera", "puñalada trapera"],
+                "sentence": "Me dijo que me apoyaba y luego votó en contra. ¡Menuda ___!"
+            },
+            {
+                "meaning": "앞뒤가 다른 / 겉과 속이 다른",
+                "answers": ["falso", "falso"],
+                "sentence": "Delante de ti es todo sonrisas, pero luego te critica. Es muy ___."
+            },
+            {
+                "meaning": "남에게 책임을 덮어씌우다 / 독박을 씌우다",
+                "answers": ["cargar el muerto", "cargó el muerto"],
+                "sentence": "El proyecto salió mal y mi jefe me ___ a mí."
+            },
+            {
+                "meaning": "이간질하다 / 분란을 일으키다",
+                "answers": ["meter cizaña", "meter cizaña"],
+                "sentence": "Deja de ___ entre Jisoo y yo, que nos llevamos muy bien."
+            },
+            {
+                "meaning": "가십거리 / 흥미진진한 뒷얘기 (구어)",
+                "answers": ["el salseo", "salseo"],
+                "sentence": "¿Qué ha pasado entre el director y la secretaria? ¡Cuéntame el ___!"
+            },
+            {
+                "meaning": "거들먹거리다 / 자기 잘난 맛에 살다",
+                "answers": ["tener muchos humos", "tiene muchos humos"],
+                "sentence": "Desde que lo ascendieron, ___ y ya no saluda a nadie."
+            },
+            {
+                "meaning": "이래라저래라 하는 / 지시하기 좋아하는",
+                "answers": ["mandón", "mandona"],
+                "sentence": "Mi compañera es muy ___: siempre nos dice qué hacer, aunque no es la jefa."
+            },
+            {
+                "meaning": "수상한 / 뒤가 구린",
+                "answers": ["turbio", "turbio"],
+                "sentence": "Ese negocio me parece muy ___: nadie sabe de dónde sale el dinero."
+            },
+            {
+                "meaning": "남의 공을 가로채다 / 자기 공으로 돌리다",
+                "answers": ["colgarse la medalla", "colgó la medalla"],
+                "sentence": "Yo hice todo el informe y mi compañero se ___ en la reunión."
+            },
+            {
+                "meaning": "바람맞히다 / 약속을 펑크 내다",
+                "answers": ["dar plantón", "dio plantón"],
+                "sentence": "Quedamos a las siete, pero Minho me ___ otra vez."
+            },
+            {
+                "meaning": "(괜히) 밉상이다 / 거슬리다",
+                "answers": ["caer gordo", "cae gordo"],
+                "sentence": "No sé por qué, pero el nuevo de marketing me ___."
+            },
+            {
+                "meaning": "오지랖 넓게 참견하다 / 남의 일에 끼어들다",
+                "answers": ["meterse donde no le llaman", "mete donde no le llaman"],
+                "sentence": "Mi cuñado siempre opina sobre mi sueldo. ¡Se ___!"
+            }
+        ]
+    },
+    {
+        "title": "De barbacoa (바비큐 파티 표현) 🍖",
+        "date": "2026-04-15",
+        "questions": [
+            {
+                "meaning": "석쇠 / 그릴",
+                "answers": ["la parrilla", "parrilla"],
+                "sentence": "Pon las salchichas en la ___, que ya está caliente."
+            },
+            {
+                "meaning": "숯",
+                "answers": ["el carbón", "carbón"],
+                "sentence": "Se nos ha acabado el ___; hay que comprar otra bolsa."
+            },
+            {
+                "meaning": "숯불 / 잉걸불 (불꽃 없이 빨갛게 달아오른 숯)",
+                "answers": ["las brasas", "brasas"],
+                "sentence": "Espera a que se vaya la llama y queden solo las ___ para poner la carne."
+            },
+            {
+                "meaning": "(불·그릴을) 켜다 / 불을 붙이다",
+                "answers": ["encender", "encender"],
+                "sentence": "Mi tío siempre llega el primero para ___ la barbacoa."
+            },
+            {
+                "meaning": "(고기 등을) 뒤집다",
+                "answers": ["dar la vuelta", "darle la vuelta"],
+                "sentence": "Hay que ___ a la carne para que no se queme."
+            },
+            {
+                "meaning": "(고기를) 양념에 재우다",
+                "answers": ["adobar", "adobé"],
+                "sentence": "Anoche ___ el pollo con ajo, limón y pimentón."
+            },
+            {
+                "meaning": "꼬치 (고기·채소 꼬치구이)",
+                "answers": ["la brocheta", "brochetas"],
+                "sentence": "Yo preparo las ___ de pollo y pimiento."
+            },
+            {
+                "meaning": "(불이) 꺼지다 / 사그라들다",
+                "answers": ["apagarse", "apagando"],
+                "sentence": "Echa más carbón, que el fuego se está ___."
+            },
+            {
+                "meaning": "(고기 굽는) 집게",
+                "answers": ["las pinzas", "pinzas"],
+                "sentence": "No toques la carne con los dedos, usa las ___."
+            },
+            {
+                "meaning": "아이스박스",
+                "answers": ["la nevera portátil", "nevera portátil"],
+                "sentence": "Las cervezas frías están en la ___ que trajo Minsu."
+            },
+            {
+                "meaning": "(겉이) 그을린 / 살짝 탄",
+                "answers": ["chamuscado", "chamuscadas"],
+                "sentence": "Las salchichas están un poco ___, pero están buenísimas."
+            },
+            {
+                "meaning": "(고기를) 겉만 살짝 구운 / 속은 거의 안 익힌",
+                "answers": ["vuelta y vuelta"],
+                "sentence": "A mí el filete me gusta ___, casi crudo por dentro."
+            },
+            {
+                "meaning": "배 터지게 먹다 / 실컷 먹다",
+                "answers": ["ponerse las botas", "pusimos las botas"],
+                "sentence": "En la barbacoa de la empresa nos ___: comimos carne sin parar."
+            },
+            {
+                "meaning": "(비용을) 각자 나눠서 / n분의 1로",
+                "answers": ["a escote"],
+                "sentence": "La carne la pagamos ___: veinte mil wones cada uno."
+            },
+            {
+                "meaning": "(식사 후) 자리에 앉아 수다 떠는 시간",
+                "answers": ["la sobremesa", "sobremesa"],
+                "sentence": "Después de comer, la ___ duró hasta las siete de la tarde."
+            }
+        ]
+    },
+    {
+        "title": "Bodas y matrimonio (결혼과 결혼식 표현) 💍",
+        "date": "2026-04-20",
+        "questions": [
+            {
+                "meaning": "결혼하다 (구어, '식장에 들어가다')",
+                "answers": ["pasar por el altar"],
+                "sentence": "Después de diez años de novios, por fin van a ___: la boda es en octubre."
+            },
+            {
+                "meaning": "청혼하다 / 프러포즈하다",
+                "answers": ["pedir matrimonio", "pidió matrimonio"],
+                "sentence": "Le ___ en la Torre Namsan y ella lloró de emoción."
+            },
+            {
+                "meaning": "(결혼 직전에) 겁먹고 발을 빼다 / 마음을 바꾸다",
+                "answers": ["echarse atrás", "se echó atrás"],
+                "sentence": "Dos semanas antes de la boda, el novio ___ y canceló todo."
+            },
+            {
+                "meaning": "결혼 피로연 (식사 자리)",
+                "answers": ["el banquete", "banquete"],
+                "sentence": "Después de la ceremonia, todos fuimos al ___ en un hotel de Gangnam."
+            },
+            {
+                "meaning": "\"네, 그렇게 하겠습니다\" (결혼 서약 때 하는 대답)",
+                "answers": ["sí, quiero"],
+                "sentence": "Cuando la novia dijo «___», toda la familia aplaudió."
+            },
+            {
+                "meaning": "건배하다",
+                "answers": ["brindar"],
+                "sentence": "¡Levantad las copas! ¡Vamos a ___ por los novios!"
+            },
+            {
+                "meaning": "처녀 파티 (결혼 전 신부가 친구들과 하는 파티)",
+                "answers": ["la despedida de soltera", "despedida de soltera"],
+                "sentence": "Las amigas de Sora le organizaron la ___ en un karaoke."
+            },
+            {
+                "meaning": "신혼여행",
+                "answers": ["la luna de miel", "luna de miel"],
+                "sentence": "Se van de ___ a Bali justo después de la boda."
+            },
+            {
+                "meaning": "신혼부부 / 갓 결혼한 부부",
+                "answers": ["los recién casados", "recién casados"],
+                "sentence": "Los ___ salieron de la iglesia entre aplausos."
+            },
+            {
+                "meaning": "철들다 / (방황을 끝내고) 정착하다",
+                "answers": ["sentar la cabeza", "sentado la cabeza"],
+                "sentence": "Desde que se casó, mi primo ha ___ y ya no sale de fiesta."
+            },
+            {
+                "meaning": "천생연분 / 나의 반쪽",
+                "answers": ["la media naranja", "media naranja"],
+                "sentence": "Por fin ha encontrado a su ___ en una app de citas."
+            },
+            {
+                "meaning": "(초대받은 행사에) 참석 여부를 알리다",
+                "answers": ["confirmar asistencia", "confirmar mi asistencia"],
+                "sentence": "Tengo que ___ a la boda antes del viernes."
+            },
+            {
+                "meaning": "결혼반지 (부부가 나눠 끼는 반지)",
+                "answers": ["las alianzas", "alianzas"],
+                "sentence": "El sobrino de la novia llevó las ___ hasta el altar."
+            },
+            {
+                "meaning": "축의금 봉투 / 축의금",
+                "answers": ["el sobre", "sobre"],
+                "sentence": "¿Cuánto dinero vas a meter en el ___ para la boda de tu compañero?"
+            },
+            {
+                "meaning": "울컥하다 / 감동해서 눈물이 나다",
+                "answers": ["emocionarse", "se emocionó"],
+                "sentence": "Mi padre ___ mucho durante el discurso de la boda."
+            }
+        ]
+    },
+    {
+        "title": "Las tareas de casa (집안일 표현) 🧹",
+        "date": "2026-04-22",
+        "questions": [
+            {
+                "meaning": "(어질러진 물건을) 치우다, 정리하다",
+                "answers": ["recoger", "recogen"],
+                "sentence": "Mis hijos nunca ___ sus juguetes después de jugar."
+            },
+            {
+                "meaning": "구석구석 대청소하다, 묵은 때까지 싹 청소하다",
+                "answers": ["limpiar a fondo", "limpiamos a fondo"],
+                "sentence": "Antes de devolver las llaves del piso, lo ___ para recuperar la fianza."
+            },
+            {
+                "meaning": "(빗자루로) 쓸다",
+                "answers": ["barrer", "barre"],
+                "sentence": "Coge la escoba y ___ las hojas de la terraza, por favor."
+            },
+            {
+                "meaning": "청소기를 돌리다",
+                "answers": ["pasar la aspiradora", "pasé la aspiradora"],
+                "sentence": "Ayer ___ por toda la casa y salió un montón de pelo del perro."
+            },
+            {
+                "meaning": "먼지를 털다, 먼지를 닦아내다",
+                "answers": ["quitar el polvo", "quito el polvo"],
+                "sentence": "Hace meses que no ___ de las estanterías y ya están grises."
+            },
+            {
+                "meaning": "(빨래를) 널다",
+                "answers": ["tender", "tender"],
+                "sentence": "Hace sol, así que voy a ___ la ropa en el balcón para que se seque."
+            },
+            {
+                "meaning": "세탁기를 한 번 돌리다, 빨래 한 판 하다",
+                "answers": ["poner una lavadora", "poner una lavadora"],
+                "sentence": "Cuando llego a casa, lo primero que hago es ___ con la ropa sucia del gimnasio."
+            },
+            {
+                "meaning": "환기하다, 바람을 통하게 하다",
+                "answers": ["ventilar", "ventilar"],
+                "sentence": "Abre las ventanas diez minutos para ___ la habitación, que huele a cerrado."
+            },
+            {
+                "meaning": "(수세미 등으로) 빡빡 문지르다",
+                "answers": ["frotar", "frota"],
+                "sentence": "Si la mancha no sale, ___ con un estropajo y un poco de jabón."
+            },
+            {
+                "meaning": "(찌든 때를 불리려고) 물에 담가두다",
+                "answers": ["dejar en remojo", "déjala en remojo"],
+                "sentence": "La olla tiene arroz pegado; ___ toda la noche y mañana sale solo."
+            },
+            {
+                "meaning": "티끌 하나 없이 아주 깨끗한, 반짝반짝한",
+                "answers": ["como los chorros del oro", "como los chorros del oro"],
+                "sentence": "Después de la limpieza del sábado, la casa está ___."
+            },
+            {
+                "meaning": "섬유유연제",
+                "answers": ["el suavizante", "suavizante"],
+                "sentence": "Echa un poco de ___ en la lavadora para que las toallas queden suaves."
+            },
+            {
+                "meaning": "먼지 뭉치, (옷의) 보풀",
+                "answers": ["la pelusa", "pelusas"],
+                "sentence": "Debajo de la cama había un montón de ___ y pelos del gato."
+            },
+            {
+                "meaning": "(막힌 변기·하수구를) 뚫다",
+                "answers": ["desatascar", "desatasque"],
+                "sentence": "El fregadero está atascado y vamos a tener que llamar al fontanero para que lo ___."
+            },
+            {
+                "meaning": "다림질하다",
+                "answers": ["planchar", "planchar"],
+                "sentence": "Odio ___ camisas, por eso siempre compro las que no se arrugan."
+            }
+        ]
+    },
+    {
+        "title": "En la lavandería (빨래방 표현) 🧺",
+        "date": "2026-04-27",
+        "questions": [
+            {
+                "meaning": "(기계 등을) 혼자 여러 대 차지하다 / 독차지하다",
+                "answers": ["acaparar", "acaparó"],
+                "sentence": "Un señor ___ cuatro lavadoras y tuve que esperar media hora."
+            },
+            {
+                "meaning": "(옷이) 줄어들다",
+                "answers": ["encoger", "encogió"],
+                "sentence": "Mi jersey de lana ___ en la secadora y ahora no me cabe."
+            },
+            {
+                "meaning": "(옷에서) 물이 빠지다 / 이염되다",
+                "answers": ["desteñir", "destiñó"],
+                "sentence": "La camiseta roja ___ y ahora mis camisas blancas están rosas."
+            },
+            {
+                "meaning": "탈수하다 (세탁기로 물기를 짜다)",
+                "answers": ["centrifugar", "centrifugas"],
+                "sentence": "Si no ___ bien la ropa, tardará mucho en secarse."
+            },
+            {
+                "meaning": "(옷) 건조기",
+                "answers": ["la secadora", "secadora"],
+                "sentence": "Mete las toallas en la ___ unos cuarenta minutos para secarlas."
+            },
+            {
+                "meaning": "(색상·재질별로 빨래를) 분류하다, 나누다",
+                "answers": ["separar", "separa"],
+                "sentence": "Antes de lavar, ___ la ropa blanca de la de color."
+            },
+            {
+                "meaning": "잔돈 (동전·작은 돈)",
+                "answers": ["suelto"],
+                "sentence": "La máquina solo acepta monedas y no llevo nada ___."
+            },
+            {
+                "meaning": "고장 난 / 사용 중지된 (기계)",
+                "answers": ["fuera de servicio"],
+                "sentence": "La lavadora número tres está ___, así que usa otra."
+            },
+            {
+                "meaning": "(동전 등이 기계에) 걸리다 / 끼이다",
+                "answers": ["atascarse", "se atascó"],
+                "sentence": "La moneda ___ en la ranura y la máquina no arranca."
+            },
+            {
+                "meaning": "세탁망",
+                "answers": ["la bolsa de red", "bolsa de red"],
+                "sentence": "Mete los calcetines pequeños en una ___ para no perderlos."
+            },
+            {
+                "meaning": "(세탁기 안에서 옷이) 엉키다",
+                "answers": ["enredarse", "se enreda"],
+                "sentence": "Si lavas las sábanas con las camisetas pequeñas, todo ___."
+            },
+            {
+                "meaning": "섬세한 의류 (실크, 니트 등)",
+                "answers": ["la ropa delicada", "ropa delicada"],
+                "sentence": "Usa el programa de ___ para la blusa de seda."
+            },
+            {
+                "meaning": "(세탁기·건조기의) 드럼, 세탁조",
+                "answers": ["el tambor", "tambor"],
+                "sentence": "No llenes el ___ hasta arriba o la ropa no se lavará bien."
+            },
+            {
+                "meaning": "빨래 (세탁물 / 빨래하기, hacer la colada)",
+                "answers": ["la colada", "colada"],
+                "sentence": "Los domingos hago la ___ en la lavandería de mi barrio."
+            },
+            {
+                "meaning": "(다 된 빨래를) 꺼내다",
+                "answers": ["sacar", "saca"],
+                "sentence": "Cuando termine el lavado, ___ la ropa de la máquina enseguida para que no huela a humedad."
+            }
+        ]
+    },
+    {
+        "title": "De copas (술자리·바 표현) 🍻",
+        "date": "2026-04-29",
+        "questions": [
+            {
+                "meaning": "(가볍게) 한잔하다 / 뭐 좀 마시다",
+                "answers": ["tomar algo"],
+                "sentence": "¿Vamos a ___ después del trabajo? Conozco un bar muy majo."
+            },
+            {
+                "meaning": "작은 잔에 나오는 생맥주 (스페인 술집 기본 주문)",
+                "answers": ["la caña", "caña"],
+                "sentence": "Para mí, una ___ bien fría, por favor."
+            },
+            {
+                "meaning": "샷 / 작은 잔에 마시는 독한 술 한 잔",
+                "answers": ["el chupito", "chupito"],
+                "sentence": "Al final de la cena, el restaurante nos invitó a un ___ de orujo."
+            },
+            {
+                "meaning": "(한 사람이 모두에게 사는) 술 한 바퀴 / 한 차례",
+                "answers": ["la ronda", "ronda"],
+                "sentence": "Me toca a mí: esta ___ la pago yo para todos."
+            },
+            {
+                "meaning": "(클럽·술집 가기 전에) 미리 마시는 술자리",
+                "answers": ["la previa", "previa"],
+                "sentence": "Antes de ir a la discoteca, hacemos la ___ en casa de Minsu."
+            },
+            {
+                "meaning": "(헤어지기 전) 마지막 한 잔",
+                "answers": ["la última", "última"],
+                "sentence": "Venga, solo una más: ¿nos tomamos la ___ y nos vamos a casa?"
+            },
+            {
+                "meaning": "(안주 없이) 술만 / 맨입으로",
+                "answers": ["a palo seco"],
+                "sentence": "No me gusta beber ___; siempre pido algo para picar."
+            },
+            {
+                "meaning": "한 번에 / 원샷으로",
+                "answers": ["de un trago"],
+                "sentence": "Se bebió la cerveza entera ___, sin respirar."
+            },
+            {
+                "meaning": "알딸딸한 / 기분 좋게 살짝 취한",
+                "answers": ["piripi"],
+                "sentence": "Con dos copas de vino ya estoy un poco ___."
+            },
+            {
+                "meaning": "꽐라가 되다 / 완전히 만취하다",
+                "answers": ["estar como una cuba", "como una cuba"],
+                "sentence": "Bebió tanto en la cena de empresa que acabó ___ y tuvimos que llevarlo a casa."
+            },
+            {
+                "meaning": "숙취",
+                "answers": ["la resaca", "resaca"],
+                "sentence": "Hoy tengo una ___ horrible y no puedo ni pensar."
+            },
+            {
+                "meaning": "필름이 끊기다 / 기억이 군데군데 없다",
+                "answers": ["tener lagunas", "lagunas"],
+                "sentence": "Bebí tanto que tengo ___ de anoche."
+            },
+            {
+                "meaning": "(술에 취해) 혀가 꼬이다 / 발음이 꼬이다",
+                "answers": ["trabarse la lengua", "traba"],
+                "sentence": "Cuando bebe mucho, se le ___ la lengua y no se le entiende nada."
+            },
+            {
+                "meaning": "(술을) 잘 버티다 / 주량이 세다",
+                "answers": ["aguantar", "aguanta"],
+                "sentence": "Mi jefe ___ muy bien el alcohol; nunca lo he visto borracho."
+            },
+            {
+                "meaning": "(클럽·술집 입구의) 기도 / 경비원",
+                "answers": ["el portero", "portero"],
+                "sentence": "El ___ no nos dejó entrar porque íbamos en chanclas."
+            }
+        ]
+    },
+    {
+        "title": "Jugando al bádminton (배드민턴 표현) 🏸",
+        "date": "2026-05-04",
+        "questions": [
+            {
+                "meaning": "셔틀콕 (배드민턴 공)",
+                "answers": ["el volante", "volante"],
+                "sentence": "Este ___ tiene las plumas rotas; mejor usa uno nuevo del tubo."
+            },
+            {
+                "meaning": "가볍게 공을 주고받다 / 난타를 치다 (몸풀기)",
+                "answers": ["pelotear", "pelotear"],
+                "sentence": "Antes de empezar a contar puntos, vamos a ___ un rato para calentar."
+            },
+            {
+                "meaning": "한 게임 하다 (구어)",
+                "answers": ["echar un partido", "echamos un partido"],
+                "sentence": "¿___ con los compañeros después del trabajo?"
+            },
+            {
+                "meaning": "완전히 헛스윙하다",
+                "answers": ["darle al aire", "le di al aire"],
+                "sentence": "Fui a golpear con todas mis fuerzas, pero ni lo toqué: ___."
+            },
+            {
+                "meaning": "라켓 테두리에 빗맞히다 / 삑사리 나다",
+                "answers": ["dar con el marco", "le di con el marco"],
+                "sentence": "No le pegué bien: ___ y el volante salió hacia un lado."
+            },
+            {
+                "meaning": "결정타를 날리다 / 스매시로 끝내다",
+                "answers": ["rematar", "remató"],
+                "sentence": "El volante quedó alto y fácil, y mi jefe lo ___ sin piedad."
+            },
+            {
+                "meaning": "(셔틀콕이) 뒤쪽 라인 밖으로 나가다",
+                "answers": ["irse largo", "se fue largo"],
+                "sentence": "Le pegué demasiado fuerte y el volante ___: cayó detrás de la línea del fondo."
+            },
+            {
+                "meaning": "(셔틀콕이) 네트를 스치다",
+                "answers": ["rozar la red", "rozó la red"],
+                "sentence": "El volante ___ y cayó justo al otro lado. ¡Qué suerte!"
+            },
+            {
+                "meaning": "(라켓) 줄을 새로 매다",
+                "answers": ["encordar", "encordar"],
+                "sentence": "Se me ha roto una cuerda; tengo que llevar la raqueta a ___."
+            },
+            {
+                "meaning": "로브 (셔틀콕을 높게 띄워 올리는 샷)",
+                "answers": ["el globo", "un globo"],
+                "sentence": "Yo estaba pegado a la red, así que me tiró ___ por encima de la cabeza."
+            },
+            {
+                "meaning": "드롭샷 (네트 바로 뒤로 뚝 떨어지는 샷)",
+                "answers": ["la dejada", "una dejada"],
+                "sentence": "Yo estaba al fondo de la pista y él me hizo ___ junto a la red."
+            },
+            {
+                "meaning": "코트 대각선으로 / 크로스로",
+                "answers": ["cruzado", "cruzado"],
+                "sentence": "Si tiras ___, en diagonal a la otra esquina, le obligas a correr más."
+            },
+            {
+                "meaning": "발놀림 / 스텝",
+                "answers": ["el juego de pies", "el juego de pies"],
+                "sentence": "Para llegar a todos los volantes, lo más importante es ___."
+            },
+            {
+                "meaning": "백핸드 (로)",
+                "answers": ["el revés", "de revés"],
+                "sentence": "Golpea muy bien de derecha, pero ___ todavía le cuesta."
+            },
+            {
+                "meaning": "반칙 / 폴트",
+                "answers": ["la falta", "falta"],
+                "sentence": "El árbitro pitó ___ porque saqué por encima de la cintura."
+            }
+        ]
+    },
+    {
+        "title": "De turismo (관광·여행지 표현) 🗺️",
+        "date": "2026-05-08",
+        "questions": [
+            {
+                "meaning": "관광하다, 구경 다니다",
+                "answers": ["hacer turismo", "hacer turismo"],
+                "sentence": "Después de la reunión en Madrid, me quedé dos días más para ___."
+            },
+            {
+                "meaning": "바가지를 씌우다 (구어)",
+                "answers": ["clavar", "clavaron"],
+                "sentence": "En ese bar de la playa nos ___ veinte euros por dos refrescos."
+            },
+            {
+                "meaning": "아주 먼 곳에, 외진 곳에 (구어)",
+                "answers": ["en el quinto pino", "en el quinto pino"],
+                "sentence": "El hotel era barato, pero estaba ___ y tardábamos una hora en llegar al centro."
+            },
+            {
+                "meaning": "꼭 가봐야 할 곳, 필수 코스",
+                "answers": ["una visita obligada", "una visita obligada"],
+                "sentence": "La Alhambra es ___ si vas a Granada."
+            },
+            {
+                "meaning": "기념품",
+                "answers": ["el recuerdo", "recuerdos"],
+                "sentence": "Siempre compro ___ para mis compañeros de oficina cuando viajo."
+            },
+            {
+                "meaning": "성수기",
+                "answers": ["la temporada alta", "temporada alta"],
+                "sentence": "En ___ los vuelos a Jeju están carísimos."
+            },
+            {
+                "meaning": "(장소가) 운치 있는, 아기자기한 매력이 있는",
+                "answers": ["con encanto", "con encanto"],
+                "sentence": "Encontramos un pueblecito ___ que casi nadie conoce."
+            },
+            {
+                "meaning": "가이드 투어",
+                "answers": ["la visita guiada", "visita guiada"],
+                "sentence": "Hicimos una ___ por el palacio con una guía que hablaba coreano."
+            },
+            {
+                "meaning": "경치, 전망",
+                "answers": ["las vistas", "vistas"],
+                "sentence": "Desde la terraza del hotel hay unas ___ increíbles al mar."
+            },
+            {
+                "meaning": "짧은 여행, (주말) 짧게 훌쩍 떠나는 여행",
+                "answers": ["la escapada", "escapada"],
+                "sentence": "Este fin de semana nos vamos de ___ a Gyeongju."
+            },
+            {
+                "meaning": "당일치기로 다녀오다",
+                "answers": ["ir y volver en el día", "ir y volver en el día"],
+                "sentence": "Busan está a dos horas y media en KTX, así que se puede ___."
+            },
+            {
+                "meaning": "짐을 가볍게 하고 다니다",
+                "answers": ["ir ligero de equipaje", "ir ligero de equipaje"],
+                "sentence": "Solo llevo una mochila pequeña porque me gusta ___."
+            },
+            {
+                "meaning": "숙소, 머물 곳",
+                "answers": ["el alojamiento", "alojamiento"],
+                "sentence": "Ya tenemos los vuelos, pero todavía nos falta reservar el ___."
+            },
+            {
+                "meaning": "(사람으로) 꽉 찬, 북적이는",
+                "answers": ["abarrotado", "abarrotado"],
+                "sentence": "El palacio Gyeongbokgung estaba ___ de turistas y no se podía ni andar."
+            },
+            {
+                "meaning": "구시가지, 옛 도심",
+                "answers": ["el casco antiguo", "el casco antiguo"],
+                "sentence": "Lo más bonito de Toledo es pasear por ___."
+            }
+        ]
+    },
+    {
+        "title": "Comer fuera (외식 표현) 🍽️",
+        "date": "2026-05-11",
+        "questions": [
+            {
+                "meaning": "한턱내다 / 쏘다 (계산을 대신 내다)",
+                "answers": ["invitar", "invito"],
+                "sentence": "Hoy ___ yo, que me han subido el sueldo."
+            },
+            {
+                "meaning": "포장해 가는 / 테이크아웃",
+                "answers": ["para llevar"],
+                "sentence": "¿Es para tomar aquí o ___?"
+            },
+            {
+                "meaning": "밀폐 용기 / 반찬통 (남은 음식 싸갈 때)",
+                "answers": ["el táper", "táper"],
+                "sentence": "Me llevo lo que sobró en un ___ para comer mañana en la oficina."
+            },
+            {
+                "meaning": "(음식의) 1인분 / 한 접시 양 (나눠 먹는 메뉴 단위)",
+                "answers": ["la ración", "ración"],
+                "sentence": "Pedimos una ___ de calamares para compartir."
+            },
+            {
+                "meaning": "대표 메뉴 / 간판 메뉴",
+                "answers": ["el plato estrella", "plato estrella"],
+                "sentence": "El kimchi jjigae es el ___ de este restaurante."
+            },
+            {
+                "meaning": "단골손님",
+                "answers": ["el cliente habitual", "cliente habitual"],
+                "sentence": "Voy tanto a ese bar que ya soy ___."
+            },
+            {
+                "meaning": "(식당) 자리를 예약하다",
+                "answers": ["reservar mesa", "reservado mesa"],
+                "sentence": "Para la cena de empresa del viernes ya he ___ para doce personas."
+            },
+            {
+                "meaning": "(배가) 터지다 (estar que reviento: 배 터질 것 같다)",
+                "answers": ["reventar", "reviento"],
+                "sentence": "No puedo comer nada más, estoy que ___."
+            },
+            {
+                "meaning": "오늘의 메뉴 (점심 정식 코스, 저렴한 세트)",
+                "answers": ["el menú del día", "menú del día"],
+                "sentence": "En España, a mediodía muchos oficinistas comen el ___ porque es barato."
+            },
+            {
+                "meaning": "계산서",
+                "answers": ["la cuenta", "cuenta"],
+                "sentence": "Ya hemos terminado. Camarero, ¿nos trae la ___?"
+            },
+            {
+                "meaning": "팁",
+                "answers": ["la propina", "propina"],
+                "sentence": "En Corea no se suele dejar ___ en los restaurantes."
+            },
+            {
+                "meaning": "(식사 전에) 살짝 요기하다 / 출출함을 달래다",
+                "answers": ["matar el gusanillo"],
+                "sentence": "Me comí unas galletas para ___ antes de la cena."
+            },
+            {
+                "meaning": "(같은 음식을) 한 번 더 먹다 / 한 그릇 더 하다",
+                "answers": ["repetir", "repetí"],
+                "sentence": "La paella estaba tan buena que ___ dos veces."
+            },
+            {
+                "meaning": "먹성이 좋다 / 대식가다",
+                "answers": ["tener buen saque", "tiene buen saque"],
+                "sentence": "Mi compañero Minho ___: se comió tres platos de bibimbap."
+            },
+            {
+                "meaning": "(갑자기) 먹고 싶은 것 / 당김 (tener antojo de: ~이 엄청 당기다)",
+                "answers": ["el antojo", "antojo"],
+                "sentence": "Esta noche tengo ___ de pollo frito con cerveza."
+            }
+        ]
+    },
+    {
+        "title": "En el médico (병원과 건강 표현) 🏥",
+        "date": "2026-05-18",
+        "questions": [
+            {
+                "meaning": "처방전",
+                "answers": ["la receta", "receta"],
+                "sentence": "Sin ___ no te pueden vender antibióticos en la farmacia."
+            },
+            {
+                "meaning": "증상",
+                "answers": ["el síntoma", "síntomas"],
+                "sentence": "Fiebre, tos y dolor de cabeza son los ___ típicos de la gripe."
+            },
+            {
+                "meaning": "진통제",
+                "answers": ["el analgésico", "analgésico"],
+                "sentence": "Me duele mucho la cabeza. ¿Tienes algún ___ en el bolso?"
+            },
+            {
+                "meaning": "어지러운",
+                "answers": ["mareado", "mareado"],
+                "sentence": "Me levanté de la silla demasiado rápido y me sentí un poco ___."
+            },
+            {
+                "meaning": "토하다",
+                "answers": ["vomitar", "vomitando"],
+                "sentence": "El niño tenía el estómago fatal y estuvo ___ toda la noche."
+            },
+            {
+                "meaning": "(발목·손목 등을) 삐다",
+                "answers": ["torcerse", "torcí"],
+                "sentence": "Bajando las escaleras del metro me ___ el tobillo."
+            },
+            {
+                "meaning": "멍",
+                "answers": ["el moratón", "moratón"],
+                "sentence": "Me di un golpe con la mesa y ahora tengo un ___ en la pierna."
+            },
+            {
+                "meaning": "(몸이) 부은",
+                "answers": ["hinchado", "hinchado"],
+                "sentence": "Después de la caída, tengo el pie tan ___ que no me cabe el zapato."
+            },
+            {
+                "meaning": "(음식이) 탈이 나다, 체하다",
+                "answers": ["sentar mal", "sentó mal"],
+                "sentence": "El marisco de la cena de empresa me ___ y no pude dormir."
+            },
+            {
+                "meaning": "콧물 (sonarse los mocos: 코를 풀다)",
+                "answers": ["los mocos", "mocos"],
+                "sentence": "Estoy resfriado y no paro de sonarme los ___."
+            },
+            {
+                "meaning": "기절하다",
+                "answers": ["desmayarse", "desmayó"],
+                "sentence": "Hacía tanto calor en el metro que una señora se ___."
+            },
+            {
+                "meaning": "진료 예약을 하다",
+                "answers": ["pedir cita", "pedir cita"],
+                "sentence": "Llamé al centro de salud para ___ con el médico."
+            },
+            {
+                "meaning": "회복하다",
+                "answers": ["recuperarse", "recuperarse"],
+                "sentence": "Después de la operación, mi padre tardó un mes en ___."
+            },
+            {
+                "meaning": "전염성이 있는",
+                "answers": ["contagioso", "contagiosa"],
+                "sentence": "No vengas a la oficina, que esta gripe es muy ___."
+            },
+            {
+                "meaning": "병가 (의사 진단에 따른 휴직)",
+                "answers": ["la baja", "baja"],
+                "sentence": "El médico me dio la ___ y no fui a trabajar en toda la semana."
+            }
+        ]
+    },
+    {
+        "title": "Profesiones y oficios (직업과 직업 표현) 💼",
+        "date": "2026-06-01",
+        "questions": [
+            {
+                "meaning": "배관공",
+                "answers": ["el fontanero", "fontanero"],
+                "sentence": "Se ha roto la tubería del baño y tengo que llamar al ___."
+            },
+            {
+                "meaning": "벽돌공, 건설 인부 (집 짓고 벽 쌓는 사람)",
+                "answers": ["el albañil", "albañil"],
+                "sentence": "El ___ está levantando la pared nueva de la cocina."
+            },
+            {
+                "meaning": "IT 담당자, 컴퓨터 기술자 (회사에서 컴퓨터 고쳐 주는 사람)",
+                "answers": ["el informático", "informático"],
+                "sentence": "Mi ordenador del trabajo no arranca; voy a avisar al ___."
+            },
+            {
+                "meaning": "세무·행정 대행 사무소 (세금 신고, 서류 처리를 맡기는 곳)",
+                "answers": ["la gestoría", "gestoría"],
+                "sentence": "No entiendo nada de la renta, así que llevo los papeles a una ___."
+            },
+            {
+                "meaning": "(가게의) 점원 (여자)",
+                "answers": ["la dependienta", "dependienta"],
+                "sentence": "La ___ de la tienda me ayudó a encontrar mi talla."
+            },
+            {
+                "meaning": "인턴, 수습 직원",
+                "answers": ["el becario", "becario"],
+                "sentence": "El nuevo ___ solo tiene un contrato de prácticas de seis meses."
+            },
+            {
+                "meaning": "공무원 (여자)",
+                "answers": ["el funcionario", "funcionaria"],
+                "sentence": "Mi hermana aprobó las oposiciones y ahora es ___ del ayuntamiento."
+            },
+            {
+                "meaning": "공무원 시험을 준비하다",
+                "answers": ["opositar", "opositando"],
+                "sentence": "Lleva dos años ___ para ser profesora en un colegio público."
+            },
+            {
+                "meaning": "자영업자, 프리랜서 (회사에 소속되지 않고 일하는 사람)",
+                "answers": ["el autónomo", "autónomo"],
+                "sentence": "Ahora es ___: trabaja por su cuenta y hace sus propias facturas."
+            },
+            {
+                "meaning": "실업 상태다, 백수다",
+                "answers": ["estar en paro", "está en paro"],
+                "sentence": "Cerraron la fábrica y ahora mi tío ___."
+            },
+            {
+                "meaning": "생계를 꾸리다, 먹고살다",
+                "answers": ["ganarse la vida", "ganó la vida"],
+                "sentence": "Mi padre se ___ como taxista durante treinta años."
+            },
+            {
+                "meaning": "(직업으로) ~일을 하다",
+                "answers": ["dedicarse", "dedicas"],
+                "sentence": "Encantado de conocerte. ¿Y tú a qué te ___?"
+            },
+            {
+                "meaning": "일, 직장 (구어)",
+                "answers": ["el curro", "curro"],
+                "sentence": "Mañana madrugo, que entro al ___ a las siete."
+            },
+            {
+                "meaning": "파트타임, 반나절 근무",
+                "answers": ["media jornada"],
+                "sentence": "Trabajo a ___ por las mañanas y por la tarde estudio."
+            },
+            {
+                "meaning": "배달원, 택배 기사",
+                "answers": ["el repartidor", "repartidor"],
+                "sentence": "El ___ ha dejado el paquete en la portería."
+            }
+        ]
+    },
+    {
+        "title": "Material de oficina (사무용품) 📎",
+        "date": "2026-06-08",
+        "questions": [
+            {
+                "meaning": "형광펜",
+                "answers": ["el subrayador", "subrayador"],
+                "sentence": "Para estudiar, paso el ___ fosforito por las frases importantes."
+            },
+            {
+                "meaning": "서류 파쇄기",
+                "answers": ["la trituradora", "trituradora"],
+                "sentence": "Los papeles con datos personales van directos a la ___."
+            },
+            {
+                "meaning": "압정",
+                "answers": ["la chincheta", "chincheta"],
+                "sentence": "Sujeta el cartel al corcho con una ___."
+            },
+            {
+                "meaning": "스테이플러 (호치키스)",
+                "answers": ["la grapadora", "grapadora"],
+                "sentence": "Se han acabado las grapas de la ___."
+            },
+            {
+                "meaning": "스카치테이프 (투명 테이프)",
+                "answers": ["el celo", "celo"],
+                "sentence": "Pega el aviso en la puerta con un poco de ___."
+            },
+            {
+                "meaning": "수정액 (화이트)",
+                "answers": ["el típex", "típex"],
+                "sentence": "Me he equivocado en una letra, pero la tapo con ___."
+            },
+            {
+                "meaning": "연필깎이",
+                "answers": ["el sacapuntas", "sacapuntas"],
+                "sentence": "Se me ha roto la punta del lápiz. ¿Tienes un ___?"
+            },
+            {
+                "meaning": "고무줄 (고무 밴드)",
+                "answers": ["la goma elástica", "goma elástica"],
+                "sentence": "Ata el montón de tarjetas con una ___."
+            },
+            {
+                "meaning": "게시판",
+                "answers": ["el tablón de anuncios", "tablón de anuncios"],
+                "sentence": "El calendario de vacaciones está colgado en el ___ de la oficina."
+            },
+            {
+                "meaning": "명함",
+                "answers": ["la tarjeta de visita", "tarjeta de visita"],
+                "sentence": "En Corea, la ___ se entrega con las dos manos."
+            },
+            {
+                "meaning": "A4 용지 (복사용 종이 한 장)",
+                "answers": ["el folio", "folios"],
+                "sentence": "La impresora no tiene papel; trae un paquete de ___."
+            },
+            {
+                "meaning": "펀치 (구멍 뚫는 기구)",
+                "answers": ["la perforadora", "perforadora"],
+                "sentence": "Hazles dos agujeros a las hojas con la ___ y guárdalas."
+            },
+            {
+                "meaning": "서류철, 폴더",
+                "answers": ["la carpeta", "carpeta"],
+                "sentence": "Guarda todos los recibos en esta ___ azul."
+            },
+            {
+                "meaning": "볼펜 (구어)",
+                "answers": ["el boli", "boli"],
+                "sentence": "¿Me prestas un ___ para firmar el contrato?"
+            },
+            {
+                "meaning": "복사하다 (복사본을 뽑다)",
+                "answers": ["sacar fotocopias", "sacar fotocopias"],
+                "sentence": "Antes de la reunión, tengo que ___ del informe para todo el equipo."
+            }
+        ]
+    },
+    {
+        "title": "Al volante (운전과 교통 표현) 🚗",
+        "date": "2026-06-15",
+        "questions": [
+            {
+                "meaning": "교통 체증, 차 막힘",
+                "answers": ["el atasco", "atasco"],
+                "sentence": "Hay un ___ tremendo en la autopista; voy a llegar tarde a la oficina."
+            },
+            {
+                "meaning": "출퇴근 시간, 러시아워",
+                "answers": ["la hora punta", "hora punta"],
+                "sentence": "En ___, el autobús tarda el doble en llegar a Gangnam."
+            },
+            {
+                "meaning": "운전면허증",
+                "answers": ["el carné de conducir", "carné de conducir"],
+                "sentence": "Me saqué el ___ a los veinte años, pero casi no conduzco."
+            },
+            {
+                "meaning": "벌금, 과태료 (딱지)",
+                "answers": ["la multa", "multa"],
+                "sentence": "Me pusieron una ___ por dejar el coche en doble fila."
+            },
+            {
+                "meaning": "(타이어가) 펑크 나다",
+                "answers": ["pinchar", "pinchó"],
+                "sentence": "Se nos ___ una rueda en plena autopista."
+            },
+            {
+                "meaning": "견인차 (레커차)",
+                "answers": ["la grúa", "grúa"],
+                "sentence": "Si dejas el coche aquí, se lo lleva la ___."
+            },
+            {
+                "meaning": "횡단보도",
+                "answers": ["el paso de cebra", "paso de cebra"],
+                "sentence": "Cruza siempre por el ___, aunque tengas prisa."
+            },
+            {
+                "meaning": "안전벨트를 매다",
+                "answers": ["abrocharse el cinturón", "abróchate"],
+                "sentence": "Antes de salir, ___ el cinturón, por favor."
+            },
+            {
+                "meaning": "(앞차를) 추월하다",
+                "answers": ["adelantar", "adelanto"],
+                "sentence": "Ese camión va lentísimo, ¿lo ___?"
+            },
+            {
+                "meaning": "경적을 울리다 (빵빵거리다)",
+                "answers": ["pitar"],
+                "sentence": "El taxista no dejaba de ___ en medio del tráfico."
+            },
+            {
+                "meaning": "후진하다",
+                "answers": ["dar marcha atrás"],
+                "sentence": "La calle no tenía salida y tuve que ___."
+            },
+            {
+                "meaning": "(차가) 시동이 꺼지다 (주로 수동 기어 차에서)",
+                "answers": ["calarse", "cala"],
+                "sentence": "Soy novato y el coche se me ___ en cada semáforo."
+            },
+            {
+                "meaning": "신호를 위반하다 (신호를 무시하고 지나가다)",
+                "answers": ["saltarse un semáforo", "se saltó un semáforo"],
+                "sentence": "El taxista ___ en rojo y casi chocamos."
+            },
+            {
+                "meaning": "음주 단속",
+                "answers": ["el control de alcoholemia", "control de alcoholemia"],
+                "sentence": "Había un ___ a la salida del restaurante; menos mal que no bebí."
+            },
+            {
+                "meaning": "엄청 빠르게, 쌩쌩 (구어)",
+                "answers": ["a toda pastilla"],
+                "sentence": "Iba ___ por la autopista y me pilló el radar."
+            }
+        ]
+    },
+    {
+        "title": "El banco y el dinero (은행·금융 표현) 💰",
+        "date": "2026-06-22",
+        "questions": [
+            {
+                "meaning": "(은행 계좌에) 입금하다",
+                "answers": ["ingresar"],
+                "sentence": "Mañana tengo que ___ en mi cuenta el dinero que me dio mi abuela."
+            },
+            {
+                "meaning": "현금인출기 (ATM)",
+                "answers": ["el cajero", "cajero"],
+                "sentence": "No llevo efectivo, voy a sacar dinero del ___ de la esquina."
+            },
+            {
+                "meaning": "이체하다, 송금하다",
+                "answers": ["hacer una transferencia", "hago una transferencia"],
+                "sentence": "Ahora mismo te ___ con lo de la cena."
+            },
+            {
+                "meaning": "잔액, 잔고",
+                "answers": ["el saldo", "saldo"],
+                "sentence": "Solo me quedan treinta euros de ___ en la cuenta."
+            },
+            {
+                "meaning": "이자율, 금리",
+                "answers": ["el tipo de interés", "tipo de interés"],
+                "sentence": "El banco ha subido el ___ y ahora pago más cada mes."
+            },
+            {
+                "meaning": "주택담보대출 (집 살 때 받는 대출)",
+                "answers": ["la hipoteca", "hipoteca"],
+                "sentence": "Todavía me quedan quince años para terminar de pagar la ___ del piso."
+            },
+            {
+                "meaning": "(은행) 수수료",
+                "answers": ["la comisión", "comisión"],
+                "sentence": "Este banco me cobra una ___ por cada transferencia."
+            },
+            {
+                "meaning": "할부로",
+                "answers": ["a plazos"],
+                "sentence": "Me compré el portátil ___ porque no tenía todo el dinero."
+            },
+            {
+                "meaning": "일시불로, 한 번에 다 내고",
+                "answers": ["al contado"],
+                "sentence": "Pagó el coche ___, todo de una vez."
+            },
+            {
+                "meaning": "(계좌가) 마이너스다, 적자다",
+                "answers": ["estar en números rojos", "está en números rojos"],
+                "sentence": "Este mes he gastado demasiado y mi cuenta ___."
+            },
+            {
+                "meaning": "저축하다, 돈을 모으다",
+                "answers": ["ahorrar", "ahorrando"],
+                "sentence": "Estoy ___ para irme de viaje a España el año que viene."
+            },
+            {
+                "meaning": "(은행·카드) 거래 내역서, 명세서",
+                "answers": ["el extracto", "extracto"],
+                "sentence": "En el ___ del banco aparecen todos los movimientos de la tarjeta."
+            },
+            {
+                "meaning": "(공과금 등을) 자동이체로 등록하다",
+                "answers": ["domiciliar", "domiciliado"],
+                "sentence": "He ___ los recibos de la luz y del agua para no olvidarme de pagarlos."
+            },
+            {
+                "meaning": "(돈을) 빚지다, 갚아야 하다",
+                "answers": ["deber", "debo"],
+                "sentence": "Te ___ veinte euros del taxi de ayer, ¿te los paso por Bizum?"
+            },
+            {
+                "meaning": "빈털터리다, 돈이 한 푼도 없다 (구어)",
+                "answers": ["estar sin blanca", "estoy sin blanca"],
+                "sentence": "No puedo salir este finde, ___ hasta que cobre."
+            }
+        ]
+    },
+    {
+        "title": "En la administración (관공서와 행정 절차) 🏛️",
+        "date": "2026-06-29",
+        "questions": [
+            {
+                "meaning": "시청 (시의 행정 기관)",
+                "answers": ["el ayuntamiento", "ayuntamiento"],
+                "sentence": "Hoy el alcalde da un discurso en la plaza del ___."
+            },
+            {
+                "meaning": "(새 주소에) 전입 신고하다, 주민 등록하다",
+                "answers": ["empadronarse", "empadronarme"],
+                "sentence": "Acabo de mudarme a Madrid y tengo que ___ cuanto antes."
+            },
+            {
+                "meaning": "국세청, 세무서 (세금 담당 기관)",
+                "answers": ["Hacienda"],
+                "sentence": "Este año ___ me devuelve 300 euros."
+            },
+            {
+                "meaning": "소득세 신고 (한국의 연말정산·종합소득세 신고에 해당)",
+                "answers": ["la declaración de la renta", "la declaración de la renta"],
+                "sentence": "En abril empieza el plazo para hacer ___."
+            },
+            {
+                "meaning": "(관공서·은행의) 창구",
+                "answers": ["la ventanilla", "ventanilla"],
+                "sentence": "Para entregar los documentos, pase por la ___ número 3."
+            },
+            {
+                "meaning": "서류 작업, 번거로운 행정 처리",
+                "answers": ["el papeleo", "papeleo"],
+                "sentence": "Abrir una empresa aquí implica muchísimo ___."
+            },
+            {
+                "meaning": "번호표를 뽑다",
+                "answers": ["sacar número"],
+                "sentence": "Al llegar a Correos, tienes que ___ en la máquina y esperar tu turno."
+            },
+            {
+                "meaning": "(사본이 원본과 같다고) 원본 대조 인증을 받다",
+                "answers": ["compulsar"],
+                "sentence": "Necesito ___ una copia del título para la solicitud."
+            },
+            {
+                "meaning": "(서류·양식을) 작성하다, 기입하다",
+                "answers": ["rellenar", "rellene"],
+                "sentence": "Por favor, ___ este impreso con letra mayúscula."
+            },
+            {
+                "meaning": "(여권·신분증 등을) 갱신하다",
+                "answers": ["renovar", "renovarlo"],
+                "sentence": "Mi pasaporte caduca en marzo, así que tengo que ___ pronto."
+            },
+            {
+                "meaning": "경찰서",
+                "answers": ["la comisaría", "comisaría"],
+                "sentence": "Me robaron la cartera y fui a la ___ a poner una denuncia."
+            },
+            {
+                "meaning": "법원",
+                "answers": ["el juzgado", "juzgado"],
+                "sentence": "Mañana tengo que declarar como testigo en el ___."
+            },
+            {
+                "meaning": "등기우편",
+                "answers": ["la carta certificada", "carta certificada"],
+                "sentence": "Me ha llegado una ___ y tengo que firmar al recogerla."
+            },
+            {
+                "meaning": "(서류·신분 등이) 제대로 갖춰져 있다, 규정에 맞다",
+                "answers": ["estar en regla", "están en regla"],
+                "sentence": "Antes de viajar, comprueba que tus papeles ___."
+            },
+            {
+                "meaning": "\"내일 다시 오세요\" (관공서가 일을 계속 미룰 때 비꼬는 말)",
+                "answers": ["Vuelva usted mañana"],
+                "sentence": "En esa oficina siempre te dicen \"___\" y nunca terminas nada."
+            }
+        ]
+    },
+    {
+        "title": "En la óptica (안경점과 시력 표현) 👓",
+        "date": "2026-07-06",
+        "questions": [
+            {
+                "meaning": "안경테",
+                "answers": ["la montura", "montura"],
+                "sentence": "Me gusta esta ___ negra; es ligera y me queda bien con la cara redonda."
+            },
+            {
+                "meaning": "안경알 (안경 렌즈)",
+                "answers": ["los cristales", "cristales"],
+                "sentence": "Los ___ de mis gafas están rayados, así que voy a cambiarlos."
+            },
+            {
+                "meaning": "안경다리 (귀에 걸치는 부분)",
+                "answers": ["la patilla", "patilla"],
+                "sentence": "Se me ha roto una ___ de las gafas y ahora se me caen todo el rato."
+            },
+            {
+                "meaning": "시력 검사를 받다 (안경 도수를 재다)",
+                "answers": ["graduarse la vista", "graduarme la vista"],
+                "sentence": "Hace dos años que no voy a la óptica a ___; creo que necesito gafas nuevas."
+            },
+            {
+                "meaning": "(안경·렌즈의) 도수",
+                "answers": ["la graduación", "graduación"],
+                "sentence": "Me ha subido la ___ y ahora tengo tres dioptrías."
+            },
+            {
+                "meaning": "근시의 (가까운 것만 잘 보이는)",
+                "answers": ["miope"],
+                "sentence": "Soy ___, así que veo bien de cerca pero no leo las pantallas del metro."
+            },
+            {
+                "meaning": "콘택트렌즈 (스페인 일상어)",
+                "answers": ["las lentillas", "lentillas"],
+                "sentence": "Para jugar al fútbol con los compañeros, uso ___ en vez de gafas."
+            },
+            {
+                "meaning": "(렌즈) 세척액 / 보존액",
+                "answers": ["el líquido", "líquido"],
+                "sentence": "Se me ha acabado el ___ de las lentillas; tengo que comprar un bote."
+            },
+            {
+                "meaning": "(렌즈를 눈에) 끼다 / (안경을) 쓰다",
+                "answers": ["ponerse", "ponerme"],
+                "sentence": "Por la mañana, antes de salir de casa, tardo diez minutos en ___ las lentillas."
+            },
+            {
+                "meaning": "(안경을) 벗다 / (렌즈를) 빼다",
+                "answers": ["quitarse", "se quitó"],
+                "sentence": "En la foto de grupo, Minsu ___ las gafas para salir mejor."
+            },
+            {
+                "meaning": "눈부심 방지 (코팅)",
+                "answers": ["antirreflejante"],
+                "sentence": "Pedí los cristales con ___ porque trabajo muchas horas con el ordenador."
+            },
+            {
+                "meaning": "안경닦이 (천)",
+                "answers": ["la gamuza", "gamuza"],
+                "sentence": "Siempre llevo una ___ en la funda para limpiar las gafas."
+            },
+            {
+                "meaning": "흐릿하게 보이다",
+                "answers": ["ver borroso", "veo borroso"],
+                "sentence": "Si me quito las gafas, ___ y no puedo leer los subtítulos."
+            },
+            {
+                "meaning": "눈이 엄청 나쁘다 (아무것도 안 보인다, 구어)",
+                "answers": ["no ver tres en un burro", "no ve tres en un burro"],
+                "sentence": "Mi jefe dice que ve perfectamente, pero sin gafas ___."
+            },
+            {
+                "meaning": "(안경에) 김이 서리다",
+                "answers": ["empañarse", "empañan"],
+                "sentence": "Al entrar en el metro en invierno, se me ___ las gafas."
+            }
+        ]
+    },
+    {
+        "title": "En el aeropuerto (공항 표현) ✈️",
+        "date": "2026-07-13",
+        "questions": [
+            {
+                "meaning": "짐을 싸다 (여행 가방을 꾸리다)",
+                "answers": ["hacer la maleta", "hago la maleta"],
+                "sentence": "Siempre ___ la noche antes de viajar."
+            },
+            {
+                "meaning": "(수하물을) 부치다 / 맡기다",
+                "answers": ["facturar", "facturarla"],
+                "sentence": "Esta maleta es muy grande, tengo que ___ en el mostrador."
+            },
+            {
+                "meaning": "기내 수하물 (들고 타는 짐)",
+                "answers": ["el equipaje de mano", "equipaje de mano"],
+                "sentence": "Solo llevo una mochila pequeña como ___."
+            },
+            {
+                "meaning": "탑승권",
+                "answers": ["la tarjeta de embarque", "la tarjeta de embarque"],
+                "sentence": "Ya tengo ___ en el móvil, no hace falta imprimirla."
+            },
+            {
+                "meaning": "탑승구 (게이트)",
+                "answers": ["la puerta de embarque", "la puerta de embarque"],
+                "sentence": "Nos vemos en ___ número 12 a las ocho."
+            },
+            {
+                "meaning": "보안 검색대",
+                "answers": ["el control de seguridad", "el control de seguridad"],
+                "sentence": "En ___ tienes que sacar el portátil y pasar por el arco."
+            },
+            {
+                "meaning": "이륙하다",
+                "answers": ["despegar", "despegó"],
+                "sentence": "El avión ___ de Incheon a las nueve y llegó a Madrid por la tarde."
+            },
+            {
+                "meaning": "착륙하다",
+                "answers": ["aterrizar", "aterrice"],
+                "sentence": "Te escribo en cuanto el avión ___ en Madrid."
+            },
+            {
+                "meaning": "경유하다 (중간에 다른 공항에 들르다)",
+                "answers": ["hacer escala", "hace escala"],
+                "sentence": "Mi vuelo a Lima no es directo, ___ en Ámsterdam."
+            },
+            {
+                "meaning": "(비행기가) 지연되다 / 늦어지다",
+                "answers": ["ir con retraso", "va con retraso"],
+                "sentence": "Nuestro vuelo ___ por la niebla, así que llegaremos tarde."
+            },
+            {
+                "meaning": "비행기를 놓치다",
+                "answers": ["perder el vuelo", "perdí el vuelo"],
+                "sentence": "Me quedé dormido y ___ a Jeju."
+            },
+            {
+                "meaning": "(비행기에) 탑승하다",
+                "answers": ["embarcar", "embarcar"],
+                "sentence": "Los pasajeros del vuelo a Tokio ya pueden ___ por la puerta 5."
+            },
+            {
+                "meaning": "(사람을) 데리러 가다 / 마중 나가다",
+                "answers": ["ir a buscar", "voy a buscar"],
+                "sentence": "No cojas un taxi, yo te ___ al aeropuerto."
+            },
+            {
+                "meaning": "세관",
+                "answers": ["la aduana", "la aduana"],
+                "sentence": "Al volver de Europa, tuvimos que declarar el vino en ___."
+            },
+            {
+                "meaning": "수하물 초과 (무게 초과 요금)",
+                "answers": ["el exceso de equipaje", "exceso de equipaje"],
+                "sentence": "Mi maleta pesaba 28 kilos y tuve que pagar ___."
+            }
+        ]
+    },
+    {
+        "title": "Expresiones coloquiales (원어민 구어 표현) 🗣️",
+        "date": "2026-07-20",
+        "questions": [
+            {
+                "meaning": "(변명, 거짓말 등을) 믿다 / 곧이듣다",
+                "answers": ["tragarse", "tragó"],
+                "sentence": "Le dije al jefe que había un atasco, pero no se lo ___."
+            },
+            {
+                "meaning": "아쉬워라! / 이게 웬 날벼락이야! (실망스러운 상황)",
+                "answers": ["¡Qué faena!"],
+                "sentence": "—Ya no quedan entradas para el concierto. —___ Con las ganas que tenía."
+            },
+            {
+                "meaning": "(갑자기) 연락을 끊다 / 잠수 타다",
+                "answers": ["desaparecer del mapa", "desapareció del mapa"],
+                "sentence": "Después de la segunda cita, Minsu ___ y no contestó más mensajes."
+            },
+            {
+                "meaning": "(일, 약속 등에서) 슬쩍 빠지다 / 땡땡이치다",
+                "answers": ["escaquearse", "escaquea"],
+                "sentence": "Siempre que hay que quedarse hasta tarde, mi compañero se ___."
+            },
+            {
+                "meaning": "하소연하다 / 속에 있는 말을 털어놓다",
+                "answers": ["desahogarse", "desahogarme"],
+                "sentence": "Hoy he tenido un día horrible; necesito ___ con alguien."
+            },
+            {
+                "meaning": "삐친 / 언짢은 (서운해서 화가 난)",
+                "answers": ["mosqueado", "mosqueada"],
+                "sentence": "Jiwoo está ___ porque no la invitamos a la cena."
+            },
+            {
+                "meaning": "수상한 / 위험해 보이는 / 상태가 안 좋은",
+                "answers": ["chungo"],
+                "sentence": "No me gusta nada ese callejón por la noche; es un poco ___."
+            },
+            {
+                "meaning": "그저 그런 / 이도 저도 아닌",
+                "answers": ["ni fu ni fa"],
+                "sentence": "—¿Qué tal la peli? —Pues ___, ni buena ni mala."
+            },
+            {
+                "meaning": "티 내지 않다 / 아닌 척하다",
+                "answers": ["disimular", "disimula"],
+                "sentence": "Le gusta su compañera de trabajo, pero lo ___ muy bien."
+            },
+            {
+                "meaning": "직감 / 왠지 그럴 것 같은 느낌",
+                "answers": ["corazonada"],
+                "sentence": "No sé por qué, pero tengo la ___ de que hoy nos van a dar buenas noticias."
+            },
+            {
+                "meaning": "(결정적인 순간에) 살려 주다 / 큰 도움이 되다",
+                "answers": ["salvar la vida", "salvado la vida"],
+                "sentence": "¡Gracias por prestarme el cargador antes de la reunión! Me has ___."
+            },
+            {
+                "meaning": "(뭔가) 함정이 있다 / 속셈이 있다",
+                "answers": ["haber gato encerrado", "gato encerrado"],
+                "sentence": "¿Un piso en el centro de Seúl por 300 euros? Aquí hay ___."
+            },
+            {
+                "meaning": "제대로 된 / 번듯한 (부족함 없이)",
+                "answers": ["como Dios manda"],
+                "sentence": "Después de tanto ramen, hoy quiero una comida ___."
+            },
+            {
+                "meaning": "(구어) 마음에 들다 / 멋지다",
+                "answers": ["molar", "mola"],
+                "sentence": "Me ___ mucho tu chaqueta nueva, ¿dónde la compraste?"
+            },
+            {
+                "meaning": "뻔뻔하다 / 염치가 없다",
+                "answers": ["tener morro", "morro"],
+                "sentence": "Se fue a casa a las tres y me dejó todo su trabajo. ¡Qué ___ tiene!"
+            }
+        ]
+    },
+    {
+        "title": "Valorar y negociar (평가·협상할 때 쓰는 구어 표현) 🗣️",
+        "date": "2026-07-27",
+        "questions": [
+            {
+                "meaning": "바가지 / 사기 (터무니없이 비싼 것)",
+                "answers": ["el timo", "timo"],
+                "sentence": "Nos han cobrado quince euros por un café. ¡Es un ___!"
+            },
+            {
+                "meaning": "횡재 / 싸고 좋은 물건 (득템)",
+                "answers": ["el chollo", "chollo"],
+                "sentence": "¡Qué ___! Compré unas zapatillas de marca a mitad de precio."
+            },
+            {
+                "meaning": "실망하다 / 허탈해지다 (기대가 어긋남)",
+                "answers": ["llevarse un chasco", "chasco"],
+                "sentence": "Esperaba mucho del concierto, pero me llevé un ___."
+            },
+            {
+                "meaning": "오해 / 착오 (서로 잘못 알아들음)",
+                "answers": ["el malentendido", "malentendido"],
+                "sentence": "Perdona, fue un ___: pensaba que la reunión era el jueves."
+            },
+            {
+                "meaning": "꼭 필요한 / 필수인",
+                "answers": ["imprescindible"],
+                "sentence": "La crema solar es ___ si vas a la playa en agosto."
+            },
+            {
+                "meaning": "(친구·지인끼리의) 모임 / 번개",
+                "answers": ["la quedada", "quedada"],
+                "sentence": "El sábado hay una ___ con los compañeros de la universidad."
+            },
+            {
+                "meaning": "판도를 바꾸다 / 획기적인 전환점이 되다",
+                "answers": ["marcar un antes y un después", "marcado"],
+                "sentence": "El teletrabajo ha ___ un antes y un después en mi empresa."
+            },
+            {
+                "meaning": "이득을 보다 (모두 이기면 윈윈)",
+                "answers": ["salir ganando", "salimos"],
+                "sentence": "Con este acuerdo, ___ ganando todos."
+            },
+            {
+                "meaning": "장단점 / 일장일단",
+                "answers": ["los pros y los contras", "pros"],
+                "sentence": "Antes de cambiar de trabajo, piensa bien en los ___ y los contras."
+            },
+            {
+                "meaning": "모조품인 / 짝퉁인",
+                "answers": ["de imitación", "imitación"],
+                "sentence": "Ese bolso parece de Gucci, pero es de ___."
+            },
+            {
+                "meaning": "양보할 수 없는 / 협상 불가인",
+                "answers": ["innegociable"],
+                "sentence": "Lo siento, ese punto es ___. No vamos a cambiar nada."
+            },
+            {
+                "meaning": "믿고 찾는 / 단골로 의지하는",
+                "answers": ["de confianza", "confianza"],
+                "sentence": "Cuando se me rompe algo en casa, llamo a mi fontanero de ___."
+            },
+            {
+                "meaning": "후속 점검 / 진행 상황 확인",
+                "answers": ["el seguimiento", "seguimiento"],
+                "sentence": "La semana que viene hacemos una reunión de ___ del proyecto."
+            },
+            {
+                "meaning": "승인 / 결재 (OK 사인)",
+                "answers": ["el visto bueno", "visto bueno"],
+                "sentence": "Ya tenemos el ___ del jefe, así que podemos empezar."
+            },
+            {
+                "meaning": "밀고 당기기 (협상에서의 줄다리기)",
+                "answers": ["el tira y afloja", "tira y afloja"],
+                "sentence": "Después de mucho ___, por fin firmamos el contrato."
+            }
+        ]
+    },
+    {
+        "title": "De casa al curro (출퇴근과 운전 표현) 🚙",
+        "date": "2026-08-03",
+        "questions": [
+            {
+                "meaning": "급브레이크를 밟다",
+                "answers": ["frenar en seco", "frené en seco"],
+                "sentence": "Un gato cruzó la calle de repente y ___."
+            },
+            {
+                "meaning": "과속 방지턱",
+                "answers": ["el badén", "badén"],
+                "sentence": "Reduce la velocidad, que hay un ___ delante del colegio."
+            },
+            {
+                "meaning": "우회로 (공사 등으로 길이 막혔을 때)",
+                "answers": ["el desvío", "desvío"],
+                "sentence": "La calle está cortada por obras y han puesto un ___."
+            },
+            {
+                "meaning": "기름이 다 떨어지다",
+                "answers": ["quedarse sin gasolina", "me quedé sin gasolina"],
+                "sentence": "Se me encendió la luz de la reserva, no paré y al final ___ en la autopista."
+            },
+            {
+                "meaning": "카풀하다, 차를 같이 타다",
+                "answers": ["compartir coche", "compartimos coche"],
+                "sentence": "Para ahorrar, mis compañeros y yo ___ para ir a la oficina."
+            },
+            {
+                "meaning": "주유하다, 기름을 넣다",
+                "answers": ["repostar"],
+                "sentence": "El depósito está casi vacío; paramos en la gasolinera para ___."
+            },
+            {
+                "meaning": "(도로의) 갓길",
+                "answers": ["el arcén", "arcén"],
+                "sentence": "Si tienes una avería, para en el ___ y pon los triángulos."
+            },
+            {
+                "meaning": "차선을 바꾸다",
+                "answers": ["cambiar de carril"],
+                "sentence": "Pon el intermitente antes de ___."
+            },
+            {
+                "meaning": "로터리, 회전 교차로",
+                "answers": ["la rotonda", "rotonda"],
+                "sentence": "En la ___, gira a la derecha en la segunda salida."
+            },
+            {
+                "meaning": "환승하다, 갈아타다",
+                "answers": ["hacer transbordo"],
+                "sentence": "Para llegar a Gangnam tengo que ___ a la línea 2."
+            },
+            {
+                "meaning": "교통 정기권",
+                "answers": ["el abono transporte", "abono transporte"],
+                "sentence": "Con el ___ mensual puedo coger el metro las veces que quiera."
+            },
+            {
+                "meaning": "(지하철·버스가) 콩나물시루처럼 꽉 끼어 가다",
+                "answers": ["ir como sardinas en lata", "como sardinas en lata"],
+                "sentence": "En hora punta, en el metro de Seúl vamos ___."
+            },
+            {
+                "meaning": "통행료, 톨게이트",
+                "answers": ["el peaje", "peaje"],
+                "sentence": "Esta autopista es de ___, así que ten la tarjeta preparada."
+            },
+            {
+                "meaning": "지름길",
+                "answers": ["el atajo", "atajo"],
+                "sentence": "Si cogemos este ___, llegamos diez minutos antes."
+            },
+            {
+                "meaning": "운전이 서툰 사람 (주말에만 운전하는 사람처럼 느리고 어설픈 운전자)",
+                "answers": ["el conductor de domingo", "conductor de domingo"],
+                "sentence": "Ese tío va a 40 por la autopista, ¡es un ___!"
+            }
+        ]
+    },
+    {
+        "title": "Ligar y relaciones (요즘 연애·썸 표현) 💘",
+        "date": "2026-08-10",
+        "questions": [
+            {
+                "meaning": "(이성에게) 작업 걸다, 꼬시다",
+                "answers": ["ligar"],
+                "sentence": "Mi compañero se descargó una app de citas para ___."
+            },
+            {
+                "meaning": "대놓고 호감을 표시하다, 추파를 던지다",
+                "answers": ["tirar los tejos", "tirando los tejos"],
+                "sentence": "Siempre te trae café y te sonríe. ¡Te está ___!"
+            },
+            {
+                "meaning": "(고백·데이트 신청을) 퇴짜 놓다",
+                "answers": ["dar calabazas", "dio calabazas"],
+                "sentence": "Le pedí salir cara a cara y me ___: me dijo que no."
+            },
+            {
+                "meaning": "~에게 홀딱 반해 있다",
+                "answers": ["estar colado por", "está colado por"],
+                "sentence": "Mi hermano ___ su compañera de piso; no para de hablar de ella."
+            },
+            {
+                "meaning": "읽씹하다 (메시지를 읽고 답장 안 하다)",
+                "answers": ["dejar en visto", "dejó en visto"],
+                "sentence": "Leyó mi mensaje a las diez, pero me ___. ¡Ni un emoji!"
+            },
+            {
+                "meaning": "핑계 대며 질질 끌다 (간만 보다)",
+                "answers": ["dar largas", "dando largas"],
+                "sentence": "Cada vez que le propongo quedar, pone una excusa. Me está ___."
+            },
+            {
+                "meaning": "가벼운 만남, 잠깐 즐기는 연애 상대",
+                "answers": ["el rollo", "rollo"],
+                "sentence": "No es mi novio, solo es un ___ de verano."
+            },
+            {
+                "meaning": "스킨십도 하는 친구 (친구 이상 연인 미만)",
+                "answers": ["el amigo con derecho a roce", "amigo con derecho a roce"],
+                "sentence": "No son pareja; él es su ___, nada más."
+            },
+            {
+                "meaning": "(관계가) 진지하다, 진지하게 사귀다",
+                "answers": ["ir en serio", "va en serio"],
+                "sentence": "Llevamos un año juntos y creo que lo nuestro ___."
+            },
+            {
+                "meaning": "바람피우다",
+                "answers": ["poner los cuernos", "puso los cuernos"],
+                "sentence": "Ella lo dejó porque él le ___ con una compañera de trabajo."
+            },
+            {
+                "meaning": "(연애에서) 해로운, 집착하고 통제하는",
+                "answers": ["tóxico"],
+                "sentence": "Te revisa el móvil y no te deja ver a tus amigos. ¡Es muy ___!"
+            },
+            {
+                "meaning": "첫눈에 반함",
+                "answers": ["el flechazo", "flechazo"],
+                "sentence": "La vi en el metro y fue un ___: me enamoré al instante."
+            },
+            {
+                "meaning": "새 사랑으로 옛 사랑을 잊는다 (리바운드)",
+                "answers": ["un clavo saca otro clavo"],
+                "sentence": "Cortó con su novia y ya sale con otra. Ya sabes: ___."
+            },
+            {
+                "meaning": "(연인과) 헤어지다",
+                "answers": ["cortar", "cortado"],
+                "sentence": "¿Sabes que Minho y su novia han ___? Llevaban cinco años."
+            },
+            {
+                "meaning": "튕기다, 쉽게 응하지 않다",
+                "answers": ["hacerse de rogar", "se hace de rogar"],
+                "sentence": "Sé que le gusto, pero siempre ___ antes de aceptar una cita."
+            }
+        ]
+    },
+    {
+        "title": "Buscando piso (집 구하기·부동산) 🏠",
+        "date": "2026-08-18",
+        "questions": [
+            {
+                "meaning": "집주인 (세를 놓는 사람)",
+                "answers": ["el casero", "casero"],
+                "sentence": "El ___ nos ha subido el alquiler otra vez."
+            },
+            {
+                "meaning": "세입자",
+                "answers": ["el inquilino", "inquilino"],
+                "sentence": "El casero busca un ___ que no tenga mascotas."
+            },
+            {
+                "meaning": "보증금 (계약할 때 맡기는 돈)",
+                "answers": ["la fianza", "fianza"],
+                "sentence": "Cuando dejé el piso, el casero no me devolvió la ___ porque había una mancha en la pared."
+            },
+            {
+                "meaning": "월세 / 집세 (임대료)",
+                "answers": ["el alquiler", "alquiler"],
+                "sentence": "En Seúl el ___ de un piso pequeño en el centro es carísimo."
+            },
+            {
+                "meaning": "가구가 딸린 (풀옵션의)",
+                "answers": ["amueblado"],
+                "sentence": "El piso está ___, así que no tengo que comprar ni cama ni sofá."
+            },
+            {
+                "meaning": "관리비 (아파트·건물 공용 비용)",
+                "answers": ["los gastos de comunidad", "gastos de comunidad"],
+                "sentence": "Además del alquiler, pago 50 euros al mes de ___."
+            },
+            {
+                "meaning": "이사",
+                "answers": ["la mudanza", "mudanza"],
+                "sentence": "Este sábado tengo ___ y necesito ayuda con las cajas."
+            },
+            {
+                "meaning": "(다른 사람과) 집을 같이 쓰다, 셰어하다",
+                "answers": ["compartir piso"],
+                "sentence": "Para ahorrar, muchos jóvenes prefieren ___ con amigos."
+            },
+            {
+                "meaning": "부동산 중개소",
+                "answers": ["la inmobiliaria", "inmobiliaria"],
+                "sentence": "Encontré este piso a través de una ___ del barrio."
+            },
+            {
+                "meaning": "햇빛이 잘 드는, 밝은",
+                "answers": ["luminoso"],
+                "sentence": "Me encanta este salón porque es muy ___ y entra mucho sol por la mañana."
+            },
+            {
+                "meaning": "(집에 딸린) 창고, 수납 공간",
+                "answers": ["el trastero", "trastero"],
+                "sentence": "Guardamos las bicis y las maletas de invierno en el ___ del sótano."
+            },
+            {
+                "meaning": "(법적으로) 퇴거시키다, 집에서 내쫓다",
+                "answers": ["desahuciar"],
+                "sentence": "Si no pagas el alquiler durante varios meses, te pueden ___."
+            },
+            {
+                "meaning": "(집을 살 때 내는) 계약금, 선금",
+                "answers": ["la entrada", "entrada"],
+                "sentence": "Para darnos la hipoteca, el banco nos pide un 20 % de ___."
+            },
+            {
+                "meaning": "수리·리모델링이 필요한 (낡은 집)",
+                "answers": ["para reformar"],
+                "sentence": "El piso es barato porque está ___: la cocina y el baño son muy viejos."
+            },
+            {
+                "meaning": "급여 명세서 (월급 명세서)",
+                "answers": ["la nómina", "nóminas"],
+                "sentence": "La inmobiliaria me pidió las tres últimas ___ para comprobar mi sueldo."
+            }
+        ]
+    },
+    {
+        "title": "Manera de ser (성격과 행동 특징) 🧠",
+        "date": "2026-08-24",
+        "questions": [
+            {
+                "meaning": "덜렁대는, 몸이 서투른 (잘 넘어지거나 물건을 잘 떨어뜨리는)",
+                "answers": ["patoso"],
+                "sentence": "Mi compañero es tan ___ que ayer tiró el café sobre el teclado."
+            },
+            {
+                "meaning": "(남 신경 안 쓰고) 자기 페이스대로 하다",
+                "answers": ["ir a su aire", "ir a mi aire"],
+                "sentence": "En los viajes no me gusta seguir un plan: prefiero ___."
+            },
+            {
+                "meaning": "사소한 일에도 욱하다, 툭하면 화내다",
+                "answers": ["saltar a la mínima", "salta a la mínima"],
+                "sentence": "Cuidado con el señor Kim, que ___ y se enfada por cualquier tontería."
+            },
+            {
+                "meaning": "손이 큰, 돈을 잘 쓰는 (한턱 잘 내는)",
+                "answers": ["espléndido"],
+                "sentence": "Mi director es muy ___: siempre invita a cenar a todo el equipo."
+            },
+            {
+                "meaning": "분위기 메이커이다 (모임의 중심)",
+                "answers": ["ser el alma de la fiesta", "el alma de la fiesta"],
+                "sentence": "En las cenas de empresa, Minji es ___: canta, baila y hace reír a todos."
+            },
+            {
+                "meaning": "눈치 빠른, 똑똑하고 빠릿빠릿한",
+                "answers": ["espabilado"],
+                "sentence": "El becario nuevo es muy ___: aprende rápido y lo entiende todo a la primera."
+            },
+            {
+                "meaning": "건망증이 심하다, 금방 까먹다 (물고기 기억력)",
+                "answers": ["tener memoria de pez", "memoria de pez"],
+                "sentence": "Otra vez se me ha olvidado tu cumpleaños. ¡Tengo ___!"
+            },
+            {
+                "meaning": "할 말은 하다, 거침없이 직설적이다",
+                "answers": ["no tener pelos en la lengua", "no tiene pelos en la lengua"],
+                "sentence": "Hyejin ___: si no le gusta tu idea, te lo dice a la cara."
+            },
+            {
+                "meaning": "융통성 없는, 틀에 박힌 (규칙대로만 하는)",
+                "answers": ["cuadriculado"],
+                "sentence": "Mi jefe es muy ___: si algo no está en el manual, no se puede hacer."
+            },
+            {
+                "meaning": "생각이 열려 있다, 개방적이다",
+                "answers": ["tener la mente abierta", "tiene la mente abierta"],
+                "sentence": "Mi abuela ___ y acepta muy bien las ideas de los jóvenes."
+            },
+            {
+                "meaning": "겁쟁이, 겁이 많은 사람",
+                "answers": ["miedica"],
+                "sentence": "No seas ___, ¡que la montaña rusa no da tanto miedo!"
+            },
+            {
+                "meaning": "맡은 일은 확실히 하는, 믿음직한",
+                "answers": ["cumplidor", "cumplidora"],
+                "sentence": "Puedes confiar en Jisoo: es muy ___ y siempre entrega el trabajo a tiempo."
+            },
+            {
+                "meaning": "불평 많은 사람, 투덜이",
+                "answers": ["quejica"],
+                "sentence": "Mi hermano es un ___: se queja del calor, del frío, de todo."
+            },
+            {
+                "meaning": "손재주 좋은 사람 (뭐든 잘 고치는)",
+                "answers": ["manitas"],
+                "sentence": "Mi marido es un ___: arregla él solo los grifos y monta los muebles."
+            },
+            {
+                "meaning": "세심하게 잘 챙기는 (작은 것까지 신경 쓰는)",
+                "answers": ["detallista"],
+                "sentence": "Seojun es muy ___: siempre se acuerda de los cumpleaños y nos trae regalitos."
+            }
+        ]
+    },
+    {
+        "title": "En el hospital (병원과 몸 상태 표현 2탄) 🩺",
+        "date": "2026-08-31",
+        "questions": [
+            {
+                "meaning": "깁스",
+                "answers": ["la escayola"],
+                "sentence": "Me rompí la muñeca jugando al fútbol y tengo que llevar ___ seis semanas."
+            },
+            {
+                "meaning": "링거 / 수액",
+                "answers": ["el gotero", "un gotero"],
+                "sentence": "Estaba tan deshidratado que en el hospital me pusieron ___ durante dos horas."
+            },
+            {
+                "meaning": "허리 디스크 (추간판 탈출증)",
+                "answers": ["la hernia discal", "una hernia discal"],
+                "sentence": "De tanto estar sentado en la oficina, me han diagnosticado ___ en la zona lumbar."
+            },
+            {
+                "meaning": "체함 / 과식으로 인한 소화불량",
+                "answers": ["el empacho", "un empacho"],
+                "sentence": "Me pasé con el buffet de la cena de empresa y ahora tengo ___ tremendo."
+            },
+            {
+                "meaning": "연고",
+                "answers": ["la pomada", "pomada"],
+                "sentence": "Échate un poco de ___ en la quemadura dos veces al día."
+            },
+            {
+                "meaning": "목이 쉰 (목소리가 안 나오는)",
+                "answers": ["afónico"],
+                "sentence": "Mi jefe gritó tanto en el partido que hoy está ___ y no le sale la voz."
+            },
+            {
+                "meaning": "퇴원시키다 (퇴원 허가를 내주다)",
+                "answers": ["dar el alta", "el alta"],
+                "sentence": "Si todo va bien, mañana me dan ___ y por fin vuelvo a casa."
+            },
+            {
+                "meaning": "부작용",
+                "answers": ["el efecto secundario", "efecto secundario"],
+                "sentence": "Este antialérgico tiene un ___: da mucho sueño."
+            },
+            {
+                "meaning": "(근육에) 쥐 / 경련",
+                "answers": ["el calambre", "un calambre"],
+                "sentence": "Estaba nadando y de repente me dio ___ en la pierna."
+            },
+            {
+                "meaning": "(머리를 부딪혀 생긴) 혹",
+                "answers": ["el chichón", "un chichón"],
+                "sentence": "Me di con la puerta del armario y me ha salido ___ en la frente."
+            },
+            {
+                "meaning": "반창고 (밴드)",
+                "answers": ["la tirita", "una tirita"],
+                "sentence": "Me he hecho un corte en el dedo; ¿tienes ___ para taparlo?"
+            },
+            {
+                "meaning": "미열이 있다 (열이 조금 있다)",
+                "answers": ["tener décimas", "unas décimas"],
+                "sentence": "No llega a fiebre; solo tengo ___, así que iré a trabajar."
+            },
+            {
+                "meaning": "응급실",
+                "answers": ["urgencias"],
+                "sentence": "Se cortó el dedo cocinando y lo llevamos a ___ a las tres de la mañana."
+            },
+            {
+                "meaning": "(몸이) 좀 안 좋은 / 컨디션이 별로인 (구어)",
+                "answers": ["pachucho", "pachucha"],
+                "sentence": "La abuela está un poco ___ desde ayer; no tiene fiebre, pero está floja."
+            },
+            {
+                "meaning": "감기에 걸리다",
+                "answers": ["constiparse", "me constipé"],
+                "sentence": "Ayer salí sin abrigo y ___; hoy no paro de estornudar."
+            }
+        ]
+    },
+    {
+        "title": "La vida universitaria (대학 생활 표현) 🎓",
+        "date": "2026-09-07",
+        "questions": [
+            {
+                "meaning": "(시험 대비로) 빡세게 공부하다, 벼락치기하다",
+                "answers": ["empollar", "empollando"],
+                "sentence": "Mi hermano está en la biblioteca ___ para el examen de mañana."
+            },
+            {
+                "meaning": "밤을 새우다 (한숨도 못 자다)",
+                "answers": ["pasar la noche en vela", "pasé la noche en vela"],
+                "sentence": "Tengo mucho sueño porque ___ terminando el trabajo."
+            },
+            {
+                "meaning": "수강신청하다, (학교에) 등록하다",
+                "answers": ["matricularse", "matricularme"],
+                "sentence": "Mañana a las nueve abren la web para ___ y quiero coger las mejores asignaturas."
+            },
+            {
+                "meaning": "컨닝페이퍼",
+                "answers": ["la chuleta", "una chuleta"],
+                "sentence": "El profesor pilló a Minsu con ___ escondida en la manga."
+            },
+            {
+                "meaning": "(시험·과목에서) 떨어지다, 낙제하다",
+                "answers": ["suspender", "he suspendido"],
+                "sentence": "No estudié nada y ___ Estadística; tengo que repetirla."
+            },
+            {
+                "meaning": "아슬아슬하게 통과하다 (겨우 합격하다)",
+                "answers": ["aprobar por los pelos", "aprobé por los pelos"],
+                "sentence": "Saqué un 5,0 justo, o sea que ___."
+            },
+            {
+                "meaning": "출석을 부르다",
+                "answers": ["pasar lista", "pasa lista"],
+                "sentence": "Este profesor ___ todos los días, así que no puedo faltar."
+            },
+            {
+                "meaning": "공강 (수업 사이 비는 시간)",
+                "answers": ["el hueco", "un hueco"],
+                "sentence": "Entre Química y Física tengo ___ de dos horas, ¿tomamos un café?"
+            },
+            {
+                "meaning": "수업을 땡땡이치다 (구어)",
+                "answers": ["fumarse una clase", "nos fumamos"],
+                "sentence": "¿Y si ___ la clase de las tres y vamos a la playa?"
+            },
+            {
+                "meaning": "교수 면담 시간 (질문하러 찾아가는 시간)",
+                "answers": ["la tutoría"],
+                "sentence": "Tengo dudas sobre el trabajo, así que iré a ___ del profesor el jueves."
+            },
+            {
+                "meaning": "졸업 논문 (trabajo de fin de grado)",
+                "answers": ["el TFG"],
+                "sentence": "Para graduarme solo me falta defender ___ en junio."
+            },
+            {
+                "meaning": "장학금",
+                "answers": ["la beca", "una beca"],
+                "sentence": "Saqué buenas notas y me dieron ___ que cubre la matrícula."
+            },
+            {
+                "meaning": "(수업) 필기, 노트",
+                "answers": ["los apuntes"],
+                "sentence": "¿Me pasas ___ de ayer? No fui a clase."
+            },
+            {
+                "meaning": "중간고사 (학기 중에 보는 시험)",
+                "answers": ["el parcial"],
+                "sentence": "La semana que viene tenemos ___ de Economía, que cuenta un 40 % de la nota."
+            },
+            {
+                "meaning": "복수전공 (두 학위를 동시에 따는 과정)",
+                "answers": ["el doble grado", "un doble grado"],
+                "sentence": "Minji está haciendo ___ en Derecho y Economía, así que tiene muchísimas clases."
+            }
+        ]
+    },
+    {
+        "title": "Finanzas personales (개인 금융·돈 관리) 🏦",
+        "date": "2026-09-14",
+        "questions": [
+            {
+                "meaning": "입출금 (자유) 계좌",
+                "answers": ["la cuenta corriente", "cuenta corriente"],
+                "sentence": "Me ingresan el sueldo en la ___ y de ahí se pagan todos los recibos."
+            },
+            {
+                "meaning": "체크카드",
+                "answers": ["la tarjeta de débito", "tarjeta de débito"],
+                "sentence": "Con la ___ solo gastas el dinero que tienes en la cuenta, no como con la de crédito."
+            },
+            {
+                "meaning": "대출을 받다 (은행에 대출을 신청하다)",
+                "answers": ["pedir un préstamo"],
+                "sentence": "Para comprarse el coche, mi hermano tuvo que ___ al banco."
+            },
+            {
+                "meaning": "환율",
+                "answers": ["el tipo de cambio", "tipo de cambio"],
+                "sentence": "Antes de viajar a Madrid, siempre miro el ___ del won al euro."
+            },
+            {
+                "meaning": "정기예금",
+                "answers": ["el plazo fijo", "plazo fijo"],
+                "sentence": "He metido mis ahorros en un ___ a un año."
+            },
+            {
+                "meaning": "현금으로",
+                "answers": ["en efectivo"],
+                "sentence": "En este bar no aceptan tarjeta, solo se puede pagar ___."
+            },
+            {
+                "meaning": "(공과금·요금) 청구서, 고지서",
+                "answers": ["el recibo", "recibo"],
+                "sentence": "Este mes el ___ de la luz ha llegado altísimo."
+            },
+            {
+                "meaning": "(스페인) 비숨으로 송금하다 (휴대폰 간편 송금)",
+                "answers": ["hacer un bizum", "hago un bizum"],
+                "sentence": "Ahora te ___ con mi parte de la cena."
+            },
+            {
+                "meaning": "예산",
+                "answers": ["el presupuesto", "presupuesto"],
+                "sentence": "No me puedo comprar ese portátil, se me sale del ___."
+            },
+            {
+                "meaning": "투자하다",
+                "answers": ["invertir", "invierte"],
+                "sentence": "Mi compañero ___ parte de su sueldo en bolsa cada mes."
+            },
+            {
+                "meaning": "허리띠를 졸라매다 (지출을 줄이다)",
+                "answers": ["apretarse el cinturón", "apretarnos el cinturón"],
+                "sentence": "Con lo que han subido los precios, este año nos toca ___."
+            },
+            {
+                "meaning": "(구어) 돈이 엄청 많다, 부자다",
+                "answers": ["estar forrado", "está forrado"],
+                "sentence": "Desde que vendió su empresa, Juan ___ y no para de viajar."
+            },
+            {
+                "meaning": "돈이 빠듯하다",
+                "answers": ["ir justo de dinero", "justo"],
+                "sentence": "Después de pagar el alquiler, este mes voy muy ___ de dinero."
+            },
+            {
+                "meaning": "(은행) 지점",
+                "answers": ["la sucursal", "sucursal"],
+                "sentence": "Han cerrado la ___ de mi barrio y ahora tengo que ir al centro."
+            },
+            {
+                "meaning": "(돈을 써서) 자신에게 작은 선물을 하다, 기분을 내다",
+                "answers": ["darse un capricho", "dar un capricho"],
+                "sentence": "He trabajado mucho esta semana, así que me voy a ___ y comprarme esas zapatillas."
+            }
+        ]
+    },
+    {
+        "title": "La cultura laboral (직장 문화) 🏢",
+        "date": "2026-09-21",
+        "questions": [
+            {
+                "meaning": "야근하다 / 초과 근무를 하다",
+                "answers": ["hacer horas extra"],
+                "sentence": "Salgo de la oficina a las once todas las noches; estoy harta de ___."
+            },
+            {
+                "meaning": "출퇴근 기록을 하다 (카드를 찍다)",
+                "answers": ["fichar"],
+                "sentence": "En mi empresa hay que ___ con la tarjeta al entrar y al salir."
+            },
+            {
+                "meaning": "정시에 퇴근하다 (칼퇴하다)",
+                "answers": ["salir a su hora", "salir a mi hora"],
+                "sentence": "Son las seis en punto: hoy pienso ___ y no quedarme ni un minuto más."
+            },
+            {
+                "meaning": "회식 (회사 저녁 모임)",
+                "answers": ["la cena de empresa"],
+                "sentence": "El viernes es ___ y el jefe invita a todo el equipo."
+            },
+            {
+                "meaning": "개인 사유 휴가 (연차와 별도로 쓰는 휴가일)",
+                "answers": ["los días de asuntos propios", "días de asuntos propios"],
+                "sentence": "Me quedan dos ___ y los voy a usar para la boda de mi hermana."
+            },
+            {
+                "meaning": "승진하다",
+                "answers": ["ascender", "ascendieron"],
+                "sentence": "A Minji la ___ a jefa de equipo por su buen trabajo."
+            },
+            {
+                "meaning": "사직서를 내다 / 사표를 내다",
+                "answers": ["presentar la dimisión", "presentó la dimisión"],
+                "sentence": "Harto de su jefe, Joon ___ y se fue a viajar por Sudamérica."
+            },
+            {
+                "meaning": "수습 기간",
+                "answers": ["el periodo de prueba"],
+                "sentence": "Durante ___ te pueden despedir sin dar explicaciones."
+            },
+            {
+                "meaning": "집중 근무제 (점심시간 없이 일하고 일찍 퇴근하는 근무 형태, 주로 여름)",
+                "answers": ["la jornada intensiva"],
+                "sentence": "En verano tenemos ___: entramos a las ocho y salimos a las tres."
+            },
+            {
+                "meaning": "재택근무를 하다",
+                "answers": ["teletrabajar", "teletrabajo"],
+                "sentence": "Los viernes ___ desde casa, así que no tengo que coger el metro."
+            },
+            {
+                "meaning": "징검다리 연휴를 만들다 (공휴일과 주말 사이에 하루 쉬다)",
+                "answers": ["hacer puente"],
+                "sentence": "El jueves es festivo, así que voy a ___ y tener cuatro días libres."
+            },
+            {
+                "meaning": "해고하다 / 잘라 버리다 (구어)",
+                "answers": ["echar a la calle", "echaron a la calle"],
+                "sentence": "Llegaba tarde todos los días y al final lo ___."
+            },
+            {
+                "meaning": "추가 월급 (보통 6월·12월에 나오는 보너스)",
+                "answers": ["la paga extra"],
+                "sentence": "En diciembre cobramos ___, así que me compraré un portátil nuevo."
+            },
+            {
+                "meaning": "(일에) 지쳐 번아웃이 오다",
+                "answers": ["estar quemado", "estoy quemado"],
+                "sentence": "Llevo meses sin vacaciones y ya ___ del trabajo."
+            },
+            {
+                "meaning": "(떠나기 전에 일을) 빈틈없이 정리해 두다 / 인수인계를 확실히 하다",
+                "answers": ["dejar todo atado", "dejarlo todo atado"],
+                "sentence": "Antes de irme de vacaciones, quiero ___ para que mi compañero no tenga problemas."
+            }
+        ]
+    },
+    {
         "title": "Problemas con el móvil (스마트폰 고장과 문제) 📱",
         "date": "2026-12-28",
         "questions": [
