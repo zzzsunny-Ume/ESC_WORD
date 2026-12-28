@@ -1,0 +1,194 @@
+[
+    {
+        "title": "手机出毛病了 (스마트폰 문제) 📱",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "(폰이) 버벅거리다 / 렉 걸리다",
+                "answers": ["卡", "卡"],
+                "reading": "kǎ",
+                "sentence": "手机用了三年，现在太___了，点一下要等好几秒才有反应。"
+            },
+            {
+                "meaning": "(기기가) 완전히 먹통이 되다 / 다운되다",
+                "answers": ["死机", "死机了"],
+                "reading": "sǐjī",
+                "sentence": "电脑突然___，画面一动不动，只能强制关机。"
+            },
+            {
+                "meaning": "(떨어뜨려서) 깨지다",
+                "answers": ["摔碎", "摔碎了"],
+                "reading": "shuāisuì",
+                "sentence": "手机掉在地上，屏幕___。"
+            },
+            {
+                "meaning": "(배터리가) 다 닳다 / 나가다",
+                "answers": ["没电", "没电"],
+                "reading": "méi diàn",
+                "sentence": "手机快___了，先找个地方充一下电。"
+            },
+            {
+                "meaning": "보조배터리",
+                "answers": ["充电宝", "充电宝"],
+                "reading": "chōngdiànbǎo",
+                "sentence": "出门忘带___了，手机只剩百分之十的电。"
+            },
+            {
+                "meaning": "(폰의) 저장 공간을 정리하다 / 용량을 확보하다",
+                "answers": ["清理内存", "清理一下内存"],
+                "reading": "qīnglǐ nèicún",
+                "sentence": "照片太多，手机存不下了，得___。"
+            },
+            {
+                "meaning": "신호가 안 잡히다",
+                "answers": ["没信号", "没信号"],
+                "reading": "méi xìnhào",
+                "sentence": "地铁里___，消息一直发不出去。"
+            },
+            {
+                "meaning": "배터리를 많이 먹다 / 전기를 많이 쓰다",
+                "answers": ["耗电", "耗电"],
+                "reading": "hàodiàn",
+                "sentence": "这个游戏特别___，玩一个小时电量就少了一半。"
+            },
+            {
+                "meaning": "전화를 끊다",
+                "answers": ["挂电话", "挂了电话"],
+                "reading": "guà diànhuà",
+                "sentence": "我话还没说完，部长就___。"
+            },
+            {
+                "meaning": "진동 (모드)",
+                "answers": ["震动", "震动"],
+                "reading": "zhèndòng",
+                "sentence": "开会的时候，记得把手机调成___。"
+            },
+            {
+                "meaning": "부재중 전화",
+                "answers": ["未接来电", "未接来电"],
+                "reading": "wèijiē láidiàn",
+                "sentence": "开完会一看，手机上有三个___。"
+            },
+            {
+                "meaning": "(메시지 등을) 전달하다 / 공유하다",
+                "answers": ["转发", "转发给"],
+                "reading": "zhuǎnfā",
+                "sentence": "这个通知我已经___你了，记得看一下。"
+            },
+            {
+                "meaning": "액정 보호 필름을 붙이다",
+                "answers": ["贴膜", "贴个膜"],
+                "reading": "tiēmó",
+                "sentence": "新手机最好先去___，不然屏幕容易刮花。"
+            },
+            {
+                "meaning": "(앱이) 튕기다 / 갑자기 꺼지다",
+                "answers": ["闪退", "闪退"],
+                "reading": "shǎntuì",
+                "sentence": "这个App一打开就___，直接回到桌面了。"
+            },
+            {
+                "meaning": "재부팅하다 / 껐다 다시 켜다",
+                "answers": ["重启", "重启"],
+                "reading": "chóngqǐ",
+                "sentence": "更新完系统以后，手机会自动___。"
+            }
+        ]
+    },
+    {
+        "title": "去健身 (헬스 & 운동) 💪",
+        "date": "2027-01-04",
+        "questions": [
+            {
+                "meaning": "헬스장",
+                "answers": ["健身房"],
+                "reading": "jiànshēnfáng",
+                "sentence": "公司楼下新开了一家___，离地铁站很近。"
+            },
+            {
+                "meaning": "(헬스장 등) 회원권을 끊다 / 등록하다",
+                "answers": ["办卡", "办了卡"],
+                "reading": "bàn kǎ",
+                "sentence": "我在公司附近的健身房___，一年两千块。"
+            },
+            {
+                "meaning": "개인 트레이너 / PT",
+                "answers": ["私教"],
+                "reading": "sījiào",
+                "sentence": "我请了一个___，他每周教我两次。"
+            },
+            {
+                "meaning": "준비운동을 하다 / 몸을 풀다",
+                "answers": ["热身"],
+                "reading": "rèshēn",
+                "sentence": "今天天太冷了，先多___一会儿，身体暖和了再练。"
+            },
+            {
+                "meaning": "스트레칭하다 (운동 후 근육을 풀어 주다)",
+                "answers": ["拉伸"],
+                "reading": "lāshēn",
+                "sentence": "练完以后一定要___，不然第二天腿会很酸。"
+            },
+            {
+                "meaning": "(근육이) 뻐근하다 / 알이 배기다",
+                "answers": ["酸痛"],
+                "reading": "suāntòng",
+                "sentence": "昨天练了腿，今天浑身___，连楼梯都下不了。"
+            },
+            {
+                "meaning": "(근육을) 다치다 / 근육이 놀라다",
+                "answers": ["拉伤"],
+                "reading": "lāshāng",
+                "sentence": "他硬拉的时候太猛，把大腿肌肉___了。"
+            },
+            {
+                "meaning": "땀을 흘리다",
+                "answers": ["出汗"],
+                "reading": "chū hàn",
+                "sentence": "他特别容易___，一上跑步机衣服就湿透了。"
+            },
+            {
+                "meaning": "숨이 차다 / 숨을 못 쉴 정도로 헐떡이다",
+                "answers": ["喘不过气"],
+                "reading": "chuǎn bu guò qì",
+                "sentence": "才跑了一公里，我就累得___了。"
+            },
+            {
+                "meaning": "꾸준히 하다 / 계속 버티다",
+                "answers": ["坚持"],
+                "reading": "jiānchí",
+                "sentence": "不管多忙，他每周都___去三次健身房，已经两年了。"
+            },
+            {
+                "meaning": "작심삼일 / 하다 말다 하다 (꾸준하지 못함)",
+                "answers": ["三天打鱼，两天晒网"],
+                "reading": "sān tiān dǎ yú, liǎng tiān shài wǎng",
+                "sentence": "我办了卡以后总是___，一个月才去了三次。"
+            },
+            {
+                "meaning": "(헬스장에서) 쇠질하다 / 웨이트 운동하다 (구어)",
+                "answers": ["撸铁"],
+                "reading": "lū tiě",
+                "sentence": "他最近迷上了___，胳膊越来越粗了。"
+            },
+            {
+                "meaning": "살을 빼다 / 다이어트하다",
+                "answers": ["减肥"],
+                "reading": "jiǎnféi",
+                "sentence": "我想___，今年的目标是瘦十斤。"
+            },
+            {
+                "meaning": "러닝머신",
+                "answers": ["跑步机"],
+                "reading": "pǎobùjī",
+                "sentence": "下班后我在___上跑了半个小时。"
+            },
+            {
+                "meaning": "몸매가 망가지다 / 몸이 엉망이 되다",
+                "answers": ["身材走样", "走样"],
+                "reading": "shēncái zǒuyàng",
+                "sentence": "毕业后天天加班，身材都___了。"
+            }
+        ]
+    }
+]

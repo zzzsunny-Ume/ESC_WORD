@@ -1,0 +1,164 @@
+[
+    {
+        "title": "Smartphones et galères techniques (스마트폰 & 기기 문제) 📱",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "(기기·앱이) 멈추다 / 먹통이 되다 (구어)",
+                "answers": ["planter", "planté"],
+                "sentence": "L'appli bancaire a ___ : l'écran est resté figé pendant cinq minutes."
+            },
+            {
+                "meaning": "(액정이) 금이 간",
+                "answers": ["fissuré"],
+                "sentence": "J'ai fait tomber mon téléphone dans le métro et maintenant l'écran est ___."
+            },
+            {
+                "meaning": "(배터리가) 다 닳은 / 방전된",
+                "answers": ["être à plat", "à plat"],
+                "sentence": "Désolé, je n'ai pas pu t'appeler, ma batterie était ___."
+            },
+            {
+                "meaning": "충전기",
+                "answers": ["chargeur"],
+                "sentence": "Tu as un ___ ? Il me reste seulement 5 % de batterie."
+            },
+            {
+                "meaning": "(전원에) 꽂다 / 연결하다",
+                "answers": ["brancher"],
+                "sentence": "Il y a une prise près de ta place, tu peux y ___ ton ordinateur."
+            },
+            {
+                "meaning": "(저장 공간을) 확보하다 / 비우다",
+                "answers": ["libérer"],
+                "sentence": "Je dois supprimer des photos pour ___ de l'espace sur mon téléphone."
+            },
+            {
+                "meaning": "(기기가) 느려터지다 / 버벅거리다 (구어)",
+                "answers": ["ramer", "rame"],
+                "sentence": "Mon vieux portable ___ dès que j'ouvre KakaoTalk."
+            },
+            {
+                "meaning": "액정 보호 필름 (강화유리)",
+                "answers": ["verre trempé"],
+                "sentence": "Heureusement, le ___ a protégé mon écran quand il est tombé."
+            },
+            {
+                "meaning": "(휴대폰이) 신호가 잡히다",
+                "answers": ["capter", "capte"],
+                "sentence": "Je t'entends mal, ça ___ très mal dans ce parking souterrain."
+            },
+            {
+                "meaning": "(배터리를) 빨리 잡아먹다 (구어)",
+                "answers": ["pomper", "pompe"],
+                "sentence": "Cette appli de vidéo ___ toute ma batterie en une heure."
+            },
+            {
+                "meaning": "전화를 끊다",
+                "answers": ["raccrocher", "raccroché"],
+                "sentence": "Le client était tellement énervé qu'il m'a ___ au nez."
+            },
+            {
+                "meaning": "진동 (모드)",
+                "answers": ["vibreur"],
+                "sentence": "En réunion, je mets toujours mon téléphone en mode ___."
+            },
+            {
+                "meaning": "부재중 전화",
+                "answers": ["appel manqué", "appels manqués"],
+                "sentence": "Après la réunion, j'avais trois ___ de ma mère."
+            },
+            {
+                "meaning": "(메시지·메일을) 전달하다",
+                "answers": ["transférer", "transfère"],
+                "sentence": "Je te ___ le mail du chef, lis-le avant midi."
+            },
+            {
+                "meaning": "재부팅하다 / 다시 켜다",
+                "answers": ["redémarrer"],
+                "sentence": "Si ton téléphone ne répond plus, essaie de le ___ : ça règle souvent le problème."
+            }
+        ]
+    },
+    {
+        "title": "À la salle de sport (헬스 & 운동) 💪",
+        "date": "2027-01-04",
+        "questions": [
+            {
+                "meaning": "헬스장 ('salle de sport'의 줄임말, 구어)",
+                "answers": ["la salle"],
+                "sentence": "Après le boulot, je file à ___ pour une heure de sport."
+            },
+            {
+                "meaning": "준비운동을 하다 / 몸을 풀다",
+                "answers": ["s'échauffer"],
+                "sentence": "On commence toujours par ___ dix minutes sur le vélo."
+            },
+            {
+                "meaning": "스트레칭하다 / 몸을 쭉 늘이다 (주로 운동 후 마무리)",
+                "answers": ["s'étirer", "étire"],
+                "sentence": "Je m'___ toujours après la course pour avoir moins mal le lendemain."
+            },
+            {
+                "meaning": "근육통 / 알이 배김 (운동 다음 날 뻐근한 것)",
+                "answers": ["courbatures"],
+                "sentence": "J'ai des ___ partout depuis ma première séance de lundi."
+            },
+            {
+                "meaning": "근육을 다치다 / 근육이 놀라다",
+                "answers": ["se froisser un muscle", "froissé"],
+                "sentence": "Il s'est ___ un muscle en voulant soulever trop lourd."
+            },
+            {
+                "meaning": "(오래 안 해서) 몸이 굳은 / 녹슨",
+                "answers": ["rouillé"],
+                "sentence": "Ça fait un an que je n'ai pas fait de sport, je suis complètement ___."
+            },
+            {
+                "meaning": "다시 몸을 만들다 / 체력을 되찾다",
+                "answers": ["se remettre en forme", "remettre en forme"],
+                "sentence": "Cette année, je veux vraiment me ___ avant l'été."
+            },
+            {
+                "meaning": "땀을 흘리다",
+                "answers": ["transpirer", "transpire"],
+                "sentence": "Il fait trente degrés dans la salle, on ___ à grosses gouttes."
+            },
+            {
+                "meaning": "(헬스장) 회원권 / 정기 이용권",
+                "answers": ["abonnement"],
+                "sentence": "J'ai pris un ___ de six mois, mais je n'y suis allé que deux fois."
+            },
+            {
+                "meaning": "숨이 찬 / 헐떡이는",
+                "answers": ["essoufflé"],
+                "sentence": "Après trois étages à pied, je suis déjà ___."
+            },
+            {
+                "meaning": "웨이트 트레이닝 / 근력 운동 ('musculation'의 줄임말)",
+                "answers": ["la muscu", "muscu"],
+                "sentence": "Je fais de la ___ deux fois par semaine avec des haltères."
+            },
+            {
+                "meaning": "(뭔가 하기가) 귀찮다 / 하기 싫다",
+                "answers": ["avoir la flemme", "flemme"],
+                "sentence": "Il pleut, j'ai la ___ d'aller courir ce soir."
+            },
+            {
+                "meaning": "그만두다 / 포기하다 (작심삼일이 되다)",
+                "answers": ["laisser tomber", "laissé tomber"],
+                "sentence": "J'ai commencé le sport en janvier, mais j'ai tout ___ au bout de deux semaines."
+            },
+            {
+                "meaning": "근육을 키우다 / (몸을) 탄탄하게 만들다",
+                "answers": ["se muscler", "muscler"],
+                "sentence": "Je soulève des haltères pour me ___ les bras."
+            },
+            {
+                "meaning": "꾸준한 / 규칙적인",
+                "answers": ["régulier"],
+                "sentence": "Pour voir des résultats, il faut être ___ : trois séances par semaine, sans exception."
+            }
+        ]
+    }
+]

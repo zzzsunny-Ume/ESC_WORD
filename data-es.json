@@ -1,0 +1,164 @@
+[
+    {
+        "title": "Problemas con el móvil (스마트폰 고장과 문제) 📱",
+        "date": "2026-12-28",
+        "questions": [
+            {
+                "meaning": "(기기가) 멈추다 / 먹통이 되다",
+                "answers": ["colgarse", "colgado"],
+                "sentence": "El móvil se me ha ___ y no responde a nada."
+            },
+            {
+                "meaning": "(액정이) 금이 간",
+                "answers": ["rajado", "rajada"],
+                "sentence": "Se me cayó el móvil y ahora tengo la pantalla ___."
+            },
+            {
+                "meaning": "배터리가 다 닳다 (배터리가 나가다)",
+                "answers": ["quedarse sin batería", "quedé sin batería"],
+                "sentence": "No pude llamarte porque me ___ en el metro."
+            },
+            {
+                "meaning": "충전기",
+                "answers": ["cargador"],
+                "sentence": "¿Me dejas tu ___? Tengo el móvil al 3 %."
+            },
+            {
+                "meaning": "(전원에) 꽂다",
+                "answers": ["enchufar", "enchufas"],
+                "sentence": "Tienes el 2 % de batería; si no lo ___ ya, se apaga."
+            },
+            {
+                "meaning": "(저장 공간을) 확보하다 / 비우다",
+                "answers": ["liberar"],
+                "sentence": "Tengo que borrar fotos para ___ espacio."
+            },
+            {
+                "meaning": "(앱이) 튕기다 / 뻗다 (구어)",
+                "answers": ["petar", "peta"],
+                "sentence": "La app del banco ___ cada vez que intento hacer una transferencia."
+            },
+            {
+                "meaning": "재부팅하다 / 다시 켜다",
+                "answers": ["reiniciar", "reinicia"],
+                "sentence": "Si va muy lento, ___ el móvil y prueba otra vez."
+            },
+            {
+                "meaning": "휴대폰 케이스",
+                "answers": ["funda"],
+                "sentence": "Menos mal que tenía una buena ___ y el móvil no se rompió."
+            },
+            {
+                "meaning": "(휴대폰) 신호 / 수신 상태",
+                "answers": ["cobertura"],
+                "sentence": "En el ascensor no hay ___ y siempre se corta la llamada."
+            },
+            {
+                "meaning": "(배터리를) 엄청 잡아먹다",
+                "answers": ["comerse la batería", "se come"],
+                "sentence": "Esta app ___ la batería en dos horas."
+            },
+            {
+                "meaning": "부재중 전화",
+                "answers": ["llamada perdida", "llamadas perdidas"],
+                "sentence": "Tengo cinco ___ de mi jefe. ¿Qué habrá pasado?"
+            },
+            {
+                "meaning": "무음 (모드)",
+                "answers": ["silencio"],
+                "sentence": "Pon el móvil en ___ durante la reunión, por favor."
+            },
+            {
+                "meaning": "(메시지·메일을) 전달하다",
+                "answers": ["reenviar", "reenvío"],
+                "sentence": "Ahora mismo te ___ el correo del cliente."
+            },
+            {
+                "meaning": "화면 캡처 (구어)",
+                "answers": ["pantallazo"],
+                "sentence": "Haz un ___ del mensaje y mándamelo."
+            }
+        ]
+    },
+    {
+        "title": "En el gimnasio (헬스장과 운동) 💪",
+        "date": "2027-01-04",
+        "questions": [
+            {
+                "meaning": "(헬스장 등에) 등록하다 / 가입하다",
+                "answers": ["apuntarse", "apunté"],
+                "sentence": "En enero me ___ al gimnasio que está al lado de la oficina."
+            },
+            {
+                "meaning": "(운동 후) 근육통 / 알이 배김",
+                "answers": ["agujetas"],
+                "sentence": "Hoy me cuesta bajar las escaleras porque tengo ___ en las piernas."
+            },
+            {
+                "meaning": "준비운동을 하다 / 몸을 풀다",
+                "answers": ["calentar", "caliento"],
+                "sentence": "Antes de levantar peso, siempre ___ cinco minutos en la bici."
+            },
+            {
+                "meaning": "스트레칭하다 (운동 후 마무리로)",
+                "answers": ["estirar"],
+                "sentence": "Después de entrenar, no te olvides de ___."
+            },
+            {
+                "meaning": "근육이 놀라다 / 근육을 삐끗하다",
+                "answers": ["darse un tirón", "di un tirón"],
+                "sentence": "Jugando al fútbol con los compañeros me ___ en el gemelo."
+            },
+            {
+                "meaning": "몸이 엉망인 / 체력이 떨어진 (estar en baja forma)",
+                "answers": ["estar en baja forma", "baja forma"],
+                "sentence": "Llevo meses sin hacer deporte y estoy en muy ___."
+            },
+            {
+                "meaning": "몸을 만들다 / 몸 상태를 끌어올리다",
+                "answers": ["ponerse en forma", "ponerme en forma"],
+                "sentence": "Me he apuntado a crossfit para ___ antes del verano."
+            },
+            {
+                "meaning": "땀을 뻘뻘 흘리다 (아주 힘들게 하다)",
+                "answers": ["sudar la gota gorda", "sudando la gota gorda"],
+                "sentence": "Estuve una hora ___ en la clase de spinning."
+            },
+            {
+                "meaning": "숨이 턱까지 찬 / 헉헉대는 (ir/llegar con la lengua fuera)",
+                "answers": ["con la lengua fuera"],
+                "sentence": "Subí andando hasta el décimo piso y llegué ___."
+            },
+            {
+                "meaning": "포기하다 / 그만두다 (작심삼일)",
+                "answers": ["tirar la toalla", "tiré la toalla"],
+                "sentence": "Pagué tres meses de gimnasio, pero a las dos semanas ___."
+            },
+            {
+                "meaning": "꾸준한",
+                "answers": ["constante"],
+                "sentence": "Para ver resultados, lo más importante es ser ___."
+            },
+            {
+                "meaning": "(몸을) 탄탄하게 만들다",
+                "answers": ["tonificar"],
+                "sentence": "Con estas mancuernas ligeras puedes ___ los brazos."
+            },
+            {
+                "meaning": "웨이트 (운동) / 아령·바벨",
+                "answers": ["pesas"],
+                "sentence": "Los martes hago ___ y los jueves cardio."
+            },
+            {
+                "meaning": "러닝머신",
+                "answers": ["cinta", "cinta de correr"],
+                "sentence": "Corro media hora en la ___ porque fuera hace mucho frío."
+            },
+            {
+                "meaning": "스쿼트",
+                "answers": ["sentadilla", "sentadillas"],
+                "sentence": "Hoy toca pierna: cuatro series de ___ con barra."
+            }
+        ]
+    }
+]
