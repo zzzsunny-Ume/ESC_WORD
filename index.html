@@ -686,6 +686,11 @@
                    || voices.find(v => code(v) === tts)
                    || voices.find(v => code(v).startsWith(base));
         if (voice) utt.voice = voice;
+        else if (voices.length && lang !== 'en') {
+            // 그 언어 음성이 기기에 없으면 다른 언어 음성으로 엉뚱하게 읽으니, 읽지 않고 안내한다
+            openSheet(`${LANGS[lang].name} 음성이 없어요`, `이 기기에 ${LANGS[lang].name} 읽기 음성이 설치되어 있지 않아요. 휴대폰 설정의 '텍스트 음성 변환(TTS)' 또는 '음성 콘텐츠'에서 ${LANGS[lang].name} 음성을 추가하면 들을 수 있어요.`);
+            return;
+        }
 
         utt.onstart = () => btn.classList.add('speaking');
         utt.onend   = () => btn.classList.remove('speaking');
